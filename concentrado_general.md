@@ -1,6 +1,6 @@
 # Concentrado General de Solicitudes PNT
 
-Documento autogenerado por `scripts/actualizar_repo.py` desde la exportación oficial PNT del 16/11/2026.
+Documento autogenerado por `scripts/actualizar_repo.py` desde la exportación oficial PNT del 28/11/2026.
 
 **Total de folios únicos:** 121  
 **Información pública:** 110 · **Datos personales (ARCO):** 11
@@ -9,13 +9,14 @@ Documento autogenerado por `scripts/actualizar_repo.py` desde la exportación of
 
 | Estatus oficial | Folios | % |
 |---|---:|---:|
-| Terminada | 98 | 81.0% |
+| Terminada | 99 | 81.8% |
 | Pendiente de acreditación de la identidad | 9 | 7.4% |
-| En proceso | 8 | 6.6% |
+| En proceso | 6 | 5.0% |
 | Desechada por falta de respuesta del ciudadano | 3 | 2.5% |
 | En proceso, parcialmente competente | 1 | 0.8% |
+| En proceso con prórroga | 1 | 0.8% |
 | En proceso, información adicional | 1 | 0.8% |
-| En proceso, sin identidad acreditada | 1 | 0.8% |
+| En proceso con prevención, sin identidad acreditada | 1 | 0.8% |
 
 ## Sujetos obligados
 
@@ -201,11 +202,11 @@ Documento autogenerado por `scripts/actualizar_repo.py` desde la exportación of
 | `340031000240226` | FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) | Datos Personales | 21/09/2026 | 19/10/2026 | Pendiente de acreditación de la identidad | 10 |
 | `340025500179326` | FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) | Información pública | 30/10/2026 | 01/12/2026 | En proceso | 1 |
 | `340025500179526` | FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) | Información pública | 30/10/2026 | 01/12/2026 | En proceso | 1 |
-| `340025900101626` | FED - Secretaría de Economía (SE) | Información pública | 30/10/2026 | 01/12/2026 | En proceso | 1 |
-| `340026200227926` | FED - Secretaría de Gobernación (SEGOB) | Información pública | 30/10/2026 | 01/12/2026 | En proceso | 1 |
+| `340025900101626` | FED - Secretaría de Economía (SE) | Información pública | 30/10/2026 | 15/12/2026 | En proceso con prórroga | 3 |
+| `340026200227926` | FED - Secretaría de Gobernación (SEGOB) | Información pública | 30/10/2026 | 01/12/2026 | Terminada | 4 |
 | `342069800181726` | FED - Secretaría de Seguridad y Protección Ciudadana | Información pública | 30/10/2026 | 01/12/2026 | En proceso | 1 |
 | `342259800130026` | FED - S.D.N-Guardia Nacional | Información pública | 30/10/2026 | 01/12/2026 | En proceso | 1 |
 | `342589700061826` | FED - Centro Federal de Conciliación y Registro Laboral (CFCRL) | Información pública | 30/10/2026 | 30/11/2026 | En proceso | 1 |
 | `342589700061926` | FED - Centro Federal de Conciliación y Registro Laboral (CFCRL) | Información pública | 30/10/2026 | 07/12/2026 | En proceso, información adicional | 5 |
 | `342746500082626` | FED - Agencia Nacional de Aduanas de México (ANAM) | Información pública | 30/10/2026 | 30/11/2026 | En proceso | 1 |
-| `450024600267526` | FED - Fiscalía General de la República | Datos Personales | 17/11/2026 | 15/12/2026 | En proceso, sin identidad acreditada | 1 |
+| `450024600267526` | FED - Fiscalía General de la República | Datos Personales | 17/11/2026 | 22/12/2026 | En proceso con prevención, sin identidad acreditada | 6 |

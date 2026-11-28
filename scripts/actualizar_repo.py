@@ -4,12 +4,13 @@ Regenera los artefactos derivados del repositorio trazabilidad_pnt a partir
 del reporte crudo oficial exportado de la Plataforma Nacional de Transparencia.
 
 Uso:
-    python3 scripts/actualizar_repo.py 01_FUENTE_PNT/mis_solicitudes_pnt_AAAAMMDD.xls AAAA-MM-DD
+    python3 scripts/actualizar_repo.py 01_FUENTE_PNT/mis_solicitudes_pnt_AAAAMMDD.xls AAAA-MM-DD [01_FUENTE_PNT/<corte_previo>.xls]
 
 Principio de trazabilidad: ningún dato se captura a mano. Todo valor publicado
 (folio, institución, fechas, estatus, URL de adjuntos) proviene literalmente de
-la exportación oficial de la PNT. La comparación contra el corte anterior usa
-01_FUENTE_PNT/estado_previo_index_20260526.csv (extraído del index.html publicado).
+la exportación oficial de la PNT. Si se indica un tercer argumento, la comparación
+se hace contra esa exportación oficial previa (estatus, fecha límite y respuesta);
+si no, contra 01_FUENTE_PNT/estado_previo_index_20260526.csv (index.html al 26/05/2026).
 """
 import csv, hashlib, html, json, os, re, sys
 from collections import Counter, defaultdict
@@ -56,6 +57,10 @@ if os.path.exists(EVF):
     for r in csv.DictReader(open(EVF, encoding="utf-8")):
         ev[r["folio"]] += 1
 
+NRR = 0
+if os.path.exists("04_RECURSOS_REVISION/expedientes_base.csv"):
+    NRR = sum(1 for _ in csv.DictReader(open("04_RECURSOS_REVISION/expedientes_base.csv", encoding="utf-8")))
+
 # ---- 1. metadata.json (registro íntegro, JSON válido) ----
 cols = [c for c in df.columns if not c.startswith("_")]
 json.dump(df[cols].to_dict("records"), open("metadata.json", "w", encoding="utf-8"),
@@ -74,40 +79,77 @@ with open("00_INDEX/index_maestro.csv", "w", newline="", encoding="utf-8") as f:
                     r["Url adjuntos"], ev.get(r["No. de folio"], 0)])
 
 # ---- 3. comparación contra corte previo ----
-prev = {}
-PF = "01_FUENTE_PNT/estado_previo_index_20260526.csv"
-for r in csv.DictReader(open(PF, encoding="utf-8")):
-    prev[r["folio"].lstrip("0")] = r
-nuevos, cambios = [], []
-for _, r in df.iterrows():
-    k = r["No. de folio"].lstrip("0")
-    if k not in prev:
-        nuevos.append(r)
-    elif prev[k]["estatus_etiqueta"] != r["Estatus"]:
-        cambios.append((r, prev[k]["estatus_etiqueta"]))
+PREV_XLS = sys.argv[3] if len(sys.argv) > 3 else None
+prev, nuevos, cambios = {}, [], []
+if PREV_XLS:
+    pdf = pd.read_excel(PREV_XLS, engine="xlrd", dtype=str).fillna("")
+    for _, r in pdf.iterrows():
+        prev[r["No. de folio"].lstrip("0")] = r
+    PF = PREV_XLS
+    m_ = re.search(r"(\d{4})(\d{2})(\d{2})", os.path.basename(PREV_XLS))
+    PREV_MX = f"{m_.group(3)}/{m_.group(2)}/{m_.group(1)}" if m_ else "corte previo"
+    for _, r in df.iterrows():
+        k = r["No. de folio"].lstrip("0")
+        if k not in prev:
+            nuevos.append(r); continue
+        p = prev[k]
+        dif = []
+        if p["Estatus"] != r["Estatus"]: dif.append("estatus")
+        if p["Fecha límite de entrega"] != r["Fecha límite de entrega"]: dif.append("fecha límite")
+        if p["Respuesta"].strip() != r["Respuesta"].strip(): dif.append("respuesta")
+        if dif:
+            cambios.append((r, p, dif))
+else:
+    PF = "01_FUENTE_PNT/estado_previo_index_20260526.csv"
+    PREV_MX = "26/05/2026"
+    for r in csv.DictReader(open(PF, encoding="utf-8")):
+        prev[r["folio"].lstrip("0")] = r
+    for _, r in df.iterrows():
+        k = r["No. de folio"].lstrip("0")
+        if k not in prev:
+            nuevos.append(r)
+        elif prev[k]["estatus_etiqueta"] != r["Estatus"]:
+            cambios.append((r, prev[k]["estatus_etiqueta"], ["estatus"]))
 retirados = sorted(set(prev) - set(df["No. de folio"].str.lstrip("0")))
 
 L = [f"# Bitácora de cambios — corte {CORTE_MX}", "",
      f"Fuente: `{SRC}` (exportación oficial PNT, {N} folios únicos).",
-     f"Base de comparación: `{PF}` ({len(prev)} folios publicados en index.html al 26/05/2026).", "",
-     "> Nota metodológica: las etiquetas previas eran resúmenes del index.html (p. ej. «Con prevención», «Parcial»), "
-     "no el texto oficial de la PNT. Por eso un cambio de etiqueta puede reflejar normalización y no un cambio real "
-     "de estatus. A partir de este corte se publica el texto oficial literal.", "",
-     "## Resumen", "",
+     f"Base de comparación: `{PF}` ({len(prev)} folios, corte {PREV_MX}).", ""]
+if not PREV_XLS:
+    L += ["> Nota metodológica: las etiquetas previas eran resúmenes del index.html (p. ej. «Con prevención», «Parcial»), "
+          "no el texto oficial de la PNT. Por eso un cambio de etiqueta puede reflejar normalización y no un cambio real "
+          "de estatus. A partir de este corte se publica el texto oficial literal.", ""]
+else:
+    L += ["> Ambas exportaciones son oficiales de la PNT; se comparan literalmente los campos «Estatus», "
+          "«Fecha límite de entrega» y «Respuesta».", ""]
+L += ["## Resumen", "",
      f"| Concepto | Cantidad |", "|---|---:|",
      f"| Folios en corte previo | {len(prev)} |",
      f"| Folios en corte actual | {N} |",
      f"| Folios nuevos | {len(nuevos)} |",
-     f"| Folios con estatus distinto | {len(cambios)} |",
+     f"| Folios con cambios | {len(cambios)} |",
      f"| Folios del corte previo ausentes en la fuente | {len(retirados)} |", "",
      "## Folios nuevos", "", "| Folio | Sujeto obligado | Recepción | Límite | Estatus oficial |", "|---|---|---|---|---|"]
 for r in nuevos:
     L.append(f"| `{r['No. de folio']}` | {r['Institución']} | {r['Fecha de recepción']} | {r['Fecha límite de entrega']} | {r['Estatus']} |")
-L += ["", "## Cambios de estatus", "", "| Folio | Sujeto obligado | Etiqueta previa (26/05) | Estatus oficial actual |", "|---|---|---|---|"]
-for r, p in cambios:
-    L.append(f"| `{r['No. de folio']}` | {r['Institución']} | {p} | {r['Estatus']} |")
+if not nuevos:
+    L.append("| — | — | — | — | — |")
+if PREV_XLS:
+    L += ["", "## Cambios", "", f"| Folio | Sujeto obligado | Campos | Estatus {PREV_MX} | Estatus {CORTE_MX} | Límite {PREV_MX} | Límite {CORTE_MX} |",
+          "|---|---|---|---|---|---|---|"]
+    for r, p, dif in cambios:
+        L.append(f"| `{r['No. de folio']}` | {r['Institución']} | {', '.join(dif)} | {p['Estatus']} | {r['Estatus']} | "
+                 f"{p['Fecha límite de entrega'] or '—'} | {r['Fecha límite de entrega'] or '—'} |")
+else:
+    L += ["", "## Cambios de estatus", "", f"| Folio | Sujeto obligado | Etiqueta previa ({PREV_MX}) | Estatus oficial actual |", "|---|---|---|---|"]
+    for r, p, _ in cambios:
+        L.append(f"| `{r['No. de folio']}` | {r['Institución']} | {p} | {r['Estatus']} |")
 if retirados:
     L += ["", "## Ausentes en la fuente actual", ""] + [f"- `{x}`" for x in retirados]
+CJ = f"03_GMAIL_TIMESTAMPS/cotejo_corte_{Y}{M}{D}.md"
+if os.path.exists(CJ):
+    L += ["", "## Cotejo con correo y Drive", "",
+          f"Cada cambio se cruzó con el sello de servidor de Gmail y con el archivo descargado en Drive: ver [`{CJ}`](./{CJ})."]
 open(f"CAMBIOS_{Y}{M}{D}.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 # ---- 4. index.html (DATA + fecha de corte) ----
@@ -204,7 +246,7 @@ RD = open("README.md", encoding="utf-8").read()
 RD = re.sub(r"Actualizado: [0-9/]+", f"Actualizado: {CORTE_MX}", RD)
 RD = re.sub(r"## 📊 Estado del expediente al [0-9/]+\n.*?\n---\n",
             lambda m: f"## 📊 Estado del expediente al {CORTE_MX}\n\n" + "\n".join(tabla_estatus())
-            + f"\n| **TOTAL** | **{N}** | 100% |\n\nCambios respecto del corte 26/05/2026: ver [CAMBIOS_{Y}{M}{D}.md](./CAMBIOS_{Y}{M}{D}.md).\n\n---\n",
+            + f"\n| **TOTAL** | **{N}** | 100% |\n\nCambios respecto del corte {PREV_MX}: ver [CAMBIOS_{Y}{M}{D}.md](./CAMBIOS_{Y}{M}{D}.md).\n\n---\n",
             RD, count=1, flags=re.S)
 RD = re.sub(r"```\ntrazabilidad_pnt/\n.*?```", lambda m: f"""```
 trazabilidad_pnt/
@@ -212,6 +254,9 @@ trazabilidad_pnt/
 ├── 01_FUENTE_PNT/                  ← Exportación cruda oficial PNT ({CORTE_MX}) + estado previo
 ├── 00_INDEX/index_maestro.csv      ← Índice maestro derivado (1 fila por folio)
 ├── 02_EVIDENCIA_DRIVE/             ← Índice deduplicado de archivos crudos por folio (Drive)
+├── 03_GMAIL_TIMESTAMPS/            ← Cotejo de avisos PNT/sujeto obligado con su sello de servidor Gmail
+├── 04_RECURSOS_REVISION/           ← {NRR} recursos de revisión: un expediente por folio, actuaciones y plazos
+├── 05_CERCO_ADICIONAL/             ← vías fuera de la PNT: acceso a datos ante particulares, quejas, entregas condicionadas
 ├── metadata.json                   ← Registro íntegro de la exportación (JSON válido)
 ├── concentrado_general.md · reporte_global.md · timeline.md
 ├── CAMBIOS_{Y}{M}{D}.md               ← Bitácora de folios nuevos y cambios de estatus

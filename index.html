@@ -121,7 +121,7 @@
     <span>📋 CURP: CAOG840906</span>
     <span>🪪 RFC: CAOG840906</span>
     <span>🔬 ORCID: 0009-0005-6358-9910</span>
-    <span>📅 Actualizado: 16/11/2026</span>
+    <span>📅 Actualizado: 28/11/2026</span>
     <span>🔗 FGR: FGR/CEDAC/0021</span>
     <span>⚖️ PRODECON: 6394232</span>
   </div>
@@ -129,12 +129,13 @@
 
 <div class="stats">
   <div class="stat-card total"><div class="num">121</div><div class="lbl">Total folios</div></div>
-  <div class="stat-card terminada"><div class="num">98</div><div class="lbl">Terminadas</div></div>
-  <div class="stat-card proceso"><div class="num">8</div><div class="lbl">En proceso</div></div>
+  <div class="stat-card terminada"><div class="num">99</div><div class="lbl">Terminadas</div></div>
+  <div class="stat-card proceso"><div class="num">6</div><div class="lbl">En proceso</div></div>
   <div class="stat-card espera"><div class="num">1</div><div class="lbl">Info adicional</div></div>
   <div class="stat-card parcial"><div class="num">1</div><div class="lbl">Parcialmente competente</div></div>
   <div class="stat-card prevencion"><div class="num">1</div><div class="lbl">Sin identidad acreditada</div></div>
   <div class="stat-card pendiente"><div class="num">9</div><div class="lbl">Pendiente acreditación</div></div>
+  <div class="stat-card prorroga"><div class="num">1</div><div class="lbl">Prórroga</div></div>
   <div class="stat-card desechada"><div class="num">3</div><div class="lbl">Desechadas</div></div>
   <!--RR-STAT--><a class="stat-card rr" href="recursos_revision.html" title="Ver los 19 recursos de revisión"><div class="num">19</div><div class="lbl">Recursos de revisión ›</div></a><!--/RR-STAT-->
   <!--CA-STAT--><a class="stat-card ca" href="cerco_adicional.html" title="Vías fuera de la PNT"><div class="num">8</div><div class="lbl">Cerco adicional ›</div></a><!--/CA-STAT-->
@@ -150,6 +151,7 @@
     <option value="parcial">Parcialmente competente</option>
     <option value="prevencion">Sin identidad acreditada</option>
     <option value="pendiente">Pendiente de acreditación</option>
+    <option value="prorroga">Prórroga</option>
     <option value="desechada">Desechada</option>
   </select>
   <select id="filter-tipo">
@@ -180,7 +182,7 @@
 
 <footer>
   <span>GeoSigma TCDS · ORCID 0009-0005-6358-9910 · GitHub: geozunac3536-jpg/trazabilidad_pnt</span>
-  <span>Repositorio generado automáticamente · 16/11/2026</span>
+  <span>Repositorio generado automáticamente · 28/11/2026</span>
 </footer>
 
 <script>
@@ -298,14 +300,14 @@ const DATA = [
   ["340031000240226", "FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT)", "Datos Personales", "21/09/2026", "19/10/2026", "Pendiente de acreditación de la identidad", "pendiente", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/6817968467CD528251D32056A75E9521"],
   ["340025500179326", "FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)", "Información pública", "30/10/2026", "01/12/2026", "En proceso", "proceso", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/4A37B5F02A0DBDBEB9CD68E646892F4A"],
   ["340025500179526", "FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)", "Información pública", "30/10/2026", "01/12/2026", "En proceso", "proceso", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/C18B329BA915F4282B549D6C3A93D9F9"],
-  ["340025900101626", "FED - Secretaría de Economía (SE)", "Información pública", "30/10/2026", "01/12/2026", "En proceso", "proceso", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/DB9150723B675356560389E23C559988"],
-  ["340026200227926", "FED - Secretaría de Gobernación (SEGOB)", "Información pública", "30/10/2026", "01/12/2026", "En proceso", "proceso", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/C3BF574C0D70F3AF05A7C72EEEB1F94B"],
+  ["340025900101626", "FED - Secretaría de Economía (SE)", "Información pública", "30/10/2026", "15/12/2026", "En proceso con prórroga", "prorroga", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/DB9150723B675356560389E23C559988"],
+  ["340026200227926", "FED - Secretaría de Gobernación (SEGOB)", "Información pública", "30/10/2026", "01/12/2026", "Terminada", "terminada", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/C3BF574C0D70F3AF05A7C72EEEB1F94B"],
   ["342069800181726", "FED - Secretaría de Seguridad y Protección Ciudadana", "Información pública", "30/10/2026", "01/12/2026", "En proceso", "proceso", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/BFE5B5AE2ABD6B690A10D252FF9E9E31"],
   ["342259800130026", "FED - S.D.N-Guardia Nacional", "Información pública", "30/10/2026", "01/12/2026", "En proceso", "proceso", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/EF8C5CD1D3B2E80F72BCDDE92F404135"],
   ["342589700061826", "FED - Centro Federal de Conciliación y Registro Laboral (CFCRL)", "Información pública", "30/10/2026", "30/11/2026", "En proceso", "proceso", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/25C2FDDB18C8AC14E083E31F808720E0"],
   ["342589700061926", "FED - Centro Federal de Conciliación y Registro Laboral (CFCRL)", "Información pública", "30/10/2026", "07/12/2026", "En proceso, información adicional", "espera", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/96079766887CA83C912C7BEF383B4E75"],
   ["342746500082626", "FED - Agencia Nacional de Aduanas de México (ANAM)", "Información pública", "30/10/2026", "30/11/2026", "En proceso", "proceso", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/32599935BBAC3EDC1AE34433C2BD2B86"],
-  ["450024600267526", "FED - Fiscalía General de la República", "Datos Personales", "17/11/2026", "15/12/2026", "En proceso, sin identidad acreditada", "prevencion", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/ED5A3C6ACDB6737A95AF5E51639C8BDF"]
+  ["450024600267526", "FED - Fiscalía General de la República", "Datos Personales", "17/11/2026", "22/12/2026", "En proceso con prevención, sin identidad acreditada", "prevencion", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/ED5A3C6ACDB6737A95AF5E51639C8BDF"]
 ];
 
 // parse date dd/mm/yyyy → comparable int
@@ -315,7 +317,7 @@ function parseDate(s) {
   return parseInt(y+m+d);
 }
 function dateCls(dateStr) {
-  const today = 20261116;
+  const today = 20261128;
   const d = parseDate(dateStr);
   if (!d) return 'ok';
   if (d < today) return 'vencida';

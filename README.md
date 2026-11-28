@@ -10,24 +10,25 @@
 
 > **Expediente de Transparencia y Protección de Derechos**  
 > Titular: Genaro Carrasco Ozuna · RFC: CAOG840906RG3 · CURP: CAOG840906HVZRZN08  
-> ORCID: [0009-0005-6358-9910](https://orcid.org/0009-0005-6358-9910) · Actualizado: 16/11/2026
+> ORCID: [0009-0005-6358-9910](https://orcid.org/0009-0005-6358-9910) · Actualizado: 28/11/2026
 
 ---
 
-## 📊 Estado del expediente al 16/11/2026
+## 📊 Estado del expediente al 28/11/2026
 
 | Estatus oficial | Folios | % |
 |---|---:|---:|
-| Terminada | 98 | 81.0% |
+| Terminada | 99 | 81.8% |
 | Pendiente de acreditación de la identidad | 9 | 7.4% |
-| En proceso | 8 | 6.6% |
+| En proceso | 6 | 5.0% |
 | Desechada por falta de respuesta del ciudadano | 3 | 2.5% |
 | En proceso, parcialmente competente | 1 | 0.8% |
+| En proceso con prórroga | 1 | 0.8% |
 | En proceso, información adicional | 1 | 0.8% |
-| En proceso, sin identidad acreditada | 1 | 0.8% |
+| En proceso con prevención, sin identidad acreditada | 1 | 0.8% |
 | **TOTAL** | **121** | 100% |
 
-Cambios respecto del corte 26/05/2026: ver [CAMBIOS_20261116.md](./CAMBIOS_20261116.md).
+Cambios respecto del corte 16/11/2026: ver [CAMBIOS_20261128.md](./CAMBIOS_20261128.md).
 
 ---
 
@@ -62,14 +63,15 @@ Cada actuación indica si su fuente es primaria, citada en otro documento, manif
 ```
 trazabilidad_pnt/
 ├── index.html                      ← Interfaz principal: 121 folios, filtros por estatus oficial
-├── 01_FUENTE_PNT/                  ← Exportación cruda oficial PNT (16/11/2026) + estado previo
+├── 01_FUENTE_PNT/                  ← Exportación cruda oficial PNT (28/11/2026) + estado previo
 ├── 00_INDEX/index_maestro.csv      ← Índice maestro derivado (1 fila por folio)
 ├── 02_EVIDENCIA_DRIVE/             ← Índice deduplicado de archivos crudos por folio (Drive)
+├── 03_GMAIL_TIMESTAMPS/            ← Cotejo de avisos PNT/sujeto obligado con su sello de servidor Gmail
 ├── 04_RECURSOS_REVISION/           ← 19 recursos de revisión: un expediente por folio, actuaciones y plazos
 ├── 05_CERCO_ADICIONAL/             ← vías fuera de la PNT: acceso a datos ante particulares, quejas, entregas condicionadas
 ├── metadata.json                   ← Registro íntegro de la exportación (JSON válido)
 ├── concentrado_general.md · reporte_global.md · timeline.md
-├── CAMBIOS_20261116.md               ← Bitácora de folios nuevos y cambios de estatus
+├── CAMBIOS_20261128.md               ← Bitácora de folios nuevos y cambios de estatus
 ├── scripts/actualizar_repo.py      ← Generador reproducible de todo lo anterior
 └── SHA.256SUMS.txt · manifest.json ← Integridad
 ```
@@ -88,7 +90,7 @@ trazabilidad_pnt/
 | FED - Secretaría del Trabajo y Previsión Social (STPS) | 4 | 2 pendiente / 2 terminada |
 | FED - Transparencia para el Pueblo | 4 | 4 terminada |
 | FED - Agencia de Transformación Digital y Telecomunicaciones (ATDT) | 4 | 4 terminada |
-| FED - Secretaría de Gobernación (SEGOB) | 4 | 3 terminada / 1 proceso |
+| FED - Secretaría de Gobernación (SEGOB) | 4 | 4 terminada |
 | FED - Procuraduría de la Defensa del Contribuyente (PRODECON) | 3 | 1 terminada / 1 pendiente / 1 desechada |
 | FED - Fiscalía General de la República | 3 | 2 terminada / 1 prevencion |
 | FED - Secretaría Anticorrupción y  Buen Gobierno (buen gobierno) | 3 | 3 terminada |
@@ -105,7 +107,7 @@ trazabilidad_pnt/
 | FED - Instituto Nacional de Ciencias Penales (INACIPE) | 2 | 2 terminada |
 | FED - Secretaría de Hacienda y Crédito Público (SHCP) | 2 | 2 terminada |
 | FED - Senado de la República | 2 | 2 terminada |
-| FED - Secretaría de Economía (SE) | 2 | 1 terminada / 1 proceso |
+| FED - Secretaría de Economía (SE) | 2 | 1 terminada / 1 prorroga |
 | FED - Agencia Nacional de Aduanas de México (ANAM) | 2 | 1 terminada / 1 proceso |
 | CMX - Instituto de Transparencia, Acceso a la Información Pública, Protección de Datos Personales y Rendición de Cuentas de la Ciudad de México | 1 | 1 terminada |
 | FED - SICT-Instituto Mexicano del Transporte (*IMT) | 1 | 1 terminada |
@@ -171,7 +173,7 @@ Web of Science ResearcherID: OSH-8541-2025
 ---
 
 *Repositorio generado y mantenido por el titular en ejercicio de sus derechos de transparencia.*  
-*Última actualización automatizada: 16/11/2026.*
+*Última actualización automatizada: 28/11/2026.*
 ## Sustento Científico e Indexación Global
 Este repositorio contiene la infraestructura técnica y los datos de trazabilidad que complementan las siguientes publicaciones de investigación:
 - **DOI 10.5281/zenodo.20331856:** Modelación matemática de la persistencia de falsos positivos y limitaciones de los derechos ARCO.

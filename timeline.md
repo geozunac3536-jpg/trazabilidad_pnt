@@ -1,6 +1,6 @@
 # TIMELINE DEL EXPEDIENTE
 
-Generado desde la exportación oficial PNT del 16/11/2026. Una línea por fecha de recepción.
+Generado desde la exportación oficial PNT del 28/11/2026. Una línea por fecha de recepción.
 
 - **2026-04-14** — 10 folio(s): `090165926000296`, `340018001223026`, `340018100002626`, `340024200005626`, `340025500060126`, `340027100027726`, `340027100027826`, `340027700062326`, `340031000117726`, `450024600096126`
 - **2026-04-16** — 2 folio(s): `340026500085326`, `343224900038026`
