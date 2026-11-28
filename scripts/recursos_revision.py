@@ -71,6 +71,10 @@ por_exp = defaultdict(list)
 for a in act:
     por_exp[a["expediente"]].append(a)
 
+panel = {}
+if os.path.exists(f"{D}/estatus_panel_pnt.csv"):
+    panel = {r["folio"]: r for r in csv.DictReader(open(f"{D}/estatus_panel_pnt.csv", encoding="utf-8"))}
+
 folios = [b["folio"] for b in base]
 assert len(folios) == len(set(folios)), "folio repetido en expedientes_base.csv"
 assert {a["expediente"] for a in act} <= {b["expediente"] for b in base}
@@ -101,11 +105,15 @@ for b in base:
     res = primera(ev, "resolucion")
     noti = [a for a in ev if a["etapa"] == "notificacion" and res and a["fecha"] >= res["fecha"]]
     fi, fa, fr = (fecha(x["fecha"]) if x else None for x in (i, adm, res))
+    pp = panel.get(f, {})
+    est_panel = pp.get("estatus_panel", "")
     est_pnt = [a for a in ev if a["etapa"] == "estatus_pnt" and "RESUELTO" in a["descripcion"].upper()]
     if res:
         estado = "Desechado" if "DESECHA" in res["descripcion"].upper() else "Resuelto"
-    elif est_pnt:
+    elif est_pnt or est_panel.upper().startswith("RESUELTO"):
         estado = "Resuelto en PNT sin documento notificado"
+    elif est_panel.upper().startswith("DESECHADO"):
+        estado = "Desechado en PNT sin acuerdo localizado"
     elif adm or p:
         estado = "En trámite: sin resolución localizada"
     elif i:
@@ -138,6 +146,10 @@ for b in base:
         "actuaciones_documentadas": len(ev),
         "drive_id_acuse_interposicion": i["drive_file_id"] if i else "",
         "drive_id_resolucion": res["drive_file_id"] if res else "",
+        "estatus_panel_pnt": est_panel,
+        "fecha_maxima_resolucion_panel": pp.get("fecha_maxima_resolucion", ""),
+        "fecha_presentacion_panel": pp.get("fecha_presentacion", ""),
+        "archivo_resolucion_en_panel": pp.get("archivo_resolucion_en_panel", ""),
     })
 filas.sort(key=lambda x: (x["fecha_interposicion_rr"], x["expediente"]))
 campos = list(filas[0])
@@ -243,6 +255,36 @@ if cotejo:
         "En el repositorio prevalece siempre el dato de la fuente primaria. El reporte no se publica porque contiene "
         "datos personales; sólo se registra su huella SHA-256 en `cotejo_reporte_origen.json`.\n")
 
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+panel_txt = ""
+if panel:
+    pc = Counter(r["estatus_panel"] for r in panel.values())
+    sin_arch = sum(1 for r in panel.values() if r["archivo_resolucion_en_panel"] == "no")
+    fuera = [b["expediente"] for b in base if b["folio"] not in panel]
+    dif_int = [x for x in filas if x["fecha_presentacion_panel"] and x["fecha_interposicion_rr"]
+               and x["fecha_presentacion_panel"] != x["fecha_interposicion_rr"]]
+    tarde = [x for x in filas if x["fecha_resolucion"] and x["fecha_maxima_resolucion_panel"]
+             and x["fecha_resolucion"] > x["fecha_maxima_resolucion_panel"]]
+    sin_doc = [x for x in filas if x["estado_del_recurso"] in ("Resuelto en PNT sin documento notificado", "Desechado en PNT sin acuerdo localizado")]
+    t = "| Expediente | Estatus en el panel | Fecha máxima de resolución (panel) | Resolución localizada | Archivo de resolución en el panel |\n|---|---|---|---|---|\n"
+    for x in filas:
+        if x["estatus_panel_pnt"]:
+            t += (f'| `{x["expediente"]}` | {x["estatus_panel_pnt"]} | {x["fecha_maxima_resolucion_panel"] or "—"} | '
+                  f'{x["fecha_resolucion"] or "—"} | {x["archivo_resolucion_en_panel"]} |\n')
+    panel_txt = (
+        "\n## Estatus en el panel de medios de impugnación de la PNT\n\n"
+        f"El panel «Mis medios de impugnación» de la PNT lista **{len(panel)} recursos** al corte: "
+        + ", ".join(f"{v} «{k}»" for k, v in pc.most_common()) + ". "
+        f"El panel **no asocia archivo de resolución a {sin_arch} de los {len(panel)}** registros, aunque varias resoluciones sí obran en Drive porque llegaron por correo. "
+        + (f"No aparecen en el panel: {', '.join(f'`{e}`' for e in fuera)}. " if fuera else "")
+        + "\n\n" + t + "\n"
+        + "Lectura:\n\n"
+        + f"- La etiqueta «Resuelto Sin Cumplimiento» se aplica también a recursos resueltos en sentido confirmatorio: indica que la resolución no ordenó nada que cumplir, no que se haya entregado lo solicitado.\n"
+        + (f"- Estatus del panel sin documento localizado en Drive: {', '.join(f'`{x['expediente']}` ({x['estatus_panel_pnt']})' for x in sin_doc)}.\n" if sin_doc else "")
+        + (f"- Resoluciones fechadas después de la fecha máxima que muestra el panel: {', '.join(f'`{x['expediente']}` ({x['fecha_resolucion']} vs. {x['fecha_maxima_resolucion_panel']})' for x in tarde)}.\n" if tarde else "- Ninguna resolución localizada es posterior a la fecha máxima que muestra el panel.\n")
+        + (f"- Fecha de presentación del panel distinta de la del acuse de interposición: {', '.join(f'`{x['expediente']}` (panel {x['fecha_presentacion_panel']}{' [' + DIAS[dt.date.fromisoformat(x['fecha_presentacion_panel']).weekday()] + ']' if dt.date.fromisoformat(x['fecha_presentacion_panel']).weekday() >= 5 else ''}, acuse {x['fecha_interposicion_rr']})' for x in dif_int)}. La diferencia es de un día y coincide con presentaciones en día inhábil.\n" if dif_int else "")
+        + "\nLa fuente es una captura del panel aportada por el titular; su huella SHA-256 consta en `estatus_panel_pnt_origen.json`. Prevalece el documento primario cuando existe.\n")
+
 md = f"""# Recursos de revisión — capa procesal del cerco documental
 
 Corte: **{CORTE}**. Un expediente por folio, sin repeticiones: **{n} expedientes / {n} folios**.
@@ -256,13 +298,14 @@ Esta carpeta documenta qué ocurrió **después** de la respuesta de cada sujeto
 | [`recursos_revision.csv`](recursos_revision.csv) | Una fila por expediente: folio, sujeto obligado, garante, régimen legal, fechas clave, sentido y días hábiles |
 | [`actuaciones_rr.csv`](actuaciones_rr.csv) | Línea de tiempo: {len(act)} actuaciones con documento y `drive_file_id` |
 | [`expedientes_base.csv`](expedientes_base.csv) | Correspondencia expediente ↔ folio ↔ autoridad garante ↔ ley aplicada |
+{"| [`estatus_panel_pnt.csv`](estatus_panel_pnt.csv) | Estatus de cada recurso en el panel «Mis medios de impugnación» de la PNT al corte |" + chr(10) if panel else ""}
 {"| [`cotejo_reporte.csv`](cotejo_reporte.csv) | Diferencias entre el reporte de control y las fuentes primarias |" + chr(10) if cotejo else ""}
 Generador: `python3 scripts/recursos_revision.py [--reporte archivo.xlsx] [--corte AAAA-MM-DD]`.
 
 ## Estado al corte
 
 - Resueltos de fondo: **{cnt.get("Resuelto", 0)}** (todos en sentido confirmatorio; {conf} con «CONFIRMA», incluidos los sobreseimientos parciales).
-- Desechados: **{cnt.get("Desechado", 0)}**.
+- Desechados: **{cnt.get("Desechado", 0)}** con acuerdo localizado, más **{cnt.get("Desechado en PNT sin acuerdo localizado", 0)}** que el panel de la PNT marca «Desechado» sin que se haya localizado el acuerdo.
 - En trámite sin resolución localizada en Drive: **{cnt.get("En trámite: sin resolución localizada", 0)}**.
 - Sólo consta la interposición: **{cnt.get("Sólo consta la interposición", 0)}**.
 - Marcados «RESUELTO SIN CUMPLIMIENTO» en la PNT sin que se haya notificado el documento de resolución: **{cnt.get("Resuelto en PNT sin documento notificado", 0)}**.
@@ -288,7 +331,7 @@ El folio del INFONAVIT muestra la otra cara del mismo estatus. La identidad del 
 - **Resolución → notificación.** Cuando el correo de notificación está en Drive, el intervalo se registra en `dn_resolucion_a_notificacion`. El caso más extenso es `STPS2610620`: resolución firmada el 14/08/2026 y notificada por correo el 10/11/2026.
 - **Estatus «RESUELTO SIN CUMPLIMIENTO».** `Poder2612894` (09/11/2026) y `PRODE2612313` (11/11/2026) recorrieron tres estatus en avisos automáticos separados por uno o dos minutos. Ese estatus indica que la resolución no impone al sujeto obligado nada que cumplir. En `Poder2612894` la resolución confirmó la respuesta y el informe solicitado sigue sin entregarse; en `PRODE2612313` no se ha notificado el documento. En ambos casos queda cerrada la etapa de cumplimiento sin que el titular haya recibido el documento pedido, de modo que no existe incumplimiento que denunciar ni, en el segundo, una resolución notificada a partir de la cual impugnar.
 - **Desechamientos tempranos.** IMSS, FGR y PRS se desecharon en menos de un mes por causales de procedencia (prevención, consulta o ampliación de la solicitud); ninguno llegó al estudio de fondo.
-{cotejo_txt}
+{panel_txt}{cotejo_txt}
 ## Reglas de esta capa
 
 1. Ningún archivo de Drive se movió, renombró ni modificó; sólo se citan por su `drive_file_id`, que es estable y es el que aparece hipervinculado en los escritos presentados.
@@ -304,7 +347,8 @@ import html as _h
 DRIVE = "https://drive.google.com/file/d/{}/view"
 CLS = {"Resuelto": "res", "Desechado": "des", "En trámite: sin resolución localizada": "tra",
        "Sólo consta la interposición": "int",
-       "Resuelto en PNT sin documento notificado": "snd", "Sólo citado por el sujeto obligado": "cit"}
+       "Resuelto en PNT sin documento notificado": "snd", "Sólo citado por el sujeto obligado": "cit",
+       "Desechado en PNT sin acuerdo localizado": "des"}
 
 
 def dmy(s):
@@ -324,7 +368,7 @@ for x in filas:
     anc = re.sub(r"[^A-Za-z0-9]", "", x["expediente"])
     so = re.sub(r"^(FED|VER|CMX) - ", "", x["sujeto_obligado"])
     filas_html.append(f"""<tr id="{anc}" data-estado="{CLS[x['estado_del_recurso']]}">
-<td><span class="exp">{_h.escape(x['expediente'])}</span><br><span class="folio">{x['folio']}</span></td>
+<td><span class="exp">{_h.escape(x['expediente'])}</span><br><span class="folio">{x['folio']}</span>{('<br><span class="muted">Panel PNT: ' + _h.escape(x['estatus_panel_pnt']) + '</span>') if x['estatus_panel_pnt'] else ''}</td>
 <td>{_h.escape(so)}<br><span class="muted">{_h.escape(x['autoridad_garante'])} · {_h.escape(x['regimen_legal_del_recurso'])}</span></td>
 <td>{dmy(x['fecha_interposicion_rr'])}</td>
 <td>{dmy(x['fecha_resolucion'])}</td>

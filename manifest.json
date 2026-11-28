@@ -1,11 +1,11 @@
 {
   "integridad": {
     "algoritmo": "SHA256",
-    "generado": "2026-11-18",
+    "generado": "2026-11-28",
     "archivos": [
       {
         "ruta": "00_INDEX/index_maestro.csv",
-        "sha256": "189293e957340ce8468d89897a6a6138323bdcdae80a7e4822521521d21ac82b"
+        "sha256": "07cebe486a53fd85015c2d15a61afb942f9a32ed608b5a79682873b3d29e687b"
       },
       {
         "ruta": "01_FUENTE_PNT/estado_previo_index_20260526.csv",
@@ -16,16 +16,24 @@
         "sha256": "f6f30924c7096e62c668fb5f4dbede826a15618fdb3a831d8b48ea18753042f1"
       },
       {
+        "ruta": "01_FUENTE_PNT/mis_solicitudes_pnt_20261128.xls",
+        "sha256": "ac71e7de387be61ab8ebeb4ec3dceab1c8f3c4773c8ba4db900e2aeba7973e6f"
+      },
+      {
         "ruta": "02_EVIDENCIA_DRIVE/LEEME.md",
-        "sha256": "50137247309b4260045376cf273b161e4da2242649ea923fdb462875e0b3b47f"
+        "sha256": "22a716e7f6064ef2b4770aaf8481d5e804ed852fa999188fe5be1d57079f87cf"
       },
       {
         "ruta": "02_EVIDENCIA_DRIVE/indice_evidencia_drive.csv",
-        "sha256": "581de52d0b7af81a85d755bd95749f72a2cc244da9ba54c09b9a5b06fec03a7b"
+        "sha256": "2b0febc513f9e21812c45dc5b7bb38ff4d430f149f86e5ec57b386b0a9555f91"
+      },
+      {
+        "ruta": "03_GMAIL_TIMESTAMPS/cotejo_corte_20261128.md",
+        "sha256": "092d53787e8bf4c687fbb849821d2ae10077dfefeb0b28981eeddcab1b54b4ee"
       },
       {
         "ruta": "03_GMAIL_TIMESTAMPS/cotejo_gmail.csv",
-        "sha256": "45f4c59376b0e9b8dfac8426def1d016f85eeadfd898bef0ea9b967f1e340f77"
+        "sha256": "2e7b9469763513d12571ebe1cba202420b58143ba286fd6b7ce03cd3bf193eb1"
       },
       {
         "ruta": "03_INDEX/repositorio.xls",
@@ -33,7 +41,7 @@
       },
       {
         "ruta": "04_RECURSOS_REVISION/LEEME.md",
-        "sha256": "bbdb39dc4226dbbe743221cdd43937d050f67c9506a77dfad5ae036184f2040a"
+        "sha256": "0c4af2e49dfc3a9c8edb63d475ac503496766d9c199521df920b43a3978105d2"
       },
       {
         "ruta": "04_RECURSOS_REVISION/actuaciones_rr.csv",
@@ -45,7 +53,15 @@
       },
       {
         "ruta": "04_RECURSOS_REVISION/cotejo_reporte_origen.json",
-        "sha256": "7212bd05f5d58df1b47f143e4d170bf5568360f03279a9105efdded69d0c6570"
+        "sha256": "e65cdf430a4a7409e5d4c07f1fe3c22a10ab6a273444f73c3b21f3a18391b810"
+      },
+      {
+        "ruta": "04_RECURSOS_REVISION/estatus_panel_pnt.csv",
+        "sha256": "cd1944773085be70ebeb9d2561da31dda9b49fe91bd744043227d96bc1940c51"
+      },
+      {
+        "ruta": "04_RECURSOS_REVISION/estatus_panel_pnt_origen.json",
+        "sha256": "fe94874648d70ebd7a24b249ff7b013e4beb31828d64623f7d6b6a20feaa10e6"
       },
       {
         "ruta": "04_RECURSOS_REVISION/expedientes_base.csv",
@@ -53,7 +69,7 @@
       },
       {
         "ruta": "04_RECURSOS_REVISION/recursos_revision.csv",
-        "sha256": "1959439ec7a976f36e68cfca8ed00d77779fe116eaec47f52ff27509c75df657"
+        "sha256": "14a89b210dbdf069ec6a2b6eb717a388ec83a433ed9a36f6915b2a09fea2f1ce"
       },
       {
         "ruta": "05_CERCO_ADICIONAL/LEEME.md",
@@ -76,8 +92,12 @@
         "sha256": "324305ce28fc058b7ccceb8adc6d16955c035e2c2355a29e3cd780bb41a22368"
       },
       {
+        "ruta": "CAMBIOS_20261128.md",
+        "sha256": "14bc8e6c8b6a774075aee4399cfaaaa32345a090ac3e2932658b3af92ca0afc0"
+      },
+      {
         "ruta": "CITATION.cff",
-        "sha256": "e38addea510ce3e33c7c578ca7304612f37a087bd4230c5c279b4a504a57bd10"
+        "sha256": "472cffc237b12298f7b9de57fa59c6533630116daf0ed49e04156ca47576b4ec"
       },
       {
         "ruta": "LICENSE",
@@ -85,7 +105,7 @@
       },
       {
         "ruta": "README.md",
-        "sha256": "327ba2cf2cca0498a64d1a92dddfcb66efeb3ccb365ce4b34b82517e78fda43a"
+        "sha256": "844088af50f1c4ac6017673408e8132b00396b7b7d67b35bd57cc0a5489fcda2"
       },
       {
         "ruta": "cerco_adicional.html",
@@ -93,7 +113,7 @@
       },
       {
         "ruta": "concentrado_general.md",
-        "sha256": "7c54c08217deca608a49646bde91dc685baa72ea3865b3fe797dc5168bb1cc11"
+        "sha256": "824fccea520161b9e288b86cb1b46b5e7ad2141ca071ed6fa6572202d7ad3fe1"
       },
       {
         "ruta": "docs/INFORME_FORENSE_CARRASCO_V5.html",
@@ -125,23 +145,23 @@
       },
       {
         "ruta": "index.html",
-        "sha256": "7585b372da532d2d005a96d89f09f88cff9a214e9ceb16df15f98b903e23d5dd"
+        "sha256": "1094a85abe7e38cc80ed9a7886b02abfa628c003afebd5b5595ceebf0d78ddb2"
       },
       {
         "ruta": "index_maestro.json",
-        "sha256": "81c7619714c4f5627ca31d7ef9f3e5435bc3ef85c275181ed26d05aa101e09ef"
+        "sha256": "52794805e6a70b337db8721782b833a7d3f2a974a047c1705e55df9d0bd0a4e9"
       },
       {
         "ruta": "metadata.json",
-        "sha256": "888498b4173cb5a83e92edc9b781541bb8444d375ed930cb00019e88d2ddcbf0"
+        "sha256": "18ad3dc31a2521e719ec188e484acf348e866bcff8a023f9ef35c34539bd61b4"
       },
       {
         "ruta": "recursos_revision.html",
-        "sha256": "4da277af5633b74694227a7d98599610a7b4a172d2f96d352a60b868b1058ce0"
+        "sha256": "9f0efc4b7e066e5beee89cb30b021cc8c0b0ecaf6934da84f06793f341b59b09"
       },
       {
         "ruta": "reporte_global.md",
-        "sha256": "5ef6c0a887dc009536c7fb9f3709e261730234da5fe3361c29450c819863f846"
+        "sha256": "ae8b3d654ca215c5655f60068a069846725cbe964e40b33489501c93619a3ad8"
       },
       {
         "ruta": "requirements.txt",
@@ -153,7 +173,7 @@
       },
       {
         "ruta": "scripts/actualizar_repo.py",
-        "sha256": "4be7b6dfe4ed075884d83b57c96f108ef73e1bd8f8c69d5d21e08782a97aa735"
+        "sha256": "412bf9ac7866bdc067f7e4ef3582061ead277d648a232b171ace3ae9ab449ade"
       },
       {
         "ruta": "scripts/cerco_adicional.py",
@@ -161,11 +181,11 @@
       },
       {
         "ruta": "scripts/recursos_revision.py",
-        "sha256": "e2134553a59ceefbbb220dd0afdbfc41639ccc42499b4de971616e220da0e722"
+        "sha256": "ddbe4f900c47aff22dc7b41476346fdb79c97f3f308712a2252a4293259f289f"
       },
       {
         "ruta": "timeline.md",
-        "sha256": "0ca398ced19f1f1cbd6a7cd92639e461962ed95aa5c03335a354ae2bf488904d"
+        "sha256": "82ff38d98950c7fabf86def637e7b2d979e1c8470a72812f7ce79a4d7442fbc6"
       }
     ]
   }

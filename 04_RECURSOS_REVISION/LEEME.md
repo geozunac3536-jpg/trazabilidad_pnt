@@ -1,6 +1,6 @@
 # Recursos de revisión — capa procesal del cerco documental
 
-Corte: **2026-11-18**. Un expediente por folio, sin repeticiones: **19 expedientes / 19 folios**.
+Corte: **2026-11-28**. Un expediente por folio, sin repeticiones: **19 expedientes / 19 folios**.
 
 Esta carpeta documenta qué ocurrió **después** de la respuesta de cada sujeto obligado: la impugnación, la actuación de la autoridad garante y el tiempo que tomó cada etapa. Los plazos forman parte de la prueba: muestran cuánto tardó cada vía en producir —o no— un pronunciamiento.
 
@@ -11,6 +11,8 @@ Esta carpeta documenta qué ocurrió **después** de la respuesta de cada sujeto
 | [`recursos_revision.csv`](recursos_revision.csv) | Una fila por expediente: folio, sujeto obligado, garante, régimen legal, fechas clave, sentido y días hábiles |
 | [`actuaciones_rr.csv`](actuaciones_rr.csv) | Línea de tiempo: 81 actuaciones con documento y `drive_file_id` |
 | [`expedientes_base.csv`](expedientes_base.csv) | Correspondencia expediente ↔ folio ↔ autoridad garante ↔ ley aplicada |
+| [`estatus_panel_pnt.csv`](estatus_panel_pnt.csv) | Estatus de cada recurso en el panel «Mis medios de impugnación» de la PNT al corte |
+
 | [`cotejo_reporte.csv`](cotejo_reporte.csv) | Diferencias entre el reporte de control y las fuentes primarias |
 
 Generador: `python3 scripts/recursos_revision.py [--reporte archivo.xlsx] [--corte AAAA-MM-DD]`.
@@ -18,9 +20,9 @@ Generador: `python3 scripts/recursos_revision.py [--reporte archivo.xlsx] [--cor
 ## Estado al corte
 
 - Resueltos de fondo: **9** (todos en sentido confirmatorio; 9 con «CONFIRMA», incluidos los sobreseimientos parciales).
-- Desechados: **5**.
+- Desechados: **5** con acuerdo localizado, más **1** que el panel de la PNT marca «Desechado» sin que se haya localizado el acuerdo.
 - En trámite sin resolución localizada en Drive: **1**.
-- Sólo consta la interposición: **2**.
+- Sólo consta la interposición: **1**.
 - Marcados «RESUELTO SIN CUMPLIMIENTO» en la PNT sin que se haya notificado el documento de resolución: **1**.
 - Recursos conocidos sólo porque el sujeto obligado los cita en su correspondencia (sin acuse ni acuerdo del garante localizado): **1**.
 - Resoluciones que revocan o modifican la respuesta del sujeto obligado: **0**.
@@ -39,7 +41,7 @@ Generador: `python3 scripts/recursos_revision.py [--reporte archivo.xlsx] [--cor
 | `SAT2609690` | `340027700068926` | Servicio de Administración Tributaria (SAT) | 2026-05-12 | 2026-05-19 | 2026-08-13 | SOBRESEE PARCIALMENTE + CONFIRMA | 62 |
 | `PRS2610007` | `340024000011226` | Prevención y Reinserción Social | 2026-05-14 | — | 2026-05-21 | DESECHA |  |
 | `STPS2610620` | `340027100027726` | Secretaría del Trabajo y Previsión Social (STPS) | 2026-05-20 | prev. 2026-05-27 | 2026-08-14 | DESECHA |  |
-| `CD2610732` | `400030200057126` | Cámara de Diputados (CD) | 2026-05-21 | — | — | Sólo consta la interposición |  |
+| `CD2610732` | `400030200057126` | Cámara de Diputados (CD) | 2026-05-21 | — | — | Desechado en PNT sin acuerdo localizado |  |
 | `STPS2611014` | `340027100027826` | Secretaría del Trabajo y Previsión Social (STPS) | 2026-05-25 | — | 2026-06-10 | DESECHA |  |
 | `PRODE2612313` | `340024200005926` | Procuraduría de la Defensa del Contribuyente (PR | 2026-05-29 | 2026-06-03 | — | Resuelto en PNT sin documento notificado |  |
 | `Poder2612894` | `771277626000139` | Poder Judicial del Estado de Veracruz | 2026-06-04 | — | 2026-11-04 | CONFIRMA |  |
@@ -68,6 +70,39 @@ El folio del INFONAVIT muestra la otra cara del mismo estatus. La identidad del 
 - **Resolución → notificación.** Cuando el correo de notificación está en Drive, el intervalo se registra en `dn_resolucion_a_notificacion`. El caso más extenso es `STPS2610620`: resolución firmada el 14/08/2026 y notificada por correo el 10/11/2026.
 - **Estatus «RESUELTO SIN CUMPLIMIENTO».** `Poder2612894` (09/11/2026) y `PRODE2612313` (11/11/2026) recorrieron tres estatus en avisos automáticos separados por uno o dos minutos. Ese estatus indica que la resolución no impone al sujeto obligado nada que cumplir. En `Poder2612894` la resolución confirmó la respuesta y el informe solicitado sigue sin entregarse; en `PRODE2612313` no se ha notificado el documento. En ambos casos queda cerrada la etapa de cumplimiento sin que el titular haya recibido el documento pedido, de modo que no existe incumplimiento que denunciar ni, en el segundo, una resolución notificada a partir de la cual impugnar.
 - **Desechamientos tempranos.** IMSS, FGR y PRS se desecharon en menos de un mes por causales de procedencia (prevención, consulta o ampliación de la solicitud); ninguno llegó al estudio de fondo.
+
+## Estatus en el panel de medios de impugnación de la PNT
+
+El panel «Mis medios de impugnación» de la PNT lista **17 recursos** al corte: 10 «Resuelto Sin Cumplimiento», 6 «Desechado», 1 «Recepción Medio de Impugnación». El panel **no asocia archivo de resolución a 17 de los 17** registros, aunque varias resoluciones sí obran en Drive porque llegaron por correo. No aparecen en el panel: `STPS2620966`, `INFON2634803`. 
+
+| Expediente | Estatus en el panel | Fecha máxima de resolución (panel) | Resolución localizada | Archivo de resolución en el panel |
+|---|---|---|---|---|
+| `FGR2607067` | Desechado | — | 2026-05-12 | no |
+| `IMSS2607051` | Desechado | — | 2026-05-08 | no |
+| `SAT2607042` | Resuelto Sin Cumplimiento | 2026-07-28 | 2026-07-24 | no |
+| `ATDT2607389` | Resuelto Sin Cumplimiento | 2026-07-30 | 2026-07-28 | no |
+| `GN2607409` | Resuelto Sin Cumplimiento | 2026-07-29 | 2026-07-28 | no |
+| `Trans2608173` | Resuelto Sin Cumplimiento | 2026-08-04 | 2026-07-24 | no |
+| `OPR2608391` | Resuelto Sin Cumplimiento | 2026-08-12 | 2026-08-06 | no |
+| `S/N-INFOCDMX` | Recepción Medio de Impugnación | — | — | no |
+| `SAT2609690` | Resuelto Sin Cumplimiento | 2026-08-14 | 2026-08-13 | no |
+| `PRS2610007` | Desechado | — | 2026-05-21 | no |
+| `STPS2610620` | Desechado | — | 2026-08-14 | no |
+| `CD2610732` | Desechado | — | — | no |
+| `STPS2611014` | Desechado | — | 2026-06-10 | no |
+| `PRODE2612313` | Resuelto Sin Cumplimiento | 2026-09-08 | — | no |
+| `Poder2612894` | Resuelto Sin Cumplimiento | 2026-11-04 | 2026-11-04 | no |
+| `CNPRD2613106` | Resuelto Sin Cumplimiento | 2026-09-08 | 2026-09-07 | no |
+| `GN2617625` | Resuelto Sin Cumplimiento | 2026-10-20 | 2026-10-16 | no |
+
+Lectura:
+
+- La etiqueta «Resuelto Sin Cumplimiento» se aplica también a recursos resueltos en sentido confirmatorio: indica que la resolución no ordenó nada que cumplir, no que se haya entregado lo solicitado.
+- Estatus del panel sin documento localizado en Drive: `CD2610732` (Desechado), `PRODE2612313` (Resuelto Sin Cumplimiento).
+- Ninguna resolución localizada es posterior a la fecha máxima que muestra el panel.
+- Fecha de presentación del panel distinta de la del acuse de interposición: `IMSS2607051` (panel 2026-04-19 [domingo], acuse 2026-04-20), `SAT2607042` (panel 2026-04-19 [domingo], acuse 2026-04-20), `STPS2611014` (panel 2026-05-24 [domingo], acuse 2026-05-25). La diferencia es de un día y coincide con presentaciones en día inhábil.
+
+La fuente es una captura del panel aportada por el titular; su huella SHA-256 consta en `estatus_panel_pnt_origen.json`. Prevalece el documento primario cuando existe.
 
 ## Cotejo del reporte de control de litigios
 

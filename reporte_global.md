@@ -1,5 +1,5 @@
 # REPORTE GLOBAL DE FISCALIZACIÓN Y TRAZABILIDAD ESTRATÉGICA — PNT
-**Fecha de Generación:** 16/11/2026 (corte de datos PNT)
+**Fecha de Generación:** 28/11/2026 (corte de datos PNT)
 **Clave de Control Interno:** REPO-PNT-GLOBAL-2026
 
 ---
@@ -23,13 +23,14 @@ Las documentales e informes públicos resultantes se integran formalmente como m
 
 ### 📑 Distribución por estatus oficial
 
-- **Terminada:** 98 (81.0%)
+- **Terminada:** 99 (81.8%)
 - **Pendiente de acreditación de la identidad:** 9 (7.4%)
-- **En proceso:** 8 (6.6%)
+- **En proceso:** 6 (5.0%)
 - **Desechada por falta de respuesta del ciudadano:** 3 (2.5%)
 - **En proceso, parcialmente competente:** 1 (0.8%)
+- **En proceso con prórroga:** 1 (0.8%)
 - **En proceso, información adicional:** 1 (0.8%)
-- **En proceso, sin identidad acreditada:** 1 (0.8%)
+- **En proceso con prevención, sin identidad acreditada:** 1 (0.8%)
 
 ### 📅 Folios por mes de recepción
 
@@ -229,14 +230,14 @@ Cada folio enlaza al paquete de adjuntos publicado por la propia PNT (URL oficia
 | `340031000240226` | FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) | 21/09/2026 | 19/10/2026 | **Pendiente de acreditación de la identidad** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/6817968467CD528251D32056A75E9521) |
 | `340025500179326` | FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) | 30/10/2026 | 01/12/2026 | **En proceso** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/4A37B5F02A0DBDBEB9CD68E646892F4A) |
 | `340025500179526` | FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) | 30/10/2026 | 01/12/2026 | **En proceso** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/C18B329BA915F4282B549D6C3A93D9F9) |
-| `340025900101626` | FED - Secretaría de Economía (SE) | 30/10/2026 | 01/12/2026 | **En proceso** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/DB9150723B675356560389E23C559988) |
-| `340026200227926` | FED - Secretaría de Gobernación (SEGOB) | 30/10/2026 | 01/12/2026 | **En proceso** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/C3BF574C0D70F3AF05A7C72EEEB1F94B) |
+| `340025900101626` | FED - Secretaría de Economía (SE) | 30/10/2026 | 15/12/2026 | **En proceso con prórroga** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/DB9150723B675356560389E23C559988) |
+| `340026200227926` | FED - Secretaría de Gobernación (SEGOB) | 30/10/2026 | 01/12/2026 | **Terminada** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/C3BF574C0D70F3AF05A7C72EEEB1F94B) |
 | `342069800181726` | FED - Secretaría de Seguridad y Protección Ciudadana | 30/10/2026 | 01/12/2026 | **En proceso** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/BFE5B5AE2ABD6B690A10D252FF9E9E31) |
 | `342259800130026` | FED - S.D.N-Guardia Nacional | 30/10/2026 | 01/12/2026 | **En proceso** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/EF8C5CD1D3B2E80F72BCDDE92F404135) |
 | `342589700061826` | FED - Centro Federal de Conciliación y Registro Laboral (CFCRL) | 30/10/2026 | 30/11/2026 | **En proceso** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/25C2FDDB18C8AC14E083E31F808720E0) |
 | `342589700061926` | FED - Centro Federal de Conciliación y Registro Laboral (CFCRL) | 30/10/2026 | 07/12/2026 | **En proceso, información adicional** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/96079766887CA83C912C7BEF383B4E75) |
 | `342746500082626` | FED - Agencia Nacional de Aduanas de México (ANAM) | 30/10/2026 | 30/11/2026 | **En proceso** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/32599935BBAC3EDC1AE34433C2BD2B86) |
-| `450024600267526` | FED - Fiscalía General de la República | 17/11/2026 | 15/12/2026 | **En proceso, sin identidad acreditada** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/ED5A3C6ACDB6737A95AF5E51639C8BDF) |
+| `450024600267526` | FED - Fiscalía General de la República | 17/11/2026 | 22/12/2026 | **En proceso con prevención, sin identidad acreditada** | [📎 PNT](https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/ED5A3C6ACDB6737A95AF5E51639C8BDF) |
 
 ## 5. RELEVANCIA JURÍDICA Y CADENA DE CUSTODIA DE ARCHIVOS
 

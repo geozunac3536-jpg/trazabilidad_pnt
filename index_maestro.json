@@ -1,18 +1,19 @@
 {
   "repositorio": "trazabilidad_pnt",
   "version": "1.1.0",
-  "corte_datos": "2026-11-16",
-  "fuente": "01_FUENTE_PNT/mis_solicitudes_pnt_20261116.xls",
-  "sha256_fuente": "f6f30924c7096e62c668fb5f4dbede826a15618fdb3a831d8b48ea18753042f1",
+  "corte_datos": "2026-11-28",
+  "fuente": "01_FUENTE_PNT/mis_solicitudes_pnt_20261128.xls",
+  "sha256_fuente": "ac71e7de387be61ab8ebeb4ec3dceab1c8f3c4773c8ba4db900e2aeba7973e6f",
   "total_folios": 121,
   "por_estatus": {
-    "Terminada": 98,
+    "Terminada": 99,
     "Pendiente de acreditación de la identidad": 9,
-    "En proceso": 8,
+    "En proceso": 6,
     "Desechada por falta de respuesta del ciudadano": 3,
     "En proceso, parcialmente competente": 1,
+    "En proceso con prórroga": 1,
     "En proceso, información adicional": 1,
-    "En proceso, sin identidad acreditada": 1
+    "En proceso con prevención, sin identidad acreditada": 1
   },
   "folios": [
     "090165926000296",
