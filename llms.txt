@@ -39,4 +39,4 @@ Cada archivo indica el documento de origen, su huella SHA-256 y el método de ex
 - [Método del avance documental](https://geozunac3536-jpg.github.io/trazabilidad_pnt/06_AVANCES_ENTREGAS/LEEME.md)
 - [Aviso sobre datos personales](https://geozunac3536-jpg.github.io/trazabilidad_pnt/AVISO_DATOS_PERSONALES.md)
 - DOI del repositorio (todas las versiones): https://doi.org/10.5281/zenodo.20332221 · Estudio base: https://doi.org/10.5281/zenodo.20331856 · Código: https://github.com/geozunac3536-jpg/trazabilidad_pnt · Licencia CC BY-NC-SA 4.0
-- Autor: Genaro Carrasco Ozuna · ORCID https://orcid.org/0009-0005-6358-9910 · ResearcherID OSH-8541-2025 · contacto ge_caoz@synctron.net
+- Autor: Genaro Carrasco Ozuna · ORCID https://orcid.org/0009-0005-6358-9910 · ResearcherID OSH-8541-2025 · Google Scholar https://scholar.google.com/citations?hl=es&user=hgPKnlAAAAAJ · contacto ge_caoz@synctron.net

@@ -27,7 +27,7 @@ from collections import Counter
 BASE = "https://geozunac3536-jpg.github.io/trazabilidad_pnt/"
 REPO = "https://github.com/geozunac3536-jpg/trazabilidad_pnt"
 # Perfil de Google Scholar del autor: se agrega a los datos estructurados cuando se capture aquí.
-SCHOLAR = ""
+SCHOLAR = "https://scholar.google.com/citations?hl=es&user=hgPKnlAAAAAJ"
 
 ADVERTENCIA = (
     "«Terminada» no significa «respondida de fondo». En la Plataforma Nacional de Transparencia, «Terminada» es una "
@@ -400,7 +400,7 @@ Cada archivo indica el documento de origen, su huella SHA-256 y el método de ex
 - [Método del avance documental]({BASE}06_AVANCES_ENTREGAS/LEEME.md)
 - [Aviso sobre datos personales]({BASE}AVISO_DATOS_PERSONALES.md)
 - DOI del repositorio (todas las versiones): https://doi.org/10.5281/zenodo.20332221 · Estudio base: https://doi.org/10.5281/zenodo.20331856 · Código: {REPO} · Licencia CC BY-NC-SA 4.0
-- Autor: Genaro Carrasco Ozuna · ORCID https://orcid.org/0009-0005-6358-9910 · ResearcherID OSH-8541-2025 · contacto ge_caoz@synctron.net
+- Autor: Genaro Carrasco Ozuna · ORCID https://orcid.org/0009-0005-6358-9910 · ResearcherID OSH-8541-2025 · Google Scholar {SCHOLAR} · contacto ge_caoz@synctron.net
 """
     open("llms.txt", "w", encoding="utf-8").write(llms)
     full = [llms, "\n---\n# Contraste (JSON)\n", json.dumps(contraste, ensure_ascii=False, indent=1), "\n---\n"]
