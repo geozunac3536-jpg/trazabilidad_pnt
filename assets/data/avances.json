@@ -1,0 +1,278 @@
+{
+ "corte": "02/12/2026",
+ "bloque": "Solicitudes coordinadas ingresadas el 30/10/2026",
+ "metodo": "Los datos de «Avance documentado» (oficio, área y fecha) se cotejaron contra el texto de cada documento de respuesta, con reconocimiento óptico cuando el PDF es una imagen. El estatus oficial de la PNT sólo cambia con la siguiente exportación oficial. El «Análisis del titular» resume los reportes forenses que el titular elaboró por cada ejercicio; no forma parte de la respuesta del sujeto obligado.",
+ "entregas": [
+  {
+   "folio": "342589700061826",
+   "clave": "PNT_01",
+   "materia": "Contratos colectivos, reglamentos interiores y registros de conciliación",
+   "avance": "Respuesta recibida",
+   "fecha_avance": "30/11/2026",
+   "documentos": [
+    {
+     "oficio": "CFCRL/CGRCC-44.11/0160/2026",
+     "area": "Coordinación General de Registro de Contratos Colectivos",
+     "fecha": "30/11/2026"
+    }
+   ],
+   "enlaces": [
+    {
+     "texto": "Solicitud y anexo (PDF)",
+     "url": "https://drive.google.com/file/d/176wauKtriWM1ziuYikPHQFUA8_e5I40X/view"
+    },
+    {
+     "texto": "Respuesta del CFCRL (PDF, 26 págs.)",
+     "url": "https://drive.google.com/file/d/1tF7C7dtlemp_1cpNQR0H9L3QdsvNsVAm/view"
+    }
+   ],
+   "analisis_titular": {
+    "hallazgos": [
+     "Correcaminos Tucán, S.A. de C.V. no cuenta con contrato colectivo de trabajo ni reglamento interior de trabajo depositado.",
+     "Transportes Narcea, S.A. de C.V. registra antecedentes históricos previos transferidos por Juntas en repositorio público (incluidos CC-7294-2007-XXIII en Amatlán de los Reyes, Veracruz, y CE/0/695/2004 en Toluca), sin contratos legitimados nuevos bajo el CFCRL.",
+     "Recurso Confiable, S.A. de C.V. cuenta con Reglamento Interior de Trabajo registrado el 14/07/2022 en Querétaro (folio CFCRL-REGLAMENTO-20220614-21226-5027), consultable en repositorio.centrolaboral.gob.mx."
+    ],
+    "observaciones": [
+     "La portada afirma anexar respuesta de la Coordinación General de Conciliación Colectiva, pero la omite y duplica las 9 páginas del oficio de Contratos Colectivos.",
+     "Falta de identificación expresa de cláusulas del numeral 3 sobre evaluaciones privadas o transferencia de datos de operadores, remitiendo al solicitante a consultar por sí mismo el portal público."
+    ]
+   }
+  },
+  {
+   "folio": "340025900101626",
+   "clave": "PNT_02",
+   "materia": "Ley de Cámaras Empresariales, convenio CANACAR–ANERPV y registros SIEM",
+   "avance": "Ampliación de plazo notificada",
+   "fecha_avance": "24/11/2026",
+   "documentos": [
+    {
+     "oficio": "Sin número (Unidad de Transparencia)",
+     "area": "Unidad de Transparencia",
+     "fecha": "24/11/2026"
+    }
+   ],
+   "enlaces": [
+    {
+     "texto": "Solicitud y anexo (PDF)",
+     "url": "https://drive.google.com/file/d/1miZ4xGFVFPbo24SbB3th9kZodceZEx-X/view"
+    },
+    {
+     "texto": "Aviso de ampliación de plazo (PDF)",
+     "url": "https://drive.google.com/file/d/1X08O-j1X7AbI_JGWHG12Kl3K6NXY1aH3/view"
+    },
+    {
+     "texto": "Reporte forense del ejercicio (.xlsx)",
+     "url": "https://drive.google.com/file/d/1p1axAqbGzVZtWCDpr-wUQngeVb-suFyJ/view"
+    }
+   ],
+   "analisis_titular": {
+    "hallazgos": [
+     "Admisión tácita de competencia sobre los 8 numerales de la Ley de Cámaras Empresariales y sus Confederaciones y del SIEM tras precluir plazos de incompetencia (05/11/2026) y prevención (09/11/2026).",
+     "Confesión intraprocesal de localización de acervo: declara que el área competente realiza 'análisis pormenorizado de la información requerida' para cumplir con el artículo 131 de la LGTAIP."
+    ],
+    "observaciones": [
+     "Comunicado sin número de oficio, sin nombre ni cargo de persona servidora pública y sin firma autógrafa o electrónica.",
+     "Omisión de adjuntar resolución aprobatoria fundada y motivada del Comité de Transparencia (Vigésima tercera Sesión Extraordinaria del 24/11/2026) y remisión futura a liga genérica de actas.",
+     "Referencia en singular a 'el área competente', con riesgo de omisión de turno a Asuntos Jurídicos y áreas organizadoras del convenio CANACAR-ANERPV de agosto de 2026."
+    ]
+   }
+  },
+  {
+   "folio": "340025500179326",
+   "clave": "PNT_03",
+   "materia": "Licencia Federal de Conductor: tratamiento y transferencias de datos, consulta por particulares",
+   "avance": "Respuesta recibida",
+   "fecha_avance": "01/12/2026",
+   "documentos": [
+    {
+     "oficio": "Carátula sin número",
+     "area": "Unidad de Transparencia",
+     "fecha": "01/12/2026"
+    },
+    {
+     "oficio": "048/2026",
+     "area": "DGAF — Dirección Ejecutiva de Asuntos Jurídicos",
+     "fecha": "17/11/2026"
+    },
+    {
+     "oficio": "4.4.1.1.2.-146",
+     "area": "DGPMPT — Subdirección de Planeación y Desarrollo",
+     "fecha": "20/11/2026"
+    },
+    {
+     "oficio": "4.4.1.1.2.-152 (alcance 2)",
+     "area": "DGPMPT — Subdirección de Planeación y Desarrollo",
+     "fecha": "01/12/2026"
+    }
+   ],
+   "enlaces": [
+    {
+     "texto": "Solicitud y anexo (PDF)",
+     "url": "https://drive.google.com/file/d/10J_KqQKYTElFybrJWitrBxz8Ayaw3rgb/view"
+    },
+    {
+     "texto": "Respuesta completa (ZIP, 6 PDF)",
+     "url": "https://drive.google.com/file/d/1mqelAziiWPmjLtdPlE-u38YYFVMogQ6X/view"
+    }
+   ],
+   "analisis_titular": {
+    "hallazgos": [
+     "Avisos de Privacidad Integral y Simplificado de DGPMPT (actualización 20/05/2024) prohíben transferencias adicionales de datos personales salvo requerimientos fundados y motivados de autoridad competente (art. 70 LGPDPPSO).",
+     "DGPMPT certifica en Oficio 4.4.1.1.2.-152 que no maneja los conceptos de 'No recomendable' y 'No Aprobado', y no registra quejas por evaluaciones privadas.",
+     "DGAF certifica en Oficio 048/2026 que no ha generado convenios, contratos, autorizaciones o interfaces con particulares, cámaras ni Recurso Confiable para consultar o recibir datos de licencias federales (numeral 2), ni circulares a permisionarios sobre evaluaciones privadas (numeral 5)."
+    ],
+    "observaciones": [
+     "Exclusión de turno a la Unidad de Asuntos Jurídicos, Centros SICT estatales y secretariado técnico de comités de normalización.",
+     "Entrega de oficios en imagen escaneada y enlaces web con errores tipográficos para los Avisos de Privacidad de DGAF.",
+     "Omisión de entrega del oficio intermedio del 27/11/2026 referido en el texto del Alcance 2.",
+     "Silencio de DGPMPT en numerales 2, 3 y 5, e indebido deslinde de DGAF en numeral 4."
+    ]
+   }
+  },
+  {
+   "folio": "342746500082626",
+   "clave": "PNT_04",
+   "materia": "Evaluación de confiabilidad a sujetos externos y acceso a recintos aduaneros",
+   "avance": "Respuesta recibida",
+   "fecha_avance": null,
+   "documentos": [
+    {
+     "oficio": "Sin número",
+     "area": "Dirección de Evaluación de la Confiabilidad",
+     "fecha": "No visible en el documento"
+    }
+   ],
+   "enlaces": [
+    {
+     "texto": "Solicitud y anexo (PDF)",
+     "url": "https://drive.google.com/file/d/1eY6j1Pn8LBxUMiMTrnxGG4x0aR-aOpBn/view"
+    },
+    {
+     "texto": "Respuesta de la ANAM (PDF)",
+     "url": "https://drive.google.com/file/d/1cQEmd9BdS3_VcHAJshMmPszV7qt55qC2/view"
+    }
+   ],
+   "analisis_titular": {
+    "hallazgos": [
+     "ANAM precisa que, respecto de servicios prestados por terceros contratados por la Agencia, únicamente considera las evaluaciones realizadas dentro de dicha relación contractual institucional, por lo que NO toma en cuenta evaluaciones practicadas por empresas o particulares sin vínculo contractual con ANAM (descartando validez aduanera a listas privadas como R-Control).",
+     "El acceso, consulta y tratamiento de los expedientes de confiabilidad de ANAM está restringido exclusivamente a personas servidoras públicas facultadas para fines institucionales conforme a su Aviso de Privacidad (Anexo 2)."
+    ],
+    "observaciones": [
+     "Invocación del Criterio SO/007/2019 para entregar pronunciamiento interno sin firma autógrafa visible.",
+     "Declaración de que la documentación soporte señalada no obra en los archivos de la Dirección de Evaluación de la Confiabilidad sin acompañar acta del Comité de Transparencia."
+    ]
+   }
+  },
+  {
+   "folio": "340026200227926",
+   "clave": "PNT_S2",
+   "materia": "Mesas con organizaciones del autotransporte, pliegos petitorios y convenios",
+   "avance": "Respuesta recibida",
+   "fecha_avance": null,
+   "documentos": [
+    {
+     "oficio": "SEGOB/UGAJ/DGCCC/6929/2026",
+     "area": "Dirección General de lo Consultivo y de Contratos y Convenios",
+     "fecha": "25/11/2026"
+    }
+   ],
+   "enlaces": [
+    {
+     "texto": "Solicitud y anexo (PDF)",
+     "url": "https://drive.google.com/file/d/1BlxVWMOilsuD0GsQcjXvcq2pesg5hRMq/view"
+    },
+    {
+     "texto": "Respuesta de la SEGOB (PDF)",
+     "url": "https://drive.google.com/file/d/1A9A5j-HkTEhNEdavb0kttlwC9WmYfEJU/view"
+    }
+   ],
+   "analisis_titular": {
+    "hallazgos": [
+     "SEGOB no exhibió ningún convenio, acuerdo gremial, minuta ni pliego petitorio con cámaras o sindicatos del autotransporte que reconozca, avale o regule a Recurso Confiable (R-Control) u Ópalo.",
+     "Al remitir a 5 comunicados oficiales de prensa sobre las mesas de noviembre y diciembre de 2025, confirmó oficialmente la realización de las reuniones interinstitucionales que la Guardia Nacional negó tener registradas en el folio hermano 342259800130026."
+    ],
+    "observaciones": [
+     "Autoexclusión de la Dirección General de lo Consultivo y de Contratos y Convenios (DGCCC), cuyo titular firma la respuesta sin buscar convenios en su propio archivo.",
+     "Entrega circular de 5 ligas a boletines de prensa en el numeral 1 y silencio absoluto en los numerales 2, 3, 4, 5, 6 y 7.",
+     "Ocultamiento del oficio interno SG/UG/DA/SA/207/2026 y de los oficios regionales 226/2026, 134/2026 y 129/2026, sin resolución del Comité de Transparencia."
+    ]
+   }
+  },
+  {
+   "folio": "340025500179526",
+   "clave": "PNT_06",
+   "materia": "Autorización Expresa 0383942, registro vehicular, verificación físico-mecánica y boletas SIAF",
+   "avance": "Respuesta recibida",
+   "fecha_avance": "01/12/2026",
+   "documentos": [
+    {
+     "oficio": "Carátula sin número",
+     "area": "Unidad de Transparencia",
+     "fecha": "01/12/2026"
+    },
+    {
+     "oficio": "099/2026",
+     "area": "DGAF — Dirección Ejecutiva de Asuntos Jurídicos",
+     "fecha": "01/12/2026"
+    }
+   ],
+   "enlaces": [
+    {
+     "texto": "Solicitud y anexo (PDF)",
+     "url": "https://drive.google.com/file/d/1ErUVYVtVBle1WpjLS9i_8ctWwea8uvHX/view"
+    },
+    {
+     "texto": "Respuesta completa (ZIP, 2 PDF)",
+     "url": "https://drive.google.com/file/d/1HDYnfJDMkR6GRUxOBXm23ck2xuB9BY6D/view"
+    }
+   ],
+   "analisis_titular": {
+    "hallazgos": [
+     "Cero visitas de inspección practicadas por la Dirección Ejecutiva de Supervisión a Transportes Narcea y Correcaminos Tucán entre 2020 y 2026.",
+     "18 boletas de infracción registradas en el SIAF (11 de Transportes Narcea y 7 de Correcaminos Tucán), incluyendo 2 boletas de Correcaminos Tucán en 2025 y 1 en 2026 que acreditan continuidad operativa posterior a la carta patronal de absorción del 14/06/2025.",
+     "Dirección de Trámites afirma que el SIAF no cuenta con módulo de consulta por número de engomado de Autorización Expresa (0383942)."
+    ],
+    "observaciones": [
+     "Omisión total de respuesta a los numerales 2, 3, 4, 5 y 6 (padrón de unidades, altas/bajas entre ambas morales, remolques armados/reconstruidos y normativa de doble remolque).",
+     "Evasión de numerales 7, 8 y 9 mediante dos enlaces impresos a un visor genérico de Google Maps.",
+     "Falta de turno a los Centros SICT estatales (incluido Centro SICT Veracruz) pese a invocar el art. 47 fr. XVIII del Reglamento Interior.",
+     "Recorte temporal a 2020-2026 cuando el Apartado II pidió desde el 01/01/2018."
+    ]
+   }
+  },
+  {
+   "folio": "342259800130026",
+   "clave": "PNT_07",
+   "materia": "Mesas con cámaras del autotransporte, botón de pánico y operativos de acompañamiento",
+   "avance": "Respuesta recibida",
+   "fecha_avance": "01/12/2026",
+   "documentos": [
+    {
+     "oficio": "GN/UAJT/UT/2963/2026",
+     "area": "Unidad de Asuntos Jurídicos y Transparencia",
+     "fecha": "01/12/2026"
+    }
+   ],
+   "enlaces": [
+    {
+     "texto": "Solicitud y anexo (PDF)",
+     "url": "https://drive.google.com/file/d/1BkdpxKGFxRNf97AS6pVh5ddsQjOLuUOJ/view"
+    },
+    {
+     "texto": "Respuesta de la Guardia Nacional (PDF)",
+     "url": "https://drive.google.com/file/d/1jiDfL00YdyrQqM6k1J-Kspy1OmA1-PGJ/view"
+    }
+   ],
+   "analisis_titular": {
+    "hallazgos": [
+     "Subjefatura Operativa y Dirección General de Seguridad en Carreteras e Instalaciones declaran tras búsqueda en archivos de trámite, concentración, registros internos y libros de gobierno no contar con registro ni documento relacionado con convenios, protocolos o intercambios de información sobre operadores con cámaras, ANERPV o plataformas como R-Control."
+    ],
+    "observaciones": [
+     "Negativa en bloque sin atender los 7 numerales por separado ni expresar conteos en cero.",
+     "Ausencia de resolución confirmatoria de inexistencia del Comité de Transparencia frente a hechos públicos acreditados (495 reuniones anunciadas el 28/11/2025 y acuerdos del 18/12/2025 sobre botón de pánico).",
+     "Exclusión de búsqueda en el área jurídica de convenios/contratos y en el área de protección de datos personales, y omisión de adjuntar los oficios internos de las dos áreas operativas."
+    ]
+   }
+  }
+ ]
+}

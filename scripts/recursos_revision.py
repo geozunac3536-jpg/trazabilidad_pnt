@@ -415,6 +415,8 @@ details summary{{cursor:pointer;font-size:.76rem;color:var(--navy)}} details ul{
 footer{{padding:16px 28px;font-size:.75rem;color:var(--muted)}}
 @media(max-width:700px){{header,.stats,.note,.wrap,footer{{padding-left:12px;padding-right:12px}}}}
 </style>
+<link rel="stylesheet" href="assets/css/tcds_oscuro.css">
+<meta name="theme-color" content="#0a1220">
 </head>
 <body>
 <header>
@@ -442,8 +444,10 @@ footer{{padding:16px 28px;font-size:.75rem;color:var(--muted)}}
 document.querySelectorAll('.stat-card').forEach(c=>c.addEventListener('click',()=>{{
 document.querySelectorAll('.stat-card').forEach(x=>x.classList.remove('on'));c.classList.add('on');
 const f=c.dataset.f;document.querySelectorAll('tbody tr').forEach(r=>{{r.style.display=(!f||r.dataset.estado===f)?'':'none'}});}}));
-if(location.hash){{const t=document.querySelector(location.hash);if(t){{t.style.background='#fff7e0';t.scrollIntoView();}}}}
+if(location.hash){{const t=document.querySelector(location.hash);if(t){{t.style.background='rgba(217,164,65,.14)';t.scrollIntoView();}}}}
 </script>
+<script src="assets/js/fondo_granular.js" defer></script>
+<script src="assets/js/reloj_tcds_adorno.js" defer></script>
 </body>
 </html>
 """

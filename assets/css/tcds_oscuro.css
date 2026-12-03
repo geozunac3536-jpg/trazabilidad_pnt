@@ -1,0 +1,142 @@
+/* Tema oscuro común — Trazabilidad PNT
+   Se carga después de los estilos propios de cada página, por lo que sus reglas prevalecen.
+   Superficies en tinta azul, acentos heredados (vino y oro) aclarados para fondo oscuro. */
+:root {
+  --ink0: #0a1220;
+  --ink1: #101b2d;
+  --ink2: #17253c;
+  --ink3: #1e2f4b;
+  --line: #2a3a55;
+  --line-soft: #1f2d45;
+  --text: #e3e8f1;
+  --muted: #8e9bb3;
+  --cyan: #35e0ff;
+  --gold: #d9a441;
+  --vino: #c2477f;
+  --navy: #4d7fd6;
+  --green: #3fbf7f;
+  --gray-bg: #0a1220;
+  --border: #2a3a55;
+  --st-terminada: #3fbf7f;
+  --st-proceso: #4d9dff;
+  --st-prorroga: #a98bff;
+  --st-pendiente: #f06a6a;
+  --st-prevencion: #ff9a4d;
+  --st-parcial: #d9a441;
+  --st-espera: #3fc6e0;
+  --st-desechada: #7c879b;
+  --bevel: inset 0 1px 0 rgba(255, 255, 255, .07), inset 0 -2px 0 rgba(0, 0, 0, .45), 0 3px 0 #060b15, 0 10px 18px rgba(0, 0, 0, .32);
+  --bevel-press: inset 0 1px 0 rgba(255, 255, 255, .05), inset 0 -1px 0 rgba(0, 0, 0, .4), 0 1px 0 #060b15, 0 4px 8px rgba(0, 0, 0, .3);
+  color-scheme: dark;
+}
+
+html { background: var(--ink0); }
+body {
+  background: transparent !important;
+  color: var(--text) !important;
+}
+
+/* Fondo granular (lienzo insertado por fondo_granular.js) */
+#tcds-fondo {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(1200px 700px at 78% -10%, rgba(53, 224, 255, .06), transparent 60%),
+              radial-gradient(900px 600px at -10% 110%, rgba(194, 71, 127, .07), transparent 60%),
+              var(--ink0);
+  transition: opacity .5s ease, filter .5s ease;
+}
+body.enfoque #tcds-fondo { opacity: .45; filter: blur(1px); }
+
+a { color: var(--cyan); }
+a:hover { color: #9cf0ff; }
+::selection { background: rgba(53, 224, 255, .28); }
+:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
+/* Encabezado común (deja espacio al reloj de la esquina superior derecha) */
+header {
+  background: linear-gradient(180deg, rgba(23, 37, 60, .92), rgba(16, 27, 45, .88)) !important;
+  border-bottom: 1px solid var(--line) !important;
+  box-shadow: inset 0 -2px 0 rgba(217, 164, 65, .55);
+  color: var(--text) !important;
+  padding-right: 290px !important;
+  backdrop-filter: blur(6px);
+}
+header a { color: var(--cyan) !important; }
+header .sub { color: var(--muted); opacity: 1 !important; }
+
+/* Tarjetas de conteo con relieve */
+.stats {
+  background: transparent !important;
+  border-bottom: 1px solid var(--line-soft) !important;
+}
+.stat-card {
+  background: linear-gradient(180deg, var(--ink3), var(--ink2)) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 2px !important;
+  box-shadow: var(--bevel);
+  color: var(--text) !important;
+  transition: transform .12s ease, box-shadow .12s ease, border-color .12s ease;
+}
+.stat-card:hover { border-color: #3d5277 !important; }
+.stat-card:active { transform: translateY(2px); box-shadow: var(--bevel-press); }
+.stat-card.on { outline: none !important; border-color: var(--cyan) !important; }
+.stat-card .lbl { color: var(--muted) !important; }
+.stat-card.rr, .stat-card.ca { text-decoration: none; }
+.stat-card.rr .num { color: var(--vino) !important; }
+.stat-card.ca .num { color: var(--cyan) !important; }
+
+/* Recursos de revisión */
+.c-all .num { color: var(--text) !important; }
+.c-res .num { color: var(--st-terminada) !important; }
+.c-des .num { color: var(--st-desechada) !important; }
+.c-tra .num { color: var(--gold) !important; }
+.c-int .num { color: var(--st-espera) !important; }
+.c-snd .num { color: var(--st-prevencion) !important; }
+.c-cit .num { color: var(--st-prorroga) !important; }
+.c-rev .num { color: var(--vino) !important; }
+.note, footer { color: var(--muted) !important; }
+table {
+  background: rgba(16, 27, 45, .88) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 2px !important;
+}
+th { background: var(--ink3) !important; color: var(--text) !important; border-bottom: 1px solid var(--line); }
+td { border-top-color: var(--line-soft) !important; color: var(--text); }
+tr:target td, tr[style*="background"] td { background: rgba(217, 164, 65, .10); }
+.folio, .muted { color: var(--muted) !important; }
+.badge.res { background: rgba(63, 191, 127, .14) !important; color: var(--st-terminada) !important; }
+.badge.des { background: rgba(124, 135, 155, .18) !important; color: #b7c0cf !important; }
+.badge.tra { background: rgba(217, 164, 65, .14) !important; color: var(--gold) !important; }
+.badge.int { background: rgba(63, 198, 224, .14) !important; color: var(--st-espera) !important; }
+.badge.snd { background: rgba(255, 154, 77, .14) !important; color: var(--st-prevencion) !important; }
+.badge.cit { background: rgba(169, 139, 255, .16) !important; color: var(--st-prorroga) !important; }
+details summary { color: var(--cyan) !important; }
+
+/* Cerco adicional */
+nav { background: rgba(16, 27, 45, .85) !important; border-bottom: 1px solid var(--line) !important; }
+nav a { color: var(--cyan) !important; }
+.card {
+  background: linear-gradient(180deg, rgba(30, 47, 75, .92), rgba(23, 37, 60, .92)) !important;
+  border: 1px solid var(--line) !important;
+  border-left: 3px solid var(--vino) !important;
+  border-radius: 2px !important;
+  box-shadow: var(--bevel);
+}
+.card h2 { color: var(--text) !important; }
+.tag { color: var(--vino) !important; border-color: var(--vino) !important; border-radius: 2px !important; }
+.via, .src { color: var(--muted) !important; }
+.estado { background: rgba(217, 164, 65, .10) !important; border: 1px solid rgba(217, 164, 65, .3); border-radius: 2px !important; }
+li.manifestacion_del_titular { background: rgba(169, 139, 255, .10) !important; }
+li.consulta_no_oficial { background: rgba(217, 164, 65, .10) !important; }
+.lectura { border-top-color: var(--line) !important; }
+code { background: rgba(255, 255, 255, .06); padding: 0 4px; border-radius: 2px; }
+
+@media (max-width: 700px) {
+  header { padding-right: 64px !important; }
+}
+@media print {
+  #tcds-fondo { display: none; }
+  html, body { background: #fff !important; color: #000 !important; }
+}

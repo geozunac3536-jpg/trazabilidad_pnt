@@ -84,6 +84,14 @@
         "sha256": "cc903079fc10165962d367c4f160b01906819c4b1dd545c8b9b6054219dcaa3d"
       },
       {
+        "ruta": "06_AVANCES_ENTREGAS/LEEME.md",
+        "sha256": "ca4ce84c656ce67e10639956bf1ce1e139a048dd21380f1a2d26e05314c21281"
+      },
+      {
+        "ruta": "06_AVANCES_ENTREGAS/avances_20261202.csv",
+        "sha256": "c579a577be1fef61fee96cd3b810b867665de0d2c01604a25c200ad78bf5edaa"
+      },
+      {
         "ruta": "AVISO_DATOS_PERSONALES.md",
         "sha256": "58bf6d37d5c1561ed9f4efd10b4244243b501cb1f0cbacae23c6f32c72135f22"
       },
@@ -94,6 +102,10 @@
       {
         "ruta": "CAMBIOS_20261128.md",
         "sha256": "14bc8e6c8b6a774075aee4399cfaaaa32345a090ac3e2932658b3af92ca0afc0"
+      },
+      {
+        "ruta": "CAMBIOS_20261203.md",
+        "sha256": "0aca8b3a41189e1c6354cc869620fb9bcba1a71b461cd9537bc09d6d5b423b9b"
       },
       {
         "ruta": "CITATION.cff",
@@ -108,8 +120,24 @@
         "sha256": "844088af50f1c4ac6017673408e8132b00396b7b7d67b35bd57cc0a5489fcda2"
       },
       {
+        "ruta": "assets/css/tcds_oscuro.css",
+        "sha256": "645587767acbf366061cae7574737a7151e7e0b250d6e47982a65a74ddd8e11e"
+      },
+      {
+        "ruta": "assets/data/avances.json",
+        "sha256": "c6f4f7b86fe6423ff616fdfe29e9cf3c77fd024a9a968c6e8119ede6ea33e032"
+      },
+      {
+        "ruta": "assets/js/fondo_granular.js",
+        "sha256": "13571cc4a68a7ad93f482f08289ee0541ffe17d60109826d321546c1ad763fc7"
+      },
+      {
+        "ruta": "assets/js/reloj_tcds_adorno.js",
+        "sha256": "881783c83fa36e116b4e9b2427fd1b99e7faa4e919db6bd093607f73a9199456"
+      },
+      {
         "ruta": "cerco_adicional.html",
-        "sha256": "a8f0e66c60dbb2b1318414b7aef638bd353bd4200bf00d06ba0b96241cfde280"
+        "sha256": "84c20b7bda9fb979bf0361a81f99c17d2691c0e46b43015fb19f5897e2d8365b"
       },
       {
         "ruta": "concentrado_general.md",
@@ -145,7 +173,7 @@
       },
       {
         "ruta": "index.html",
-        "sha256": "1094a85abe7e38cc80ed9a7886b02abfa628c003afebd5b5595ceebf0d78ddb2"
+        "sha256": "c3df33b66ca3e821a7cc7f8188b72f9f19826a18388cc04711881774ab7cc0ce"
       },
       {
         "ruta": "index_maestro.json",
@@ -157,7 +185,7 @@
       },
       {
         "ruta": "recursos_revision.html",
-        "sha256": "9f0efc4b7e066e5beee89cb30b021cc8c0b0ecaf6934da84f06793f341b59b09"
+        "sha256": "ab57ee78a1c6ed81365c0c4c43354ea6ee8c1d55be330067ef543defc65fba75"
       },
       {
         "ruta": "reporte_global.md",
@@ -177,11 +205,11 @@
       },
       {
         "ruta": "scripts/cerco_adicional.py",
-        "sha256": "060e84758205ee8e676504c887df3d17957d6363ea4ea84f39b0e04baf3baecc"
+        "sha256": "6609d50f9620bcd26da9f7d0a7d344724747266add0e30565e488cfda477cbb4"
       },
       {
         "ruta": "scripts/recursos_revision.py",
-        "sha256": "ddbe4f900c47aff22dc7b41476346fdb79c97f3f308712a2252a4293259f289f"
+        "sha256": "5668dee931b6b894dc53bf95242f480add5a5e74400a3d4e48adbc4b892882f3"
       },
       {
         "ruta": "timeline.md",
