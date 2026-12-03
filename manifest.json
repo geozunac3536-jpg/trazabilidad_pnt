@@ -129,7 +129,7 @@
       },
       {
         "ruta": "assets/js/fondo_granular.js",
-        "sha256": "13571cc4a68a7ad93f482f08289ee0541ffe17d60109826d321546c1ad763fc7"
+        "sha256": "b3c12466c825c1f899d93e14af87ef5795b07551e8520fbaa121d0da007dbce5"
       },
       {
         "ruta": "assets/js/geodesica_trazabilidad.js",
@@ -141,7 +141,7 @@
       },
       {
         "ruta": "cerco_adicional.html",
-        "sha256": "84c20b7bda9fb979bf0361a81f99c17d2691c0e46b43015fb19f5897e2d8365b"
+        "sha256": "4af55169c73fbbaa201da6da79873b01b3e7b911bfe013100c0aa28bfac691a3"
       },
       {
         "ruta": "concentrado_general.md",
@@ -1141,7 +1141,7 @@
       },
       {
         "ruta": "datos/huellas.json",
-        "sha256": "901d5e5b364c2fd73a9e9c7695672ed7e0894979b3c6724482ba43e352c61af8"
+        "sha256": "1e699984a927b2ff9c22953c60f7a6f2f847548670212a69631d64a9181767ca"
       },
       {
         "ruta": "datos/textos/340025500179326/aviso_privacidad_integral_DGPMPT.txt",
@@ -1225,7 +1225,7 @@
       },
       {
         "ruta": "index.html",
-        "sha256": "23dd2c97d15c75604cee68ea21b36366b529f9dfd8e6e28fbda166a6f246b198"
+        "sha256": "295cc4ba6b1d5957676f234456835fcb8b45ce9f1bd924a2c78d8007cf33f38c"
       },
       {
         "ruta": "index_maestro.json",
@@ -1245,7 +1245,7 @@
       },
       {
         "ruta": "recursos_revision.html",
-        "sha256": "ab57ee78a1c6ed81365c0c4c43354ea6ee8c1d55be330067ef543defc65fba75"
+        "sha256": "d43c4ca89899d262670c142dd57096286ef981817f254adf671775f5a7803bb0"
       },
       {
         "ruta": "reporte_global.md",
@@ -1265,11 +1265,11 @@
       },
       {
         "ruta": "scripts/cerco_adicional.py",
-        "sha256": "6609d50f9620bcd26da9f7d0a7d344724747266add0e30565e488cfda477cbb4"
+        "sha256": "20f37b5861dc8f9a28d9da94cb6819dcaee0963517ff08d12fd5adeeab51aa9e"
       },
       {
         "ruta": "scripts/recursos_revision.py",
-        "sha256": "5668dee931b6b894dc53bf95242f480add5a5e74400a3d4e48adbc4b892882f3"
+        "sha256": "b53e53098c4392da2e1ed966c8b3513efa9fe88fb17be0a493d2109e2c367056"
       },
       {
         "ruta": "scripts/zona_maquinas.py",
@@ -1285,7 +1285,7 @@
       },
       {
         "ruta": "verificador.html",
-        "sha256": "2a114bce72f36f8163b43bfbaaaf4e9b50a1b8a9622e03c16136384ab703316e"
+        "sha256": "47c324d327da4279d9ca03720463d3ff6eb87824e920f647e762e52166f951d0"
       }
     ]
   }
