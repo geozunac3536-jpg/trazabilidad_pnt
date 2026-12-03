@@ -12,6 +12,8 @@ Todo lo de esta zona es texto plano o datos estructurados: no requiere ejecutar 
 - [folios.json](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/folios.json): los 121 folios con estatus, respuesta registrada, marcas textuales, recurso de revisión, avance y valoración del titular cuando existe.
 - [folios.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/folios.csv): resumen tabular.
 - [contraste.json](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/contraste.json): cifras oficiales frente a lo que contienen las respuestas.
+- [grafo_remisiones.json](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/grafo_remisiones.json) y [aristas_remision.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/aristas_remision.csv): remisiones entre sujetos obligados con el fragmento literal que las sustenta.
+- [huellas.json](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/huellas.json): huellas SHA-256 de documentos oficiales y archivos del repositorio; verificación local en [verificador.html](https://geozunac3536-jpg.github.io/trazabilidad_pnt/verificador.html).
 - [Ficha por folio en Markdown](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/README.md): `datos/folios/<folio>.md` y `.json`.
 - [recursos_revision.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/04_RECURSOS_REVISION/recursos_revision.csv) y [actuaciones_rr.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/04_RECURSOS_REVISION/actuaciones_rr.csv).
 - [procedimientos.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/05_CERCO_ADICIONAL/procedimientos.csv): vías fuera de la PNT.
@@ -36,5 +38,5 @@ Cada archivo indica el documento de origen, su huella SHA-256 y el método de ex
 ## Método y citas
 - [Método del avance documental](https://geozunac3536-jpg.github.io/trazabilidad_pnt/06_AVANCES_ENTREGAS/LEEME.md)
 - [Aviso sobre datos personales](https://geozunac3536-jpg.github.io/trazabilidad_pnt/AVISO_DATOS_PERSONALES.md)
-- DOI: https://doi.org/10.5281/zenodo.20331856 · Código: https://github.com/geozunac3536-jpg/trazabilidad_pnt · Licencia CC BY-NC-SA 4.0
-- Autor: Genaro Carrasco Ozuna, ORCID https://orcid.org/0009-0005-6358-9910
+- DOI del repositorio (todas las versiones): https://doi.org/10.5281/zenodo.20332221 · Estudio base: https://doi.org/10.5281/zenodo.20331856 · Código: https://github.com/geozunac3536-jpg/trazabilidad_pnt · Licencia CC BY-NC-SA 4.0
+- Autor: Genaro Carrasco Ozuna · ORCID https://orcid.org/0009-0005-6358-9910 · ResearcherID OSH-8541-2025 · contacto ge_caoz@synctron.net

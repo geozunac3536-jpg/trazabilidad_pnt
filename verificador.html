@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grafo de remisiones y verificador de huellas — Trazabilidad PNT</title>
+<meta name="description" content="Verifique localmente la huella SHA-256 de un documento oficial y consulte el grafo de remisiones entre sujetos obligados del registro PNT.">
+<link rel="canonical" href="https://geozunac3536-jpg.github.io/trazabilidad_pnt/verificador.html">
+<meta name="theme-color" content="#0a1220">
+<link rel="stylesheet" href="assets/css/tcds_oscuro.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; font-size: 14px; line-height: 1.5; min-height: 100vh; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  header { padding: 22px 32px 18px; }
+  header h1 { font-size: 1.3rem; font-weight: 650; }
+  header .sub { font-size: .82rem; margin-top: 4px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 18px 24px 40px; display: grid; gap: 18px; }
+  .panel { background: linear-gradient(180deg, rgba(30,47,75,.92), rgba(16,27,45,.92)); border: 1px solid var(--line); border-radius: 2px; box-shadow: var(--bevel); padding: 18px 20px; }
+  .panel h2 { font-size: 1.02rem; font-weight: 650; margin-bottom: 4px; }
+  .nota { font-size: .78rem; color: var(--muted); max-width: 90ch; margin-bottom: 12px; }
+  .zona { display: grid; place-items: center; text-align: center; min-height: 120px; border: 1px dashed #3d5277; border-radius: 2px; padding: 16px; cursor: pointer; color: #c3cbdb; transition: border-color .15s, background .15s; }
+  .zona.sobre, .zona:hover { border-color: var(--cyan); background: rgba(53,224,255,.05); }
+  .fila { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  input[type=text], select { background: var(--ink1); color: var(--text); border: 1px solid var(--line); border-radius: 2px; padding: 8px 10px; font: inherit; font-size: .84rem; box-shadow: inset 0 2px 4px rgba(0,0,0,.35); }
+  input[type=text] { flex: 1; min-width: 240px; }
+  select { max-width: 100%; }
+  .btn3d { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .82rem; font-weight: 600; color: var(--text); cursor: pointer; padding: 8px 14px; background: linear-gradient(180deg, #24385a, #1a2a44); border: 1px solid #34496d; border-radius: 2px; box-shadow: var(--bevel); text-decoration: none; }
+  .btn3d:hover { border-color: var(--cyan); }
+  .btn3d:active { transform: translateY(2px); box-shadow: var(--bevel-press); }
+  .resultado { margin-top: 14px; font-size: .86rem; }
+  .ok { border-left: 3px solid var(--st-terminada); padding: 10px 12px; background: rgba(63,191,127,.08); }
+  .no { border-left: 3px solid var(--st-pendiente); padding: 10px 12px; background: rgba(240,106,106,.08); }
+  table { width: 100%; border-collapse: collapse; font-size: .82rem; }
+  th, td { text-align: left; padding: 7px 8px; vertical-align: top; }
+  .cifras { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .cifra { background: linear-gradient(180deg, var(--ink3), var(--ink2)); border: 1px solid var(--line); border-radius: 2px; box-shadow: var(--bevel); padding: 8px 14px; min-width: 120px; }
+  .cifra b { display: block; font-size: 1.35rem; line-height: 1.1; }
+  .cifra span { font-size: .72rem; color: var(--muted); }
+  .frag { color: var(--muted); font-size: .76rem; }
+  .paso { padding: 8px 0; border-top: 1px solid var(--line-soft); }
+  footer { padding: 16px 32px 28px; font-size: .75rem; }
+  @media (max-width: 700px) { header, main, footer { padding-left: 12px; padding-right: 12px; } .panel { padding: 14px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Grafo de remisiones y verificador de huellas</h1>
+  <div class="sub"><a href="index.html">← índice de folios</a> · <a href="datos/grafo_remisiones.json">grafo_remisiones.json</a> · <a href="datos/huellas.json">huellas.json</a> · <a href="llms.txt">llms.txt</a></div>
+</header>
+<main>
+  <section class="panel" aria-labelledby="t-ver">
+    <h2 id="t-ver">Verificar un documento</h2>
+    <p class="nota">Arrastre aquí un PDF o ZIP, o pegue una huella SHA-256 completa o sus primeros 12 caracteres. La huella se calcula en su navegador: el archivo no se envía a ningún servidor. Si coincide, se muestra a qué folio y documento del registro corresponde.</p>
+    <label class="zona" id="zona" tabindex="0">
+      <input type="file" id="archivo" hidden>
+      <span>Soltar archivo aquí o seleccionar desde el equipo</span>
+    </label>
+    <div class="fila">
+      <input type="text" id="hash" class="mono" placeholder="Huella SHA-256 (64 caracteres) o prefijo de 12 o más" aria-label="Huella SHA-256">
+      <button class="btn3d" id="buscar">Buscar huella</button>
+    </div>
+    <div class="resultado" id="res-huella" aria-live="polite"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="t-grafo">
+    <h2 id="t-grafo">Grafo de remisiones entre sujetos obligados</h2>
+    <p class="nota" id="metodo"></p>
+    <div class="cifras" id="cifras"></div>
+    <h3 style="font-size:.9rem;margin:6px 0">¿Qué respondió el sujeto al que se remitió?</h3>
+    <div style="overflow-x:auto"><table id="destinos"><thead><tr><th>Sujeto señalado como competente</th><th>Remisiones recibidas</th><th>Sus folios en el registro</th></tr></thead><tbody></tbody></table></div>
+    <h3 style="font-size:.9rem;margin:16px 0 6px">Trayectoria de remisiones</h3>
+    <div class="fila" style="margin-top:0">
+      <select id="origen" aria-label="Sujeto de origen"></select>
+      <select id="destino" aria-label="Sujeto de destino"></select>
+      <button class="btn3d" id="ruta">Calcular</button>
+    </div>
+    <div class="resultado" id="res-ruta"></div>
+    <h3 style="font-size:.9rem;margin:16px 0 6px">Aristas y su sustento literal</h3>
+    <div style="overflow-x:auto"><table id="aristas"><thead><tr><th>Folio</th><th>De</th><th>A</th><th>Fragmento de la respuesta</th></tr></thead><tbody></tbody></table></div>
+  </section>
+</main>
+<footer>Datos: <code>scripts/zona_maquinas.py</code> · Cálculo: <code>assets/js/geodesica_trazabilidad.js</code></footer>
+
+<script src="assets/js/geodesica_trazabilidad.js"></script>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const corto = s => String(s).replace(/^[A-Z]{2,3} - /, '');
+let G = null;
+
+function mostrarHuella(r, nombre) {
+  const el = document.getElementById('res-huella');
+  if (!r.valida) { el.innerHTML = '<div class="no">Escriba una huella hexadecimal de al menos 12 caracteres.</div>'; return; }
+  const cab = `${nombre ? `Archivo <strong>${esc(nombre)}</strong> · ` : ''}huella <span class="mono">${esc(r.consulta)}</span>`;
+  if (!r.coincidencias.length) { el.innerHTML = `<div class="no">${cab}<br>No coincide con ningún documento registrado. Que no coincida no prueba que el documento sea falso: puede no estar indexado todavía.</div>`; return; }
+  el.innerHTML = `<div class="ok">${cab}<br>Coincide con ${r.coincidencias.length} registro(s):<ul style="margin:6px 0 0 18px">${r.coincidencias.map(c => `<li>${c.folio ? `Folio <a href="index.html#/f/${esc(c.folio)}" class="mono">${esc(c.folio)}</a> · ` : ''}${esc(c.documento)} <span class="frag">(${esc(c.origen)})</span>${c.texto ? ` · <a href="${esc(c.texto)}">texto</a>` : ''}${c.url ? ` · <a href="${esc(c.url)}">archivo</a>` : ''}</li>`).join('')}</ul></div>`;
+}
+
+async function procesar(file) {
+  document.getElementById('res-huella').textContent = 'Calculando huella…';
+  const h = await GeodesicaTrazabilidad.sha256DeArchivo(file);
+  document.getElementById('hash').value = h;
+  mostrarHuella(G.consultarHuella(h), file.name);
+}
+
+const zona = document.getElementById('zona'), inp = document.getElementById('archivo');
+zona.addEventListener('dragover', e => { e.preventDefault(); zona.classList.add('sobre'); });
+zona.addEventListener('dragleave', () => zona.classList.remove('sobre'));
+zona.addEventListener('drop', e => { e.preventDefault(); zona.classList.remove('sobre'); if (e.dataTransfer.files[0]) procesar(e.dataTransfer.files[0]); });
+zona.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); inp.click(); } });
+inp.addEventListener('change', () => inp.files[0] && procesar(inp.files[0]));
+document.getElementById('buscar').addEventListener('click', () => mostrarHuella(G.consultarHuella(document.getElementById('hash').value)));
+document.getElementById('hash').addEventListener('keydown', e => { if (e.key === 'Enter') document.getElementById('buscar').click(); });
+
+Promise.all([fetch('datos/grafo_remisiones.json').then(r => r.json()), fetch('datos/huellas.json').then(r => r.json())]).then(([grafo, huellas]) => {
+  G = new GeodesicaTrazabilidad(grafo, huellas);
+  const R = grafo.resumen;
+  document.getElementById('metodo').textContent = grafo.metodo;
+  document.getElementById('cifras').innerHTML = [
+    [R.aristas, 'remisiones con destino nombrado'], [R.folios_con_remision_nombrada, 'folios que las contienen'],
+    [R.sujetos_destino, 'sujetos señalados como competentes'], [R.destinos_que_tambien_declaran_incompetencia_u_orientan, 'de ellos también se declaran incompetentes u orientan'],
+    [G.ciclos().length, 'ciclos de remisión'], [huellas.total, 'huellas indexadas']
+  ].map(([n, t]) => `<div class="cifra"><b>${n}</b><span>${t}</span></div>`).join('');
+  document.querySelector('#destinos tbody').innerHTML = grafo.destinos.map(d => `<tr><td>${esc(corto(d.sujeto))}</td><td>${d.remisiones_recibidas}</td><td>${d.folios_propios.map(f => `<a class="mono" href="index.html#/f/${esc(f.folio)}">${esc(f.folio)}</a> ${esc(f.estatus)}${f.marcas.length ? ` · <span style="color:var(--gold)">${esc(f.marcas.join(', '))}</span>` : ''}`).join('<br>') || '—'}</td></tr>`).join('');
+  document.querySelector('#aristas tbody').innerHTML = grafo.aristas.map(e => `<tr><td><a class="mono" href="index.html#/f/${esc(e.folio)}">${esc(e.folio)}</a></td><td>${esc(corto(e.origen))}</td><td>${esc(corto(e.destino))}</td><td class="frag">${esc(e.fragmento)}</td></tr>`).join('');
+  const nodos = G.grados().map(g => g.sujeto).sort((a, b) => corto(a).localeCompare(corto(b), 'es'));
+  const opts = nodos.map(n => `<option value="${esc(n)}">${esc(corto(n))}</option>`).join('');
+  document.getElementById('origen').innerHTML = opts; document.getElementById('destino').innerHTML = opts;
+  document.getElementById('ruta').addEventListener('click', () => {
+    const o = document.getElementById('origen').value, d = document.getElementById('destino').value;
+    const t = G.trayectoria(o, d), el = document.getElementById('res-ruta');
+    if (o === d) { el.innerHTML = '<div class="no">Elija dos sujetos distintos.</div>'; return; }
+    el.innerHTML = t ? `<div class="ok">${t.length} remisión(es):${t.map(p => `<div class="paso">${esc(corto(p.origen))} → ${esc(corto(p.destino))} · folio <span class="mono">${esc(p.folio)}</span><div class="frag">${esc(p.fragmento)}</div></div>`).join('')}</div>`
+      : '<div class="no">No hay una cadena de remisiones registrada entre esos dos sujetos.</div>';
+  });
+}).catch(() => { document.getElementById('metodo').textContent = 'No se pudieron cargar los datos del grafo.'; });
+</script>
+<script src="assets/js/fondo_granular.js" defer></script>
+<script src="assets/js/reloj_tcds_adorno.js" defer></script>
+</body>
+</html>

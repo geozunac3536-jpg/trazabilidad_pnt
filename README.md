@@ -1,5 +1,5 @@
 # GENARO CARRASCO OZUNA 
-#Trazabilidad PNT — Expediente CAOG840906RG3
+# Trazabilidad PNT — Grafo documental y verificación de respuestas oficiales
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20331856.svg)](https://doi.org/10.5281/zenodo.20331856)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20405451.svg)](https://doi.org/10.5281/zenodo.20405451)
 > **Repositorio de trazabilidad pública** de solicitudes de acceso a la información y datos personales interpuestas ante instituciones del Estado Mexicano en el marco del caso **Narcea / Tucán / R-Control**.
@@ -9,8 +9,9 @@
 # 🗂️ Trazabilidad PNT — Matriz de Solicitudes Institucionales
 
 > **Expediente de Transparencia y Protección de Derechos**  
-> Titular: Genaro Carrasco Ozuna · RFC: CAOG840906RG3 · CURP: CAOG840906HVZRZN08  
-> ORCID: [0009-0005-6358-9910](https://orcid.org/0009-0005-6358-9910) · Actualizado: 28/11/2026
+> Titular: Genaro Carrasco Ozuna  
+> ORCID: [0009-0005-6358-9910](https://orcid.org/0009-0005-6358-9910) · ResearcherID: [OSH-8541-2025](https://www.webofscience.com/wos/author/record/OSH-8541-2025) · Contacto: ge_caoz@synctron.net  
+> Actualizado: 28/11/2026
 
 ---
 
@@ -69,6 +70,9 @@ trazabilidad_pnt/
 ├── 03_GMAIL_TIMESTAMPS/            ← Cotejo de avisos PNT/sujeto obligado con su sello de servidor Gmail
 ├── 04_RECURSOS_REVISION/           ← 19 recursos de revisión: un expediente por folio, actuaciones y plazos
 ├── 05_CERCO_ADICIONAL/             ← vías fuera de la PNT: acceso a datos ante particulares, quejas, entregas condicionadas
+├── 06_AVANCES_ENTREGAS/            ← avance documental posterior al corte oficial
+├── datos/ · llms.txt · sitemap.xml ← zona para lectores automatizados (scripts/zona_maquinas.py)
+├── verificador.html                ← grafo de remisiones y verificador local de huellas SHA-256
 ├── metadata.json                   ← Registro íntegro de la exportación (JSON válido)
 ├── concentrado_general.md · reporte_global.md · timeline.md
 ├── CAMBIOS_20261128.md               ← Bitácora de folios nuevos y cambios de estatus

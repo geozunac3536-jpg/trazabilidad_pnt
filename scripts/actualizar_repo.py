@@ -257,6 +257,9 @@ trazabilidad_pnt/
 ├── 03_GMAIL_TIMESTAMPS/            ← Cotejo de avisos PNT/sujeto obligado con su sello de servidor Gmail
 ├── 04_RECURSOS_REVISION/           ← {NRR} recursos de revisión: un expediente por folio, actuaciones y plazos
 ├── 05_CERCO_ADICIONAL/             ← vías fuera de la PNT: acceso a datos ante particulares, quejas, entregas condicionadas
+├── 06_AVANCES_ENTREGAS/            ← avance documental posterior al corte oficial
+├── datos/ · llms.txt · sitemap.xml ← zona para lectores automatizados (scripts/zona_maquinas.py)
+├── verificador.html                ← grafo de remisiones y verificador local de huellas SHA-256
 ├── metadata.json                   ← Registro íntegro de la exportación (JSON válido)
 ├── concentrado_general.md · reporte_global.md · timeline.md
 ├── CAMBIOS_{Y}{M}{D}.md               ← Bitácora de folios nuevos y cambios de estatus

@@ -105,7 +105,7 @@
       },
       {
         "ruta": "CAMBIOS_20261203.md",
-        "sha256": "13e68ebef16c57ec8ff17b87ea9bb7bac4245c52aafc80d852e3fbe771925457"
+        "sha256": "e7f2aea4eb3a8f48c730c7a1ba96c167415169c2a4aa70d2b1ff4d8f9181c820"
       },
       {
         "ruta": "CITATION.cff",
@@ -117,7 +117,7 @@
       },
       {
         "ruta": "README.md",
-        "sha256": "844088af50f1c4ac6017673408e8132b00396b7b7d67b35bd57cc0a5489fcda2"
+        "sha256": "e8ab07aa4b456e1d1c027143fdc8b657f92b8d47725f06fbfefeac26b836ce0a"
       },
       {
         "ruta": "assets/css/tcds_oscuro.css",
@@ -130,6 +130,10 @@
       {
         "ruta": "assets/js/fondo_granular.js",
         "sha256": "13571cc4a68a7ad93f482f08289ee0541ffe17d60109826d321546c1ad763fc7"
+      },
+      {
+        "ruta": "assets/js/geodesica_trazabilidad.js",
+        "sha256": "25d5bf286911cea209950dbff3dcd38244af30995eca429f86f479b1225caf02"
       },
       {
         "ruta": "assets/js/reloj_tcds_adorno.js",
@@ -146,6 +150,10 @@
       {
         "ruta": "datos/README.md",
         "sha256": "63a520e6a25f7392ca271e77ec26484d2fd4c01f07d0aa89810b75a28e86a7d2"
+      },
+      {
+        "ruta": "datos/aristas_remision.csv",
+        "sha256": "485148ae1e2cc49e7bc12409c7f5df285b3dadf99329218c844fa04490ecd899"
       },
       {
         "ruta": "datos/contraste.json",
@@ -1128,6 +1136,14 @@
         "sha256": "ab6a3ee0a01591eef71daab700d210fa9bd854c79ae761b3211b97496232ed08"
       },
       {
+        "ruta": "datos/grafo_remisiones.json",
+        "sha256": "2960b4a3774cbcb8f6c90626d0fac46383ff42725847f3d306dee0bd40e2b833"
+      },
+      {
+        "ruta": "datos/huellas.json",
+        "sha256": "f9dab77598d728eeb26de2805e68a416b9d5a5565c519adbb78345d364d3a82c"
+      },
+      {
         "ruta": "datos/textos/340025500179326/aviso_privacidad_integral_DGPMPT.txt",
         "sha256": "34a582e6b810836220923e2679089473d953717235f7ed57842a1f7c0a05556a"
       },
@@ -1181,7 +1197,7 @@
       },
       {
         "ruta": "docs/INFORME_FORENSE_CARRASCO_V5.html",
-        "sha256": "5b22893fa31b1be62d103cd565c432854d0bb4ab555af02534a1672b082e5576"
+        "sha256": "e0442413997bcbcdf4555ddc8b7df51bc07a87b5674a8933baf6259c60009816"
       },
       {
         "ruta": "docs/anexo_pericial_matriz_folios_pnt-3.tex",
@@ -1193,11 +1209,11 @@
       },
       {
         "ruta": "docs/cerco_documental.html",
-        "sha256": "4bb084da7902688824cd2a9329bf5f771f2e203904cb3fc05ac6aa024b4b6900"
+        "sha256": "b6c9526a012bb0bf428bd21d733feb0188342421c7d80a7ec8233389181a78af"
       },
       {
         "ruta": "docs/index.html",
-        "sha256": "44301e874d1edce2eb60bc5cda04e94ae1993d35397349841483367ed411417c"
+        "sha256": "27f08db94428ccf0cd4ac1d697ba9767ab2e490f97b50613d9ec29e2b79ecf7e"
       },
       {
         "ruta": "docs/matriz_deflexiones_pnt_organigrama.tex",
@@ -1205,11 +1221,11 @@
       },
       {
         "ruta": "docs/matriz_pnt_estrategica.html",
-        "sha256": "ee6e575a45650b41abda2fec7751e466316ef6dadb52cad0dd11654f2d6631d4"
+        "sha256": "ad5f9f3422c3955d00d88a3e404d9446cc2d791da9bc29d38096e63859580926"
       },
       {
         "ruta": "index.html",
-        "sha256": "be82638888be101f19cea3572eb6a1749f3c2118364ffbc1cce9c3cfe63ed9aa"
+        "sha256": "76d019bc4ee0e1b20eb6a519c4788b3306c0f37ef0d78108dc7cb7b4448b959a"
       },
       {
         "ruta": "index_maestro.json",
@@ -1217,11 +1233,11 @@
       },
       {
         "ruta": "llms-full.txt",
-        "sha256": "2fc395ab9dfc155394b54ca6b0f24ca8b919752bc60debd6b92ba1dfd7a8b3ea"
+        "sha256": "2d67d9f4779e8195a36ed485933baf341d3d83ea4866fba072db239048b8d20c"
       },
       {
         "ruta": "llms.txt",
-        "sha256": "47673261d412eb175a617b62f251a879c6a51e97afee2196272536d46d16d3f0"
+        "sha256": "0c1143c4c171beb3e57e93efc1a16afae9a22ab0b6181c633a86ff23d6f78adb"
       },
       {
         "ruta": "metadata.json",
@@ -1245,7 +1261,7 @@
       },
       {
         "ruta": "scripts/actualizar_repo.py",
-        "sha256": "412bf9ac7866bdc067f7e4ef3582061ead277d648a232b171ace3ae9ab449ade"
+        "sha256": "e9d0e4b57baf95f7e8925a9655c6995155adfa92361d690cd8937537a10ebd63"
       },
       {
         "ruta": "scripts/cerco_adicional.py",
@@ -1257,15 +1273,19 @@
       },
       {
         "ruta": "scripts/zona_maquinas.py",
-        "sha256": "e96239b77771b284c66ae870d474deebbbdddf86acaad3e71af45e920261ebbd"
+        "sha256": "e76abeabaf86bd359059d9023f6a0849d49248dbcdb29291bcb3006abb350d2d"
       },
       {
         "ruta": "sitemap.xml",
-        "sha256": "fd8e5fecca1ff59b57133c4f5116f7239d9d03872206f92e7af443f91cdeea12"
+        "sha256": "efaf459c1e1dd7be62cbd3a107f4bc0863d80f4ee7370b784921de0b657e6b0d"
       },
       {
         "ruta": "timeline.md",
         "sha256": "82ff38d98950c7fabf86def637e7b2d979e1c8470a72812f7ce79a4d7442fbc6"
+      },
+      {
+        "ruta": "verificador.html",
+        "sha256": "2a114bce72f36f8163b43bfbaaaf4e9b50a1b8a9622e03c16136384ab703316e"
       }
     ]
   }
