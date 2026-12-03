@@ -26,6 +26,8 @@ from collections import Counter
 
 BASE = "https://geozunac3536-jpg.github.io/trazabilidad_pnt/"
 REPO = "https://github.com/geozunac3536-jpg/trazabilidad_pnt"
+# Perfil de Google Scholar del autor: se agrega a los datos estructurados cuando se capture aquí.
+SCHOLAR = ""
 
 ADVERTENCIA = (
     "«Terminada» no significa «respondida de fondo». En la Plataforma Nacional de Transparencia, «Terminada» es una "
@@ -85,6 +87,80 @@ def mascara(t):
     """En estas copias derivadas no se repiten CURP, RFC ni número de licencia (constan en los archivos originales del repositorio)."""
     t = re.sub(r"\b[A-Z]{4}\d{6}[A-Z0-9]{3,8}\b", "[dato personal omitido en esta copia]", t)
     return re.sub(r"\bVER ?0?406090\b", "[dato personal omitido en esta copia]", t)
+
+
+def _claves_sujeto(nombre):
+    base = re.sub(r"^[A-Z]{2,3} - ", "", nombre)
+    claves = [base.split("(")[0].strip()] + [a.strip("*") for a in re.findall(r"\(([^)]+)\)", base) if len(a.strip("*")) >= 3]
+    return [k for k in claves if len(k) > 3]
+
+
+def grafo_remisiones(folios):
+    """Aristas sujeto → sujeto cuando una respuesta con marca de incompetencia u orientación nombra, fuera de las citas,
+    a otro sujeto obligado del registro. Piso mínimo: muchas respuestas nombran al destino sólo en el adjunto."""
+    sujetos = sorted({x["sujeto_obligado"] for x in folios})
+    claves = {s: _claves_sujeto(s) for s in sujetos}
+    por_sujeto = {}
+    for x in folios:
+        por_sujeto.setdefault(x["sujeto_obligado"], []).append(x)
+    aristas = []
+    for x in folios:
+        tipos = [m["marca"] for m in x["marcas_textuales_en_respuesta"] if m["marca"] in ("incompetencia", "orientacion")]
+        if not tipos:
+            continue
+        t = sin_citas(x["respuesta_registrada_pnt"])
+        for s in sujetos:
+            if s == x["sujeto_obligado"]:
+                continue
+            for k in claves[s]:
+                m = re.search(r"\b" + re.escape(k) + r"\b", t, re.I)
+                if m:
+                    aristas.append({"folio": x["folio"], "origen": x["sujeto_obligado"], "destino": s,
+                                    "tipo": "orientacion" if "orientacion" in tipos else "incompetencia",
+                                    "fragmento": "…" + t[max(0, m.start() - 100):m.end() + 40].strip() + "…"})
+                    break
+    salida, entrada = Counter(), Counter()
+    ady = {}
+    for e in aristas:
+        salida[e["origen"]] += 1
+        entrada[e["destino"]] += 1
+        ady.setdefault(e["origen"], set()).add(e["destino"])
+    # ciclos dirigidos simples (búsqueda en profundidad; el grafo es pequeño)
+    ciclos, vistos = [], set()
+
+    def dfs(inicio, actual, camino):
+        for v in sorted(ady.get(actual, ())):
+            if v == inicio and len(camino) >= 2:
+                i = camino.index(min(camino))
+                canon = tuple(camino[i:] + camino[:i])
+                if canon not in vistos:
+                    vistos.add(canon)
+                    ciclos.append(list(canon) + [canon[0]])
+            elif v not in camino:
+                dfs(inicio, v, camino + [v])
+    for s in sorted(ady):
+        dfs(s, s, [s])
+    # ¿qué respondió el sujeto al que se remitió, cuando también figura en el registro?
+    destinos = []
+    for d in sorted(entrada):
+        propios = por_sujeto.get(d, [])
+        marcas = Counter(m["marca"] for x in propios for m in x["marcas_textuales_en_respuesta"])
+        destinos.append({"sujeto": d, "remisiones_recibidas": entrada[d], "folios_propios_en_registro": len(propios),
+                         "folios_propios": [{"folio": x["folio"], "estatus": x["estatus_oficial_pnt"],
+                                             "marcas": [m["marca"] for m in x["marcas_textuales_en_respuesta"]]} for x in propios],
+                         "sus_respuestas_declaran_incompetencia_u_orientan": marcas["incompetencia"] + marcas["orientacion"] > 0,
+                         "remite_a_su_vez": salida[d] > 0})
+    return {"metodo": grafo_remisiones.__doc__.strip(),
+            "nodos": [{"sujeto": s, "remite": salida[s], "recibe": entrada[s], "folios": len(por_sujeto[s])}
+                      for s in sujetos if salida[s] or entrada[s]],
+            "aristas": aristas,
+            "destinos": destinos,
+            "ciclos": ciclos,
+            "resumen": {"aristas": len(aristas), "folios_con_remision_nombrada": len({e["folio"] for e in aristas}),
+                        "sujetos_que_remiten": sum(1 for s in salida), "sujetos_destino": len(entrada),
+                        "destinos_que_tambien_declaran_incompetencia_u_orientan":
+                            sum(1 for d in destinos if d["sus_respuestas_declaran_incompetencia_u_orientan"]),
+                        "ciclos": len(ciclos)}}
 
 
 def main():
@@ -203,6 +279,31 @@ def main():
     }
     json.dump(contraste, open("datos/contraste.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
+    # ---------- grafo de remisiones entre sujetos obligados ----------
+    grafo = grafo_remisiones(folios)
+    json.dump(grafo, open("datos/grafo_remisiones.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    with open("datos/aristas_remision.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(["folio", "origen", "destino", "tipo", "fragmento"])
+        for e in grafo["aristas"]:
+            w.writerow([e["folio"], e["origen"], e["destino"], e["tipo"], e["fragmento"]])
+
+    # ---------- índice de huellas SHA-256 ----------
+    huellas = []
+    for ps in textos.values():
+        for p in ps:
+            cab = dict(re.findall(r"^(\w+): (.*)$", open(p, encoding="utf-8").read().split("\n\n", 1)[0], re.M))
+            if cab.get("sha256_pdf"):
+                huellas.append({"sha256": cab["sha256_pdf"], "folio": cab.get("folio_pnt", ""), "documento": cab.get("documento", ""),
+                                "origen": "documento oficial de respuesta (Drive)", "drive_id": cab.get("drive_id", ""),
+                                "texto": BASE + p})
+    for ln in open("SHA.256SUMS.txt", encoding="utf-8"):
+        h, _, ruta = ln.strip().partition("  ")
+        if h and ruta and not ruta.startswith("datos/"):
+            huellas.append({"sha256": h, "folio": "", "documento": ruta, "origen": "archivo del repositorio", "url": BASE + ruta})
+    json.dump({"algoritmo": "SHA-256", "total": len(huellas), "huellas": huellas},
+              open("datos/huellas.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
     C = contraste
     panel = f"""<!--CONTRASTE--><section class="contraste" aria-labelledby="contraste-t">
   <h2 id="contraste-t">Lo que la estadística oficial no dice</h2>
@@ -223,17 +324,36 @@ def main():
 </section><!--/CONTRASTE-->"""
 
     ld = {"@context": "https://schema.org", "@type": "Dataset",
-          "name": "Trazabilidad PNT — solicitudes de acceso a la información y datos personales de Genaro Carrasco Ozuna",
-          "description": f"{N} folios ante la Plataforma Nacional de Transparencia con estatus oficial, texto de la respuesta registrada, "
-                         f"recursos de revisión y avance documental. {ADVERTENCIA}",
-          "url": BASE, "sameAs": REPO, "identifier": "https://doi.org/10.5281/zenodo.20331856",
-          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/", "inLanguage": "es-MX",
-          "creator": {"@type": "Person", "name": "Genaro Carrasco Ozuna", "identifier": "https://orcid.org/0009-0005-6358-9910"},
+          "name": "Trazabilidad PNT — Grafo documental y verificación criptográfica de respuestas oficiales",
+          "description": (f"Repositorio auditable de {N} solicitudes de acceso a la información pública y de datos personales ante la "
+                          "Plataforma Nacional de Transparencia, con su estatus oficial, el texto literal de cada respuesta registrada, "
+                          "recursos de revisión, huellas SHA-256 de documentos oficiales y el grafo de remisiones entre sujetos obligados, "
+                          "sobre verificación laboral en el autotransporte federal. " + ADVERTENCIA),
+          "url": BASE,
+          "identifier": "https://doi.org/10.5281/zenodo.20332221",
+          "sameAs": ["https://doi.org/10.5281/zenodo.20332222", REPO],
+          "isBasedOn": ["https://doi.org/10.5281/zenodo.20331856", "https://doi.org/10.5281/zenodo.20405451"],
+          "isAccessibleForFree": True,
+          "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+          "inLanguage": "es-MX",
+          "keywords": ["transparencia", "Plataforma Nacional de Transparencia", "acceso a la información", "datos personales",
+                       "recursos de revisión", "autotransporte federal", "verificación laboral", "SHA-256", "vacío regulatorio"],
+          "spatialCoverage": {"@type": "Place", "name": "México"},
+          "temporalCoverage": "2026-04-14/..",
+          "creator": {"@type": "Person", "name": "Genaro Carrasco Ozuna", "email": "ge_caoz@synctron.net",
+                      "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0005-6358-9910"},
+                      "sameAs": ["https://orcid.org/0009-0005-6358-9910",
+                                 "https://www.webofscience.com/wos/author/record/OSH-8541-2025",
+                                 "https://www.lens.org/lens/orcid/0009-0005-6358-9910"] + ([SCHOLAR] if SCHOLAR else [])},
           "dateModified": "-".join(reversed(corte.split("/"))),
           "distribution": [
               {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": BASE + "datos/folios.json"},
               {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": BASE + "datos/folios.csv"},
-              {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": BASE + "datos/contraste.json"}]}
+              {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": BASE + "datos/contraste.json"},
+              {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": BASE + "datos/grafo_remisiones.json"},
+              {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": BASE + "datos/huellas.json"},
+              {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": BASE + "llms.txt"},
+              {"@type": "DataDownload", "encodingFormat": "text/plain", "contentUrl": BASE + "SHA.256SUMS.txt"}]}
     ld_html = ('<!--ZM-LD--><script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n"
                '<link rel="alternate" type="application/json" href="datos/folios.json" title="Folios en JSON">\n'
                '<link rel="alternate" type="text/plain" href="llms.txt" title="Guía para lectores automatizados"><!--/ZM-LD-->')
@@ -265,6 +385,8 @@ Todo lo de esta zona es texto plano o datos estructurados: no requiere ejecutar 
 - [folios.json]({BASE}datos/folios.json): los {N} folios con estatus, respuesta registrada, marcas textuales, recurso de revisión, avance y valoración del titular cuando existe.
 - [folios.csv]({BASE}datos/folios.csv): resumen tabular.
 - [contraste.json]({BASE}datos/contraste.json): cifras oficiales frente a lo que contienen las respuestas.
+- [grafo_remisiones.json]({BASE}datos/grafo_remisiones.json) y [aristas_remision.csv]({BASE}datos/aristas_remision.csv): remisiones entre sujetos obligados con el fragmento literal que las sustenta.
+- [huellas.json]({BASE}datos/huellas.json): huellas SHA-256 de documentos oficiales y archivos del repositorio; verificación local en [verificador.html]({BASE}verificador.html).
 - [Ficha por folio en Markdown]({BASE}datos/README.md): `datos/folios/<folio>.md` y `.json`.
 - [recursos_revision.csv]({BASE}04_RECURSOS_REVISION/recursos_revision.csv) y [actuaciones_rr.csv]({BASE}04_RECURSOS_REVISION/actuaciones_rr.csv).
 - [procedimientos.csv]({BASE}05_CERCO_ADICIONAL/procedimientos.csv): vías fuera de la PNT.
@@ -277,8 +399,8 @@ Cada archivo indica el documento de origen, su huella SHA-256 y el método de ex
 ## Método y citas
 - [Método del avance documental]({BASE}06_AVANCES_ENTREGAS/LEEME.md)
 - [Aviso sobre datos personales]({BASE}AVISO_DATOS_PERSONALES.md)
-- DOI: https://doi.org/10.5281/zenodo.20331856 · Código: {REPO} · Licencia CC BY-NC-SA 4.0
-- Autor: Genaro Carrasco Ozuna, ORCID https://orcid.org/0009-0005-6358-9910
+- DOI del repositorio (todas las versiones): https://doi.org/10.5281/zenodo.20332221 · Estudio base: https://doi.org/10.5281/zenodo.20331856 · Código: {REPO} · Licencia CC BY-NC-SA 4.0
+- Autor: Genaro Carrasco Ozuna · ORCID https://orcid.org/0009-0005-6358-9910 · ResearcherID OSH-8541-2025 · contacto ge_caoz@synctron.net
 """
     open("llms.txt", "w", encoding="utf-8").write(llms)
     full = [llms, "\n---\n# Contraste (JSON)\n", json.dumps(contraste, ensure_ascii=False, indent=1), "\n---\n"]
@@ -296,7 +418,8 @@ Cada archivo indica el documento de origen, su huella SHA-256 y el método de ex
         + "\n".join(f"- [{x['folio']}](folios/{x['folio']}.md) — {x['sujeto_obligado']} — {x['estatus_oficial_pnt']}" for x in folios) + "\n")
 
     # ---------- sitemap y robots ----------
-    urls = [BASE, BASE + "recursos_revision.html", BASE + "cerco_adicional.html", BASE + "llms.txt", BASE + "llms-full.txt",
+    urls = [BASE, BASE + "recursos_revision.html", BASE + "cerco_adicional.html", BASE + "verificador.html",
+            BASE + "datos/grafo_remisiones.json", BASE + "datos/huellas.json", BASE + "llms.txt", BASE + "llms-full.txt",
             BASE + "datos/README.md", BASE + "datos/folios.json", BASE + "datos/folios.csv", BASE + "datos/contraste.json"]
     urls += [f"{BASE}datos/folios/{x['folio']}.md" for x in folios]
     urls += [BASE + p for ps in textos.values() for p in ps]

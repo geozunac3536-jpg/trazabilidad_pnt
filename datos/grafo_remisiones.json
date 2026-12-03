@@ -1,0 +1,372 @@
+{
+ "metodo": "Aristas sujeto → sujeto cuando una respuesta con marca de incompetencia u orientación nombra, fuera de las citas,\na otro sujeto obligado del registro. Piso mínimo: muchas respuestas nombran al destino sólo en el adjunto.",
+ "nodos": [
+  {
+   "sujeto": "FED - Agencia de Transformación Digital y Telecomunicaciones (ATDT)",
+   "remite": 0,
+   "recibe": 1,
+   "folios": 4
+  },
+  {
+   "sujeto": "FED - CEAV-Fondo de ayuda, asistencia y reparación integral",
+   "remite": 1,
+   "recibe": 0,
+   "folios": 1
+  },
+  {
+   "sujeto": "FED - Comisión Ejecutiva de Atención a Víctimas (CEAV)",
+   "remite": 0,
+   "recibe": 1,
+   "folios": 1
+  },
+  {
+   "sujeto": "FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED)",
+   "remite": 5,
+   "recibe": 0,
+   "folios": 5
+  },
+  {
+   "sujeto": "FED - SICT-Instituto Mexicano del Transporte (*IMT)",
+   "remite": 1,
+   "recibe": 0,
+   "folios": 1
+  },
+  {
+   "sujeto": "FED - Secretaría de Economía (SE)",
+   "remite": 0,
+   "recibe": 2,
+   "folios": 2
+  },
+  {
+   "sujeto": "FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)",
+   "remite": 0,
+   "recibe": 1,
+   "folios": 5
+  },
+  {
+   "sujeto": "FED - Secretaría de Relaciones Exteriores (SRE)",
+   "remite": 0,
+   "recibe": 2,
+   "folios": 2
+  },
+  {
+   "sujeto": "FED - Secretaría de Seguridad y Protección Ciudadana",
+   "remite": 0,
+   "recibe": 2,
+   "folios": 1
+  },
+  {
+   "sujeto": "FED - Senado de la República",
+   "remite": 5,
+   "recibe": 0,
+   "folios": 2
+  },
+  {
+   "sujeto": "FED - Servicio de Administración Tributaria (SAT)",
+   "remite": 0,
+   "recibe": 2,
+   "folios": 5
+  },
+  {
+   "sujeto": "FED - Transparencia para el Pueblo",
+   "remite": 0,
+   "recibe": 1,
+   "folios": 4
+  }
+ ],
+ "aristas": [
+  {
+   "folio": "340018100002626",
+   "origen": "FED - SICT-Instituto Mexicano del Transporte (*IMT)",
+   "destino": "FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)",
+   "tipo": "orientacion",
+   "fragmento": "…a de la Administración Pública Federal y 19 ter fracciones II, V y XI del Reglamento Interior de la Secretaría de Infraestructura, Comunicaciones y Transportes, ambos vigentes; así como, en atención…"
+  },
+  {
+   "folio": "341020400001026",
+   "origen": "FED - CEAV-Fondo de ayuda, asistencia y reparación integral",
+   "destino": "FED - Comisión Ejecutiva de Atención a Víctimas (CEAV)",
+   "tipo": "orientacion",
+   "fragmento": "…ón (DOF) el 06 de noviembre de 2020, cuyos efectos son la extinción del Fondo, se estableció que la Comisión Ejecutiva de Atención a Víctimas (CEAV) se encargará de lo que refiere a…"
+  },
+  {
+   "folio": "340011300007626",
+   "origen": "FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED)",
+   "destino": "FED - Transparencia para el Pueblo",
+   "tipo": "incompetencia",
+   "fragmento": "…l Sujeto Obligado, el cual podría dar contestación a su cuestionamiento. Unidad de Transparencia de Transparencia para el Pueblo, con domicilio en Avenida Insurgentes S…"
+  },
+  {
+   "folio": "350030300046926",
+   "origen": "FED - Senado de la República",
+   "destino": "FED - Agencia de Transformación Digital y Telecomunicaciones (ATDT)",
+   "tipo": "orientacion",
+   "fragmento": "…rencia y Acceso a la Información Pública, se le orienta a efecto de que formule su petición ante la Agencia de Transformación Digital y Telecomunicaciones (ATDT) o cualquier otro sujeto obligado…"
+  },
+  {
+   "folio": "340011300013126",
+   "origen": "FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED)",
+   "destino": "FED - Secretaría de Economía (SE)",
+   "tipo": "incompetencia",
+   "fragmento": "…éfono 55 62 72 27 28, o al correo unidaddetransparenciasat@sat.gob.mx Unidad de Transparencia de la Secretaría de Economía (SE), con domicilio en Calle Pachuca, n…"
+  },
+  {
+   "folio": "340011300013126",
+   "origen": "FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED)",
+   "destino": "FED - Secretaría de Relaciones Exteriores (SRE)",
+   "tipo": "incompetencia",
+   "fragmento": "…rse al teléfono 55 11 03 60 00, o al correo transparencia@sspc.gob.mx Unidad de Transparencia de la Secretaría de Relaciones Exteriores (SRE), con domicilio en Avenida Juárez,…"
+  },
+  {
+   "folio": "340011300013126",
+   "origen": "FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED)",
+   "destino": "FED - Secretaría de Seguridad y Protección Ciudadana",
+   "tipo": "incompetencia",
+   "fragmento": "…teléfono 55 57 29 91 00, o al correo omar.hernandezc@economia.gob.mx Unidad de Transparencia de la Secretaría de Seguridad y Protección Ciudadana (SSPC), con domicilio en Avenida Consti…"
+  },
+  {
+   "folio": "340011300013126",
+   "origen": "FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED)",
+   "destino": "FED - Servicio de Administración Tributaria (SAT)",
+   "tipo": "incompetencia",
+   "fragmento": "…Sujeto Obligado, el cual podría dar contestación a su cuestionamiento. Unidad de Transparencia del Servicio de Administración Tributaria (SAT), con domicilio en Avenida Hidalgo…"
+  },
+  {
+   "folio": "350030300066926",
+   "origen": "FED - Senado de la República",
+   "destino": "FED - Secretaría de Economía (SE)",
+   "tipo": "orientacion",
+   "fragmento": "…Servicio de Administración Tributaria, la Administración General de Auditoría de Comercio Exterior, Secretaría de Economía, Secretaría de Seguridad y Protección C…"
+  },
+  {
+   "folio": "350030300066926",
+   "origen": "FED - Senado de la República",
+   "destino": "FED - Secretaría de Relaciones Exteriores (SRE)",
+   "tipo": "orientacion",
+   "fragmento": "…toría de Comercio Exterior, Secretaría de Economía, Secretaría de Seguridad y Protección Ciudadana, Secretaría de Relaciones Exteriores o cualquier otro sujeto obligado que es…"
+  },
+  {
+   "folio": "350030300066926",
+   "origen": "FED - Senado de la República",
+   "destino": "FED - Secretaría de Seguridad y Protección Ciudadana",
+   "tipo": "orientacion",
+   "fragmento": "…ón Tributaria, la Administración General de Auditoría de Comercio Exterior, Secretaría de Economía, Secretaría de Seguridad y Protección Ciudadana, Secretaría de Relaciones Exteriores o…"
+  },
+  {
+   "folio": "350030300066926",
+   "origen": "FED - Senado de la República",
+   "destino": "FED - Servicio de Administración Tributaria (SAT)",
+   "tipo": "orientacion",
+   "fragmento": "…rencia y Acceso a la Información Pública, se le orienta a efecto de que formule su petición ante el Servicio de Administración Tributaria, la Administración General de Auditoría…"
+  }
+ ],
+ "destinos": [
+  {
+   "sujeto": "FED - Agencia de Transformación Digital y Telecomunicaciones (ATDT)",
+   "remisiones_recibidas": 1,
+   "folios_propios_en_registro": 4,
+   "folios_propios": [
+    {
+     "folio": "343204900019026",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "343204900024226",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "343204900025226",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "343204900033926",
+     "estatus": "Terminada",
+     "marcas": []
+    }
+   ],
+   "sus_respuestas_declaran_incompetencia_u_orientan": false,
+   "remite_a_su_vez": false
+  },
+  {
+   "sujeto": "FED - Comisión Ejecutiva de Atención a Víctimas (CEAV)",
+   "remisiones_recibidas": 1,
+   "folios_propios_en_registro": 1,
+   "folios_propios": [
+    {
+     "folio": "340007600009126",
+     "estatus": "Pendiente de acreditación de la identidad",
+     "marcas": []
+    }
+   ],
+   "sus_respuestas_declaran_incompetencia_u_orientan": false,
+   "remite_a_su_vez": false
+  },
+  {
+   "sujeto": "FED - Secretaría de Economía (SE)",
+   "remisiones_recibidas": 2,
+   "folios_propios_en_registro": 2,
+   "folios_propios": [
+    {
+     "folio": "340025900070026",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "340025900101626",
+     "estatus": "En proceso con prórroga",
+     "marcas": []
+    }
+   ],
+   "sus_respuestas_declaran_incompetencia_u_orientan": false,
+   "remite_a_su_vez": false
+  },
+  {
+   "sujeto": "FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)",
+   "remisiones_recibidas": 1,
+   "folios_propios_en_registro": 5,
+   "folios_propios": [
+    {
+     "folio": "340025500060126",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "340025500081426",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "340025500124626",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "340025500179326",
+     "estatus": "En proceso",
+     "marcas": []
+    },
+    {
+     "folio": "340025500179526",
+     "estatus": "En proceso",
+     "marcas": []
+    }
+   ],
+   "sus_respuestas_declaran_incompetencia_u_orientan": false,
+   "remite_a_su_vez": false
+  },
+  {
+   "sujeto": "FED - Secretaría de Relaciones Exteriores (SRE)",
+   "remisiones_recibidas": 2,
+   "folios_propios_en_registro": 2,
+   "folios_propios": [
+    {
+     "folio": "340026800118026",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "340026800194826",
+     "estatus": "Terminada",
+     "marcas": []
+    }
+   ],
+   "sus_respuestas_declaran_incompetencia_u_orientan": false,
+   "remite_a_su_vez": false
+  },
+  {
+   "sujeto": "FED - Secretaría de Seguridad y Protección Ciudadana",
+   "remisiones_recibidas": 2,
+   "folios_propios_en_registro": 1,
+   "folios_propios": [
+    {
+     "folio": "342069800181726",
+     "estatus": "En proceso",
+     "marcas": []
+    }
+   ],
+   "sus_respuestas_declaran_incompetencia_u_orientan": false,
+   "remite_a_su_vez": false
+  },
+  {
+   "sujeto": "FED - Servicio de Administración Tributaria (SAT)",
+   "remisiones_recibidas": 2,
+   "folios_propios_en_registro": 5,
+   "folios_propios": [
+    {
+     "folio": "340027700062326",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "340027700068926",
+     "estatus": "Terminada",
+     "marcas": [
+      "incompetencia"
+     ]
+    },
+    {
+     "folio": "340027700094326",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "340027700118426",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "340027700151226",
+     "estatus": "Terminada",
+     "marcas": []
+    }
+   ],
+   "sus_respuestas_declaran_incompetencia_u_orientan": true,
+   "remite_a_su_vez": false
+  },
+  {
+   "sujeto": "FED - Transparencia para el Pueblo",
+   "remisiones_recibidas": 1,
+   "folios_propios_en_registro": 4,
+   "folios_propios": [
+    {
+     "folio": "343224900038026",
+     "estatus": "Terminada",
+     "marcas": [
+      "incompetencia"
+     ]
+    },
+    {
+     "folio": "343224900049926",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "343224900052226",
+     "estatus": "Terminada",
+     "marcas": []
+    },
+    {
+     "folio": "343224900077226",
+     "estatus": "Terminada",
+     "marcas": [
+      "incompetencia"
+     ]
+    }
+   ],
+   "sus_respuestas_declaran_incompetencia_u_orientan": true,
+   "remite_a_su_vez": false
+  }
+ ],
+ "ciclos": [],
+ "resumen": {
+  "aristas": 12,
+  "folios_con_remision_nombrada": 6,
+  "sujetos_que_remiten": 4,
+  "sujetos_destino": 8,
+  "destinos_que_tambien_declaran_incompetencia_u_orientan": 2,
+  "ciclos": 0
+ }
+}
