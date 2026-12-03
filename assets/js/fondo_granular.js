@@ -25,7 +25,7 @@
       cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
       cv.style.width = w + "px"; cv.style.height = h + "px";
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const n = Math.min(260, Math.round((w * h) / 7000));
+      const n = Math.min(w < 700 ? 90 : 220, Math.round((w * h) / 8000));
       granos = Array.from({ length: n }, (_, i) => ({
         x: Math.random() * w,
         y: Math.random() * h,
@@ -68,10 +68,12 @@
     }
 
     sembrar();
-    pintar(0);
     window.addEventListener("resize", () => { sembrar(); pintar(performance.now()); });
+    // El fondo arranca cuando la página ya cargó y el hilo principal está libre, para no competir con el contenido.
+    const arrancar = () => { pintar(0); if (!quieto) id = requestAnimationFrame(ciclo); };
+    const diferido = () => setTimeout(() => (window.requestIdleCallback || setTimeout)(arrancar), 1500);
+    if (document.readyState === "complete") diferido(); else window.addEventListener("load", diferido, { once: true });
     if (quieto) return;
-    id = requestAnimationFrame(ciclo);
     document.addEventListener("visibilitychange", () => {
       cancelAnimationFrame(id);
       if (!document.hidden) id = requestAnimationFrame(ciclo);
