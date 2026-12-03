@@ -303,7 +303,7 @@
    "url": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/LICENSE"
   },
   {
-   "sha256": "e8ab07aa4b456e1d1c027143fdc8b657f92b8d47725f06fbfefeac26b836ce0a",
+   "sha256": "1602709b1e166500164e568293caebbcb1050bf009c753a21f56de0964c7ed53",
    "folio": "",
    "documento": "README.md",
    "origen": "archivo del repositorio",
@@ -380,7 +380,7 @@
    "url": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/docs/assets/js/buscador.js"
   },
   {
-   "sha256": "b6c9526a012bb0bf428bd21d733feb0188342421c7d80a7ec8233389181a78af",
+   "sha256": "3102bf6181b3ee0d6ba91de641f0e0a802ab6c74ca7b56f55fdea541d585e5fa",
    "folio": "",
    "documento": "docs/cerco_documental.html",
    "origen": "archivo del repositorio",
@@ -408,7 +408,7 @@
    "url": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/docs/matriz_pnt_estrategica.html"
   },
   {
-   "sha256": "76d019bc4ee0e1b20eb6a519c4788b3306c0f37ef0d78108dc7cb7b4448b959a",
+   "sha256": "23dd2c97d15c75604cee68ea21b36366b529f9dfd8e6e28fbda166a6f246b198",
    "folio": "",
    "documento": "index.html",
    "origen": "archivo del repositorio",
@@ -422,14 +422,14 @@
    "url": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/index_maestro.json"
   },
   {
-   "sha256": "2d67d9f4779e8195a36ed485933baf341d3d83ea4866fba072db239048b8d20c",
+   "sha256": "d01dfd74fd49b987cf2f20f7eaca79a0faf7d428c841075cc8d4176c03535326",
    "folio": "",
    "documento": "llms-full.txt",
    "origen": "archivo del repositorio",
    "url": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/llms-full.txt"
   },
   {
-   "sha256": "0c1143c4c171beb3e57e93efc1a16afae9a22ab0b6181c633a86ff23d6f78adb",
+   "sha256": "a2c5a7f616ae52121f54a915b2638522fddce854fff7d966447a26ce60839580",
    "folio": "",
    "documento": "llms.txt",
    "origen": "archivo del repositorio",
@@ -492,7 +492,7 @@
    "url": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/scripts/recursos_revision.py"
   },
   {
-   "sha256": "e76abeabaf86bd359059d9023f6a0849d49248dbcdb29291bcb3006abb350d2d",
+   "sha256": "dd6f6b13142ad4017f197544b4b6c115a203448fc4090f0c60968dc0d0d54601",
    "folio": "",
    "documento": "scripts/zona_maquinas.py",
    "origen": "archivo del repositorio",

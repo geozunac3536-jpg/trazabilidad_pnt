@@ -10,7 +10,7 @@
 
 > **Expediente de Transparencia y Protección de Derechos**  
 > Titular: Genaro Carrasco Ozuna  
-> ORCID: [0009-0005-6358-9910](https://orcid.org/0009-0005-6358-9910) · ResearcherID: [OSH-8541-2025](https://www.webofscience.com/wos/author/record/OSH-8541-2025) · Contacto: ge_caoz@synctron.net  
+> ORCID: [0009-0005-6358-9910](https://orcid.org/0009-0005-6358-9910) · ResearcherID: [OSH-8541-2025](https://www.webofscience.com/wos/author/record/OSH-8541-2025) · Google Scholar: [perfil](https://scholar.google.com/citations?hl=es&user=hgPKnlAAAAAJ) · Contacto: ge_caoz@synctron.net  
 > Actualizado: 28/11/2026
 
 ---
