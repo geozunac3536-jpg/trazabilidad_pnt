@@ -144,6 +144,8 @@ li.manifestacion_del_titular{{background:#f3f0ff}} li.consulta_no_oficial{{backg
 footer{{padding:16px 28px;font-size:.75rem;color:var(--muted)}}
 @media(max-width:700px){{header,nav,.note,main,footer{{padding-left:12px;padding-right:12px}}}}
 </style>
+<link rel="stylesheet" href="assets/css/tcds_oscuro.css">
+<meta name="theme-color" content="#0a1220">
 </head>
 <body>
 <header>
@@ -156,6 +158,8 @@ footer{{padding:16px 28px;font-size:.75rem;color:var(--muted)}}
 {chr(10).join(tarjetas)}
 </main>
 <footer>Generado con <code>scripts/cerco_adicional.py</code>. No se publican correos ni datos de contacto de personas físicas.</footer>
+<script src="assets/js/fondo_granular.js" defer></script>
+<script src="assets/js/reloj_tcds_adorno.js" defer></script>
 </body>
 </html>
 """

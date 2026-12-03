@@ -4,126 +4,161 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Genaro Carrasco Ozuna - Trazabilidad PNT </title>
-<style>
-  :root {
-    --vino: #6e003c;
-    --navy: #00205f;
-    --gold: #b46400;
-    --green: #006432;
-    --gray-bg: #f6f7f9;
-    --border: #d0d5de;
-    --text: #1a1a2e;
-    --muted: #6b7280;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--gray-bg); color: var(--text); font-size: 14px; }
-
-  /* ── HEADER ── */
-  header {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--vino) 100%);
-    color: #fff; padding: 28px 32px 20px;
-    border-bottom: 4px solid var(--gold);
-  }
-  header h1 { font-size: 1.45rem; font-weight: 700; letter-spacing: 0.3px; }
-  header .sub { font-size: 0.82rem; opacity: 0.78; margin-top: 5px; }
-  header .meta { display: flex; gap: 24px; margin-top: 14px; flex-wrap: wrap; }
-  header .meta span { font-size: 0.78rem; background: rgba(255,255,255,0.12); border-radius: 4px; padding: 3px 8px; }
-
-  /* ── STATS BAR ── */
-  .stats { display: flex; flex-wrap: wrap; gap: 10px; padding: 18px 32px; background: #fff; border-bottom: 1px solid var(--border); }
-  .stat-card { background: var(--gray-bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 18px; min-width: 110px; text-align: center; }
-  .stat-card .num { font-size: 1.6rem; font-weight: 800; line-height: 1; }
-  .stat-card .lbl { font-size: 0.7rem; color: var(--muted); margin-top: 3px; text-transform: uppercase; letter-spacing: 0.5px; }
-  .stat-card.total .num { color: var(--navy); }
-  .stat-card.terminada .num { color: var(--green); }
-  .stat-card.proceso .num { color: var(--navy); }
-  .stat-card.prevencion .num { color: #c05000; }
-  .stat-card.parcial .num { color: var(--gold); }
-  .stat-card.prorroga .num { color: #7c4dff; }
-  .stat-card.pendiente .num { color: #991b1b; }
-  .stat-card.desechada .num { color: #374151; }
-  .stat-card.espera .num { color: #0077aa; }
-
-  /* ── CONTROLS ── */
-  .controls { padding: 14px 32px; background: #fff; border-bottom: 1px solid var(--border); display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-  .controls input[type=text] {
-    flex: 1; min-width: 200px; border: 1px solid var(--border); border-radius: 6px;
-    padding: 7px 12px; font-size: 0.85rem; outline: none;
-  }
-  .controls input:focus { border-color: var(--navy); box-shadow: 0 0 0 2px rgba(0,32,95,0.12); }
-  .controls select {
-    border: 1px solid var(--border); border-radius: 6px; padding: 7px 10px;
-    font-size: 0.82rem; background: #fff; outline: none; cursor: pointer;
-  }
-  .controls .count { font-size: 0.8rem; color: var(--muted); white-space: nowrap; margin-left: auto; }
-
-  /* ── TABLE ── */
-  .table-wrap { padding: 18px 32px 40px; overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 6px rgba(0,0,0,0.07); }
-  thead tr { background: var(--navy); color: #fff; }
-  thead th { padding: 11px 12px; text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.6px; font-weight: 600; white-space: nowrap; cursor: pointer; user-select: none; }
-  thead th:hover { background: rgba(255,255,255,0.1); }
-  thead th .sort-icon { margin-left: 4px; opacity: 0.5; }
-  thead th.sorted .sort-icon { opacity: 1; }
-  tbody tr { border-bottom: 1px solid #eef0f4; transition: background 0.12s; }
-  tbody tr:hover { background: #f0f4ff; }
-  tbody tr:last-child { border-bottom: none; }
-  tbody td { padding: 10px 12px; vertical-align: middle; }
-  .folio { font-family: 'Courier New', monospace; font-size: 0.78rem; color: var(--navy); font-weight: 600; white-space: nowrap; }
-  .inst { font-size: 0.82rem; max-width: 280px; }
-  .tipo-badge { display: inline-block; font-size: 0.68rem; padding: 2px 7px; border-radius: 10px; font-weight: 600; white-space: nowrap; }
-  .tipo-info { background: #dbeafe; color: #1e40af; }
-  .tipo-datos { background: #fef3c7; color: #92400e; }
-  .fecha { font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
-  .fecha-venc { font-size: 0.78rem; white-space: nowrap; }
-  .fecha-venc.vencida { color: #dc2626; font-weight: 600; }
-  .fecha-venc.proxima { color: #d97706; font-weight: 600; }
-  .fecha-venc.ok { color: var(--muted); }
-
-  /* ── STATUS BADGES ── */
-  .badge { display: inline-block; padding: 3px 9px; border-radius: 12px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.3px; white-space: nowrap; }
-  .badge.terminada { background: #d1fae5; color: #065f46; }
-  .badge.proceso   { background: #dbeafe; color: #1e40af; }
-  .badge.prevencion{ background: #ffedd5; color: #9a3412; }
-  .badge.prorroga  { background: #ede9fe; color: #5b21b6; }
-  .badge.parcial   { background: #fef9c3; color: #854d0e; }
-  .badge.espera    { background: #cffafe; color: #164e63; }
-  .badge.pendiente { background: #fee2e2; color: #991b1b; }
-  .badge.desechada { background: #e5e7eb; color: #111827; text-decoration: line-through; }
-  .badge.otro      { background: #f3f4f6; color: #374151; }
-
-  /* ── DOC LINK ── */
-  .doc-link { display: inline-flex; align-items: center; gap: 4px; color: var(--vino); text-decoration: none; font-size: 0.75rem; font-weight: 600; }
-  .doc-link:hover { text-decoration: underline; }
-  .no-doc { color: #c0bfc8; font-size: 0.75rem; }
-
-  /* ── FOOTER ── */
-  footer { background: var(--navy); color: rgba(255,255,255,0.65); font-size: 0.72rem; padding: 16px 32px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-  footer a { color: rgba(255,255,255,0.55); }
-
-  /* ── HIDDEN ── */
-  .hidden { display: none !important; }
-
-  @media (max-width: 700px) {
-    header, .stats, .controls, .table-wrap { padding-left: 14px; padding-right: 14px; }
-    .stat-card { min-width: 80px; }
-  }
-</style>
+<meta name="description" content="Matriz de solicitudes de acceso a la información y datos personales ante la Plataforma Nacional de Transparencia: un botón por folio con su estatus oficial, avance documentado, recursos de revisión y descargas.">
+<meta name="theme-color" content="#0a1220">
 <!--RR-CSS--><style>.stat-card.rr{text-decoration:none;color:inherit;border-color:var(--vino);background:#fbf3f7}.stat-card.rr .num{color:var(--vino)}.stat-card.rr:hover{background:#f6e3ec}.rr-badge{display:inline-block;margin-left:6px;font-size:.68rem;font-weight:600;color:var(--vino);border:1px solid var(--vino);border-radius:9px;padding:0 6px;text-decoration:none;white-space:nowrap}</style><!--/RR-CSS-->
 <!--CA-CSS--><style>.stat-card.ca{text-decoration:none;color:inherit;border-color:var(--navy);background:#eef2fa}.stat-card.ca .num{color:var(--navy)}.stat-card.ca:hover{background:#dfe6f5}</style><!--/CA-CSS-->
+<link rel="stylesheet" href="assets/css/tcds_oscuro.css">
+<style>
+  /* Estilos propios del índice (el tema común está en assets/css/tcds_oscuro.css) */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; font-size: 14px; line-height: 1.45; min-height: 100vh; overflow-x: hidden; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+
+  header { padding: 22px 32px 18px; }
+  header h1 { font-size: 1.32rem; font-weight: 650; letter-spacing: .2px; }
+  header .sub { font-size: .82rem; margin-top: 4px; }
+  header .meta { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  header .meta span, header .meta a { font-size: .74rem; color: var(--muted); border: 1px solid var(--line); border-radius: 2px; padding: 2px 8px; background: rgba(10,18,32,.5); text-decoration: none; }
+  header .meta a:hover { color: var(--text); border-color: #3d5277; }
+
+  /* Vistas: índice de botones y ficha del folio */
+  .vista { transition: opacity .32s ease, transform .32s cubic-bezier(.2,.7,.2,1), filter .32s ease; }
+  body.enfoque #vista-indice { opacity: .18; transform: scale(.985); filter: blur(2px); pointer-events: none; }
+  #vista-ficha { position: fixed; inset: 0; z-index: 50; overflow-y: auto; padding: 72px 20px 40px; opacity: 0; transform: translateY(14px); pointer-events: none; visibility: hidden; }
+  body.enfoque #vista-ficha { opacity: 1; transform: none; pointer-events: auto; visibility: visible; }
+
+  /* Conteos */
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; padding: 16px 32px; }
+  .stat-card { padding: 9px 16px 10px; min-width: 104px; text-align: center; cursor: pointer; user-select: none; }
+  .stat-card .num { font-size: 1.5rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stat-card .lbl { font-size: .7rem; margin-top: 4px; }
+  .stat-card.total .num { color: var(--text); }
+  .stat-card.terminada .num { color: var(--st-terminada); }
+  .stat-card.proceso .num { color: var(--st-proceso); }
+  .stat-card.prevencion .num { color: var(--st-prevencion); }
+  .stat-card.parcial .num { color: var(--st-parcial); }
+  .stat-card.prorroga .num { color: var(--st-prorroga); }
+  .stat-card.pendiente .num { color: var(--st-pendiente); }
+  .stat-card.desechada .num { color: var(--st-desechada); }
+  .stat-card.espera .num { color: var(--st-espera); }
+  .stat-card.on { border-color: var(--cyan) !important; }
+
+  /* Controles */
+  .controls { padding: 4px 32px 14px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .controls input[type=text], .controls select {
+    background: var(--ink1); color: var(--text); border: 1px solid var(--line); border-radius: 2px;
+    padding: 8px 12px; font-size: .85rem; outline: none; box-shadow: inset 0 2px 4px rgba(0,0,0,.35);
+  }
+  .controls input[type=text] { flex: 1; min-width: 220px; }
+  .controls input:focus, .controls select:focus { border-color: var(--cyan); }
+  .controls .count { font-size: .8rem; color: var(--muted); white-space: nowrap; margin-left: auto; }
+  .chk { display: inline-flex; gap: 6px; align-items: center; font-size: .8rem; color: var(--muted); cursor: pointer; }
+  .chk input { accent-color: var(--cyan); }
+
+  /* Botones de folio */
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 12px; padding: 4px 32px 36px; }
+  .folio-btn {
+    --st: var(--st-desechada);
+    position: relative; display: flex; flex-direction: column; gap: 6px; text-align: left; cursor: pointer;
+    font: inherit; color: var(--text); padding: 12px 14px 11px 16px; min-height: 124px;
+    background: linear-gradient(180deg, var(--ink3) 0%, var(--ink2) 100%);
+    border: 1px solid var(--line); border-radius: 2px; box-shadow: var(--bevel);
+    transition: transform .12s ease, box-shadow .12s ease, border-color .15s ease;
+  }
+  .folio-btn::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--st); box-shadow: 0 0 10px var(--st); opacity: .9; }
+  .folio-btn:hover { border-color: #3d5277; transform: translateY(-1px); }
+  .folio-btn:active { transform: translateY(2px); box-shadow: var(--bevel-press); }
+  .folio-btn .num { font-size: 1.02rem; font-weight: 700; letter-spacing: .4px; }
+  .folio-btn .suj { font-size: .8rem; color: #c3cbdb; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .folio-btn .pie { margin-top: auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: .7rem; color: var(--muted); }
+  .chip { display: inline-block; padding: 1px 7px; border-radius: 2px; font-size: .68rem; font-weight: 600; border: 1px solid currentColor; }
+  .chip.st { color: var(--st); background: color-mix(in srgb, var(--st) 12%, transparent); }
+  .chip.rr { color: var(--vino); }
+  .chip.av { color: var(--cyan); }
+  .vence.vencida { color: var(--st-pendiente); }
+  .vence.proxima { color: var(--gold); }
+  .vacio { grid-column: 1 / -1; padding: 30px; text-align: center; color: var(--muted); border: 1px dashed var(--line); }
+
+  .st-terminada { --st: var(--st-terminada); } .st-proceso { --st: var(--st-proceso); } .st-prorroga { --st: var(--st-prorroga); }
+  .st-pendiente { --st: var(--st-pendiente); } .st-prevencion { --st: var(--st-prevencion); } .st-parcial { --st: var(--st-parcial); }
+  .st-espera { --st: var(--st-espera); } .st-desechada { --st: var(--st-desechada); }
+  /* compatibilidad con el generador (no usado en esta vista) */
+  .badge.desechada { text-decoration: line-through; } .badge.otro { opacity: .8; }
+
+  /* Ficha del folio */
+  .ficha { max-width: 980px; margin: 0 auto; background: linear-gradient(180deg, rgba(30,47,75,.97), rgba(16,27,45,.97)); border: 1px solid var(--line); border-radius: 2px; box-shadow: 0 30px 80px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.06); }
+  .ficha-barra { display: flex; gap: 8px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .ficha-barra .esp { flex: 1; }
+  .btn3d {
+    display: inline-flex; align-items: center; gap: 7px; font: inherit; font-size: .8rem; font-weight: 600; color: var(--text); text-decoration: none; cursor: pointer;
+    padding: 7px 13px; background: linear-gradient(180deg, #24385a, #1a2a44); border: 1px solid #34496d; border-radius: 2px; box-shadow: var(--bevel);
+    transition: transform .1s ease, box-shadow .1s ease, border-color .15s ease;
+  }
+  .btn3d:hover { border-color: var(--cyan); color: #fff; }
+  .btn3d:active { transform: translateY(2px); box-shadow: var(--bevel-press); }
+  .btn3d.prim { background: linear-gradient(180deg, #1f5a73, #164357); border-color: #2a7f9f; }
+  .btn3d[disabled] { opacity: .4; pointer-events: none; }
+  .ficha-cab { padding: 22px 24px 18px; border-bottom: 1px solid var(--line); position: relative; }
+  .ficha-cab::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--st); box-shadow: 0 0 14px var(--st); }
+  .ficha-cab .ficha-num { font-size: 1.9rem; font-weight: 700; letter-spacing: .8px; line-height: 1.1; }
+  .ficha-cab .suj { font-size: 1.02rem; color: #d3d9e6; margin-top: 6px; }
+  .datos { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); background: var(--ink2); border-bottom: 1px solid var(--line); }
+  .dato { padding: 11px 16px; box-shadow: inset -1px -1px 0 var(--line-soft); }
+  .dato dt { font-size: .7rem; color: var(--muted); }
+  .dato dd { font-size: .95rem; font-weight: 600; margin-top: 2px; }
+  .seccion { padding: 18px 24px; border-bottom: 1px solid var(--line-soft); }
+  .seccion:last-child { border-bottom: none; }
+  .seccion h3 { font-size: .95rem; font-weight: 650; margin-bottom: 4px; }
+  .seccion .nota { font-size: .76rem; color: var(--muted); margin-bottom: 10px; max-width: 75ch; }
+  .tabla-oficios { width: 100%; border-collapse: collapse; font-size: .82rem; }
+  .tabla-oficios th { text-align: left; font-size: .72rem; font-weight: 600; padding: 6px 8px; }
+  .tabla-oficios td { padding: 7px 8px; border-top: 1px solid var(--line-soft); vertical-align: top; }
+  .lista { margin: 4px 0 0 18px; font-size: .85rem; max-width: 85ch; }
+  .lista li { margin-bottom: 6px; }
+  .grupo-enlaces { display: flex; flex-wrap: wrap; gap: 8px; }
+  .avance { display: inline-flex; gap: 8px; align-items: baseline; font-size: .9rem; padding: 8px 12px; border: 1px solid rgba(53,224,255,.35); background: rgba(53,224,255,.07); border-radius: 2px; margin-bottom: 10px; }
+  .sub2 { font-size: .8rem; font-weight: 650; color: #c3cbdb; margin: 12px 0 2px; }
+  .sin-dato { color: var(--muted); font-size: .84rem; }
+
+  footer { padding: 18px 32px 28px; font-size: .75rem; display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line-soft); }
+
+  @media (max-width: 700px) {
+    header, .stats, .controls, .rejilla, footer { padding-left: 14px; padding-right: 14px; }
+    header { padding-right: 64px !important; }
+    header h1 { font-size: 1.08rem; }
+    header .sub { font-size: .76rem; }
+    header .meta { gap: 5px; } header .meta span, header .meta a { font-size: .68rem; padding: 1px 6px; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+    .stat-card { min-width: 0; padding: 7px 4px 8px; }
+    .stat-card .num { font-size: 1.15rem; } .stat-card .lbl { font-size: .62rem; }
+    .controls .count { margin-left: 0; }
+    .rejilla { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 9px; }
+    .folio-btn { min-height: 112px; padding: 10px 10px 9px 13px; }
+    .folio-btn .num { font-size: .9rem; }
+    #vista-ficha { padding: 60px 8px 24px; }
+    .ficha-cab { padding: 16px 16px 14px; } .ficha-cab .ficha-num { font-size: 1.4rem; }
+    .seccion { padding: 14px 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .vista, .folio-btn, .btn3d, .stat-card { transition: none !important; }
+  }
+  @media print { #vista-ficha, .controls { display: none; } body.enfoque #vista-indice { opacity: 1; transform: none; filter: none; } }
+</style>
 </head>
 <body>
 
+<div id="vista-indice" class="vista">
 <header>
-  <h1> Genaro Carrasco Ozuna — Matriz de Solicitudes Institucionales</h1>
-  <div class="sub">Expediente de Transparencia y Protección de Derechos · CAOG840906RG3</div>
+  <h1>Genaro Carrasco Ozuna — Matriz de Solicitudes Institucionales</h1>
+  <div class="sub">Expediente de transparencia y protección de derechos · un botón por folio; al seleccionarlo se abre su ficha con estatus, avance documentado y descargas.</div>
   <div class="meta">
-    <span>📋 CURP: CAOG840906</span>
-    <span>🪪 RFC: CAOG840906</span>
-    <span>🔬 ORCID: 0009-0005-6358-9910</span>
+    <a href="https://orcid.org/0009-0005-6358-9910" rel="noopener">ORCID 0009-0005-6358-9910</a>
     <span>📅 Actualizado: 28/11/2026</span>
-    <span>🔗 FGR: FGR/CEDAC/0021</span>
-    <span>⚖️ PRODECON: 6394232</span>
+    <span>Avance documental: 02/12/2026</span>
+    <a href="recursos_revision.html">Recursos de revisión</a>
+    <a href="cerco_adicional.html">Cerco adicional</a>
+    <a href="https://doi.org/10.5281/zenodo.20331856" rel="noopener">DOI 10.5281/zenodo.20331856</a>
   </div>
 </header>
 
@@ -142,7 +177,7 @@
 </div>
 
 <div class="controls">
-  <input type="text" id="search" placeholder="🔍 Buscar folio, institución, estatus...">
+  <input type="text" id="search" placeholder="Buscar folio, institución, estatus..." aria-label="Buscar">
   <select id="filter-status">
     <option value="">— Todos los estatus —</option>
     <option value="terminada">Terminada</option>
@@ -154,36 +189,31 @@
     <option value="prorroga">Prórroga</option>
     <option value="desechada">Desechada</option>
   </select>
-  <select id="filter-tipo">
+  <select id="filter-tipo" aria-label="Tipo de solicitud">
     <option value="">— Todos los tipos —</option>
     <option value="Información pública">Información pública</option>
     <option value="Datos Personales">Datos Personales</option>
   </select>
+  <select id="orden" aria-label="Orden">
+    <option value="rec-desc">Recepción: más reciente</option>
+    <option value="rec-asc">Recepción: más antigua</option>
+    <option value="lim-asc">Fecha límite</option>
+    <option value="suj">Sujeto obligado</option>
+    <option value="folio">Folio</option>
+  </select>
+  <label class="chk"><input type="checkbox" id="solo-avance"> Con avance o recurso</label>
   <span class="count" id="vis-count">Mostrando 121 de 121</span>
 </div>
 
-<div class="table-wrap">
-<table id="main-table">
-<thead>
-<tr>
-  <th onclick="sortBy(0)">Folio <span class="sort-icon">⇅</span></th>
-  <th onclick="sortBy(1)">Institución <span class="sort-icon">⇅</span></th>
-  <th onclick="sortBy(2)">Tipo <span class="sort-icon">⇅</span></th>
-  <th onclick="sortBy(3)">Recepción <span class="sort-icon">⇅</span></th>
-  <th onclick="sortBy(4)">Límite <span class="sort-icon">⇅</span></th>
-  <th onclick="sortBy(5)">Estatus <span class="sort-icon">⇅</span></th>
-  <th>Respuesta</th>
-</tr>
-</thead>
-<tbody id="tbody">
-</tbody>
-</table>
-</div>
+<main class="rejilla" id="rejilla" aria-label="Folios"></main>
 
 <footer>
   <span>GeoSigma TCDS · ORCID 0009-0005-6358-9910 · GitHub: geozunac3536-jpg/trazabilidad_pnt</span>
   <span>Repositorio generado automáticamente · 28/11/2026</span>
 </footer>
+</div>
+
+<section id="vista-ficha" class="vista" role="dialog" aria-modal="true" aria-labelledby="ficha-folio" tabindex="-1"></section>
 
 <script>
 const DATA = [
@@ -310,12 +340,13 @@ const DATA = [
   ["450024600267526", "FED - Fiscalía General de la República", "Datos Personales", "17/11/2026", "22/12/2026", "En proceso con prevención, sin identidad acreditada", "prevencion", "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/ED5A3C6ACDB6737A95AF5E51639C8BDF"]
 ];
 
-// parse date dd/mm/yyyy → comparable int
+// fecha dd/mm/aaaa → entero comparable
 function parseDate(s) {
-  if (!s || s==='nan') return 0;
-  const [d,m,y] = s.split('/');
-  return parseInt(y+m+d);
+  if (!s || s === 'nan') return 0;
+  const [d, m, y] = s.split('/');
+  return parseInt(y + m + d);
 }
+const VIGENTES = new Set(['proceso', 'prorroga', 'espera', 'parcial', 'prevencion']);
 function dateCls(dateStr) {
   const today = 20261128;
   const d = parseDate(dateStr);
@@ -325,61 +356,223 @@ function dateCls(dateStr) {
   return 'ok';
 }
 
-let sortCol = 3, sortAsc = true;
-let rows = DATA.slice();
+const ETIQ = { terminada: 'Terminada', proceso: 'En proceso', espera: 'Información adicional', parcial: 'Parcialmente competente',
+  prevencion: 'Sin identidad acreditada', pendiente: 'Pendiente de acreditación', prorroga: 'Prórroga', desechada: 'Desechada' };
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const corto = s => String(s).replace(/^(FED|CMX|VER|COA|[A-Z]{2,3}) - /, '');
+const porFolio = new Map(DATA.map(r => [r[0], r]));
+let AVANCES = {}, RR = {}, METODO = '', visibles = [];
 
+// ---------- índice de botones ----------
 function render() {
-  const q = document.getElementById('search').value.toLowerCase();
+  const q = document.getElementById('search').value.toLowerCase().trim();
   const sf = document.getElementById('filter-status').value;
   const tf = document.getElementById('filter-tipo').value;
+  const orden = document.getElementById('orden').value;
+  const soloAv = document.getElementById('solo-avance').checked;
 
-  let visible = rows.filter(r => {
-    const text = r.join(' ').toLowerCase();
-    if (q && !text.includes(q)) return false;
+  visibles = DATA.filter(r => {
+    if (q && !r.join(' ').toLowerCase().includes(q) && !(RR[r[0]] && RR[r[0]].expediente.toLowerCase().includes(q))) return false;
     if (sf && r[6] !== sf) return false;
     if (tf && r[2] !== tf) return false;
+    if (soloAv && !AVANCES[r[0]] && !RR[r[0]]) return false;
     return true;
   });
+  const cmp = {
+    'rec-desc': (a, b) => parseDate(b[3]) - parseDate(a[3]) || a[0].localeCompare(b[0]),
+    'rec-asc': (a, b) => parseDate(a[3]) - parseDate(b[3]) || a[0].localeCompare(b[0]),
+    'lim-asc': (a, b) => parseDate(a[4]) - parseDate(b[4]),
+    'suj': (a, b) => corto(a[1]).localeCompare(corto(b[1]), 'es'),
+    'folio': (a, b) => a[0].localeCompare(b[0])
+  }[orden];
+  visibles.sort(cmp);
 
-  document.getElementById('vis-count').textContent = `Mostrando ${visible.length} de ${rows.length}`;
-
-  const tbody = document.getElementById('tbody');
-  tbody.innerHTML = visible.map(r => {
-    const tipoCls = r[2].includes('Datos') ? 'tipo-datos' : 'tipo-info';
-    const dcls = dateCls(r[4]);
-    const docHtml = r[7]
-      ? `<a class="doc-link" href="${r[7]}" target="_blank" rel="noopener">📎 Ver</a>`
-      : `<span class="no-doc">—</span>`;
-    return `<tr data-cls="${r[6]}">
-      <td><span class="folio">${r[0]}</span></td>
-      <td><span class="inst">${r[1]}</span></td>
-      <td><span class="tipo-badge ${tipoCls}">${r[2]}</span></td>
-      <td><span class="fecha">${r[3]}</span></td>
-      <td><span class="fecha-venc ${dcls}">${r[4]}</span></td>
-      <td><span class="badge ${r[6]}">${r[5]}</span></td>
-      <td>${docHtml}</td>
-    </tr>`;
-  }).join('');
+  document.getElementById('vis-count').textContent = `Mostrando ${visibles.length} de ${DATA.length}`;
+  const rej = document.getElementById('rejilla');
+  rej.innerHTML = visibles.length ? visibles.map(r => {
+    const av = AVANCES[r[0]], rr = RR[r[0]];
+    return `<button class="folio-btn st-${esc(r[6])}" data-folio="${esc(r[0])}" aria-label="Folio ${esc(r[0])}, ${esc(corto(r[1]))}, ${esc(r[5])}">
+      <span class="num mono">${esc(r[0])}</span>
+      <span class="suj">${esc(corto(r[1]))}</span>
+      <span class="pie">
+        <span class="chip st">${esc(ETIQ[r[6]] || r[5])}</span>
+        ${rr ? `<span class="chip rr" title="Recurso de revisión">RR ${esc(rr.expediente)}</span>` : ''}
+        ${av ? `<span class="chip av" title="${esc(av.avance)}">Avance</span>` : ''}
+        <span class="vence ${VIGENTES.has(r[6]) ? dateCls(r[4]) : ''}" title="Fecha límite">${esc(r[4])}</span>
+      </span>
+    </button>`;
+  }).join('') : '<p class="vacio">Ningún folio coincide con la búsqueda.</p>';
 }
 
-function sortBy(col) {
-  if (sortCol === col) sortAsc = !sortAsc; else { sortCol = col; sortAsc = true; }
-  rows.sort((a,b) => {
-    let va = a[col], vb = b[col];
-    if (col===3||col===4) { va = parseDate(va); vb = parseDate(vb); }
-    else { va = va.toLowerCase(); vb = vb.toLowerCase(); }
-    return sortAsc ? (va > vb ? 1 : va < vb ? -1 : 0) : (va < vb ? 1 : va > vb ? -1 : 0);
-  });
-  document.querySelectorAll('thead th').forEach((th,i) => th.classList.toggle('sorted', i===col));
-  render();
+// ---------- ficha del folio (segunda vista) ----------
+const fmtISO = s => { if (!s) return ''; const [y, m, d] = s.split('-'); return d ? `${d}/${m}/${y}` : s; };
+const driveUrl = id => `https://drive.google.com/file/d/${encodeURIComponent(id)}/view`;
+
+function ficha(folio) {
+  const r = porFolio.get(folio);
+  if (!r) return null;
+  const av = AVANCES[folio], rr = RR[folio];
+  const idx = visibles.findIndex(x => x[0] === folio);
+  const prev = idx > 0 ? visibles[idx - 1][0] : '', next = idx >= 0 && idx < visibles.length - 1 ? visibles[idx + 1][0] : '';
+  let h = `<article class="ficha st-${esc(r[6])}">
+    <div class="ficha-barra">
+      <button class="btn3d" data-accion="cerrar" title="Volver (Esc)">← Índice</button>
+      <span class="esp"></span>
+      <button class="btn3d" data-ir="${esc(prev)}" ${prev ? '' : 'disabled'} title="Folio anterior (←)">‹ Anterior</button>
+      <button class="btn3d" data-ir="${esc(next)}" ${next ? '' : 'disabled'} title="Folio siguiente (→)">Siguiente ›</button>
+    </div>
+    <div class="ficha-cab">
+      <div class="ficha-num mono" id="ficha-folio">${esc(r[0])}</div>
+      <div class="suj">${esc(r[1])}</div>
+    </div>
+    <dl class="datos">
+      <div class="dato"><dt>Fecha de recepción</dt><dd>${esc(r[3])}</dd></div>
+      <div class="dato"><dt>Fecha límite</dt><dd class="vence ${VIGENTES.has(r[6]) ? dateCls(r[4]) : ''}">${esc(r[4])}</dd></div>
+      <div class="dato"><dt>Tipo de solicitud</dt><dd>${esc(r[2])}</dd></div>
+      <div class="dato"><dt>Estatus oficial PNT</dt><dd><span class="chip st">${esc(r[5])}</span></dd></div>
+      <div class="dato"><dt>Recurso de revisión</dt><dd>${rr ? `<span class="mono">${esc(rr.expediente)}</span>` : '—'}</dd></div>
+    </dl>`;
+
+  if (av) {
+    h += `<div class="seccion">
+      <h3>Avance documentado</h3>
+      <p class="nota">${esc(METODO)}</p>
+      <div class="avance"><strong>${esc(av.avance)}</strong>${av.fecha_avance ? `<span>${esc(av.fecha_avance)}</span>` : ''}<span class="mono" style="color:var(--muted)">${esc(av.clave)}</span></div>
+      <div class="sub2">Materia</div><p>${esc(av.materia)}</p>
+      <div class="sub2">Documentos de respuesta</div>
+      <table class="tabla-oficios"><thead><tr><th>Oficio</th><th>Área</th><th>Fecha</th></tr></thead><tbody>
+      ${av.documentos.map(d => `<tr><td class="mono">${esc(d.oficio)}</td><td>${esc(d.area)}</td><td>${esc(d.fecha)}</td></tr>`).join('')}
+      </tbody></table>
+    </div>
+    <div class="seccion">
+      <h3>Análisis del titular</h3>
+      <p class="nota">Resumen del reporte forense elaborado por el titular sobre este ejercicio. Es una lectura de parte, no forma parte de la respuesta oficial.</p>
+      <div class="sub2">Hallazgos</div>
+      <ul class="lista">${av.analisis_titular.hallazgos.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+      <div class="sub2">Observaciones sobre la respuesta</div>
+      <ul class="lista">${av.analisis_titular.observaciones.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    </div>`;
+  }
+
+  if (rr) {
+    const fila = (k, v) => v ? `<tr><td style="color:var(--muted);width:42%">${k}</td><td>${esc(v)}</td></tr>` : '';
+    h += `<div class="seccion">
+      <h3>Recurso de revisión ${esc(rr.expediente)}</h3>
+      <table class="tabla-oficios"><tbody>
+        ${fila('Autoridad garante', rr.autoridad_garante)}
+        ${fila('Régimen legal', rr.regimen_legal_del_recurso)}
+        ${fila('Interposición', fmtISO(rr.fecha_interposicion_rr))}
+        ${fila('Admisión', fmtISO(rr.fecha_admision))}
+        ${fila('Resolución', fmtISO(rr.fecha_resolucion))}
+        ${fila('Sentido', rr.sentido_resolucion)}
+        ${fila('Estado del recurso', rr.estado_del_recurso)}
+        ${fila('Días hábiles, admisión a resolución', rr.dh_admision_a_resolucion)}
+      </tbody></table>
+    </div>`;
+  }
+
+  const enlaces = [];
+  if (r[7]) enlaces.push(`<a class="btn3d prim" href="${esc(r[7])}" target="_blank" rel="noopener">⬇ Adjuntos de la respuesta (PNT)</a>`);
+  if (av) av.enlaces.forEach(e => enlaces.push(`<a class="btn3d" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.texto)}</a>`));
+  if (rr) {
+    if (rr.drive_id_acuse_interposicion) enlaces.push(`<a class="btn3d" href="${driveUrl(rr.drive_id_acuse_interposicion)}" target="_blank" rel="noopener">Acuse del recurso</a>`);
+    if (rr.drive_id_resolucion) enlaces.push(`<a class="btn3d" href="${driveUrl(rr.drive_id_resolucion)}" target="_blank" rel="noopener">Resolución del recurso</a>`);
+    enlaces.push(`<a class="btn3d" href="recursos_revision.html#${esc(rr.expediente.replace(/[^A-Za-z0-9]/g, ''))}">Ver en recursos de revisión</a>`);
+  }
+  h += `<div class="seccion"><h3>Documentos y enlaces</h3>
+    ${enlaces.length ? `<div class="grupo-enlaces">${enlaces.join('')}</div>` : '<p class="sin-dato">Este folio no tiene documentos enlazados en el registro.</p>'}
+  </div></article>`;
+  return h;
 }
 
-document.getElementById('search').addEventListener('input', render);
-document.getElementById('filter-status').addEventListener('change', render);
-document.getElementById('filter-tipo').addEventListener('change', render);
+const panel = document.getElementById('vista-ficha');
+let ultimoBoton = null;
+function abrir(folio) {
+  const html = ficha(folio);
+  if (!html) return cerrar();
+  panel.innerHTML = html;
+  panel.scrollTop = 0;
+  document.body.classList.add('enfoque');
+  panel.focus({ preventScroll: true });
+}
+function cerrar() {
+  document.body.classList.remove('enfoque');
+  if (location.hash.startsWith('#/f/')) history.replaceState(null, '', location.pathname + location.search);
+  if (ultimoBoton) ultimoBoton.focus({ preventScroll: true });
+}
+function ruta() {
+  const m = location.hash.match(/^#\/f\/(\d+)/);
+  if (m) abrir(m[1]); else if (document.body.classList.contains('enfoque')) cerrar();
+}
+
+document.getElementById('rejilla').addEventListener('click', e => {
+  const b = e.target.closest('.folio-btn');
+  if (!b) return;
+  ultimoBoton = b;
+  location.hash = '#/f/' + b.dataset.folio;
+});
+panel.addEventListener('click', e => {
+  const ir = e.target.closest('[data-ir]');
+  if (ir && ir.dataset.ir) { history.replaceState(null, '', '#/f/' + ir.dataset.ir); abrir(ir.dataset.ir); return; }
+  if (e.target.closest('[data-accion="cerrar"]') || e.target === panel) { history.pushState(null, '', location.pathname + location.search); cerrar(); }
+});
+document.addEventListener('keydown', e => {
+  if (!document.body.classList.contains('enfoque')) return;
+  if (e.key === 'Escape') { history.pushState(null, '', location.pathname + location.search); cerrar(); }
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+    const objetivo = e.key === 'ArrowLeft' ? panel.querySelectorAll('[data-ir]')[0] : panel.querySelectorAll('[data-ir]')[1];
+    if (objetivo && objetivo.dataset.ir) { history.replaceState(null, '', '#/f/' + objetivo.dataset.ir); abrir(objetivo.dataset.ir); }
+  }
+});
+window.addEventListener('hashchange', ruta);
+
+// Tarjetas de conteo como filtros
+const claseDe = el => Object.keys(ETIQ).find(k => el.classList.contains(k));
+document.querySelectorAll('.stats .stat-card').forEach(c => {
+  if (c.tagName === 'A') return;
+  c.setAttribute('role', 'button'); c.tabIndex = 0;
+  const activar = () => {
+    const k = c.classList.contains('total') ? '' : (claseDe(c) || '');
+    document.getElementById('filter-status').value = k;
+    document.querySelectorAll('.stats .stat-card').forEach(x => x.classList.toggle('on', x === c));
+    render();
+  };
+  c.addEventListener('click', activar);
+  c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activar(); } });
+});
+
+['search', 'filter-status', 'filter-tipo', 'orden', 'solo-avance'].forEach(id =>
+  document.getElementById(id).addEventListener(id === 'search' ? 'input' : 'change', render));
+
+// CSV sencillo con comillas
+function csv(texto) {
+  const filas = []; let f = [], v = '', q = false;
+  for (let i = 0; i < texto.length; i++) {
+    const c = texto[i];
+    if (q) { if (c === '"') { if (texto[i + 1] === '"') { v += '"'; i++; } else q = false; } else v += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { f.push(v); v = ''; }
+    else if (c === '\n') { f.push(v.replace(/\r$/, '')); filas.push(f); f = []; v = ''; }
+    else v += c;
+  }
+  if (v || f.length) { f.push(v); filas.push(f); }
+  const cab = filas.shift();
+  return filas.filter(x => x.length > 1).map(x => Object.fromEntries(cab.map((k, i) => [k, x[i] || ''])));
+}
 
 render();
+Promise.allSettled([
+  fetch('assets/data/avances.json').then(r => r.ok ? r.json() : null),
+  fetch('04_RECURSOS_REVISION/recursos_revision.csv').then(r => r.ok ? r.text() : '')
+]).then(([a, b]) => {
+  if (a.status === 'fulfilled' && a.value) { METODO = a.value.metodo; a.value.entregas.forEach(e => AVANCES[e.folio] = e); }
+  if (b.status === 'fulfilled' && b.value) csv(b.value).forEach(x => { if (x.folio) RR[x.folio] = x; });
+  render();
+  ruta();
+});
 </script>
+<script src="assets/js/fondo_granular.js" defer></script>
+<script src="assets/js/reloj_tcds_adorno.js" defer></script>
 <!--RR-JS--><script>(function(){const RR={"340031000240226": "INFON2634803", "450024600096126": "FGR2607067", "340018001223026": "IMSS2607051", "340027700062326": "SAT2607042", "343204900019026": "ATDT2607389", "342259800048026": "GN2607409", "343224900038026": "Trans2608173", "341000100043626": "OPR2608391", "090165926000296": "SNINFOCDMX", "340027700068926": "SAT2609690", "340024000011226": "PRS2610007", "340027100027726": "STPS2610620", "400030200057126": "CD2610732", "340027100027826": "STPS2611014", "340024200005926": "PRODE2612313", "771277626000139": "Poder2612894", "340006100001726": "CNPRD2613106", "342259800058926": "GN2617625", "340027100052926": "STPS2620966"},L={"340031000240226": "INFON2634803", "450024600096126": "FGR2607067", "340018001223026": "IMSS2607051", "340027700062326": "SAT2607042", "343204900019026": "ATDT2607389", "342259800048026": "GN2607409", "343224900038026": "Trans2608173", "341000100043626": "OPR2608391", "090165926000296": "S/N-INFOCDMX", "340027700068926": "SAT2609690", "340024000011226": "PRS2610007", "340027100027726": "STPS2610620", "400030200057126": "CD2610732", "340027100027826": "STPS2611014", "340024200005926": "PRODE2612313", "771277626000139": "Poder2612894", "340006100001726": "CNPRD2613106", "342259800058926": "GN2617625", "340027100052926": "STPS2620966"};const tb=document.getElementById('tbody');if(!tb)return;function mark(){tb.querySelectorAll('span.folio').forEach(s=>{const f=s.textContent.trim();if(RR[f]&&!(s.nextElementSibling&&s.nextElementSibling.classList.contains('rr-badge'))){const a=document.createElement('a');a.className='rr-badge';a.href='recursos_revision.html#'+RR[f];a.textContent='⚖️ '+L[f];a.title='Recurso de revisión';s.after(a);}});}new MutationObserver(mark).observe(tb,{childList:true});mark();})();</script><!--/RR-JS-->
 </body>
 </html>
