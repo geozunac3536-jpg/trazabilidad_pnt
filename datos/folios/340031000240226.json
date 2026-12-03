@@ -1,0 +1,31 @@
+{
+ "folio": "340031000240226",
+ "sujeto_obligado": "FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT)",
+ "tipo_solicitud": "Datos Personales",
+ "fecha_recepcion": "21/09/2026",
+ "fecha_limite": "19/10/2026",
+ "estatus_oficial_pnt": "Pendiente de acreditación de la identidad",
+ "clase_estatus": "pendiente",
+ "nota_sobre_estatus": "",
+ "marcas_textuales_en_respuesta": [
+  {
+   "marca": "identidad",
+   "descripcion": "Condiciona a acreditar identidad",
+   "fragmento": "…conocimiento que se ha emitido una respuesta; sin embargo, por tratarse de datos personales, es necesario que acredite su identidad de manera fehaciente (presencial) ante este Instituto. En ese sentido, con fundamento en…"
+  }
+ ],
+ "respuesta_registrada_pnt": "En atención a su solicitud de acceso a datos personales, se hace de su conocimiento que se ha emitido una respuesta; sin embargo, por tratarse de datos personales, es necesario que acredite su identidad de manera fehaciente (presencial) ante este Instituto. En ese sentido, con fundamento en lo previsto en el artículo 43 de la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados, mismo que en su parte conducente dice: Artículo 43. Para el ejercicio de los derechos ARCO será necesario acreditar la identidad del titular […] En ese sentido, deberá de enviar un correo electrónico a calopezm@infonavit.org.mx a fin de tramitar la entrega de la información. Para lo anterior, deberá de indicar en que parte de la República Mexicana se encuentra, así como el número de folio de su solicitud (constante de 15 dígitos). No se omite señalar que los datos personales se mantendrán durante un plazo máximo de sesenta días, contados a partir del día siguiente en que se le notifica la respuesta. Transcurrido ese plazo se procederá a la destrucción del material. Lo anterior, dejando a salvo el derecho que le asiste de presentar una nueva solicitud.",
+ "url_adjuntos_pnt": "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/6817968467CD528251D32056A75E9521",
+ "recurso_revision": {
+  "expediente": "INFON2634803",
+  "autoridad_garante": "No consta en los documentos localizados (expediente citado por el sujeto obligado)",
+  "interposicion": "",
+  "resolucion": "",
+  "sentido": "",
+  "estado": "Sólo citado por el sujeto obligado"
+ },
+ "avance_documentado": null,
+ "valoracion_del_titular": null,
+ "textos_de_documentos": [],
+ "ficha_html": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/index.html#/f/340031000240226"
+}

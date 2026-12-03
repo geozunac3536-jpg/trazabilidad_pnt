@@ -1,0 +1,49 @@
+{
+ "folio": "342746500082626",
+ "sujeto_obligado": "FED - Agencia Nacional de Aduanas de México (ANAM)",
+ "tipo_solicitud": "Información pública",
+ "fecha_recepcion": "30/10/2026",
+ "fecha_limite": "30/11/2026",
+ "estatus_oficial_pnt": "En proceso",
+ "clase_estatus": "proceso",
+ "nota_sobre_estatus": "",
+ "marcas_textuales_en_respuesta": [],
+ "respuesta_registrada_pnt": "",
+ "url_adjuntos_pnt": "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/32599935BBAC3EDC1AE34433C2BD2B86",
+ "recurso_revision": null,
+ "avance_documentado": {
+  "avance": "Respuesta recibida",
+  "fecha": null,
+  "documentos": [
+   {
+    "oficio": "Sin número",
+    "area": "Dirección de Evaluación de la Confiabilidad",
+    "fecha": "No visible en el documento"
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Solicitud y anexo (PDF)",
+    "url": "https://drive.google.com/file/d/1eY6j1Pn8LBxUMiMTrnxGG4x0aR-aOpBn/view"
+   },
+   {
+    "texto": "Respuesta de la ANAM (PDF)",
+    "url": "https://drive.google.com/file/d/1cQEmd9BdS3_VcHAJshMmPszV7qt55qC2/view"
+   }
+  ]
+ },
+ "valoracion_del_titular": {
+  "hallazgos": [
+   "ANAM precisa que, respecto de servicios prestados por terceros contratados por la Agencia, únicamente considera las evaluaciones realizadas dentro de dicha relación contractual institucional, por lo que NO toma en cuenta evaluaciones practicadas por empresas o particulares sin vínculo contractual con ANAM (descartando validez aduanera a listas privadas como R-Control).",
+   "El acceso, consulta y tratamiento de los expedientes de confiabilidad de ANAM está restringido exclusivamente a personas servidoras públicas facultadas para fines institucionales conforme a su Aviso de Privacidad (Anexo 2)."
+  ],
+  "observaciones": [
+   "Invocación del Criterio SO/007/2019 para entregar pronunciamiento interno sin firma autógrafa visible.",
+   "Declaración de que la documentación soporte señalada no obra en los archivos de la Dirección de Evaluación de la Confiabilidad sin acompañar acta del Comité de Transparencia."
+  ]
+ },
+ "textos_de_documentos": [
+  "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/342746500082626/respuesta_ANAM.txt"
+ ],
+ "ficha_html": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/index.html#/f/342746500082626"
+}

@@ -1,0 +1,58 @@
+{
+ "folio": "340025500179526",
+ "sujeto_obligado": "FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)",
+ "tipo_solicitud": "Información pública",
+ "fecha_recepcion": "30/10/2026",
+ "fecha_limite": "01/12/2026",
+ "estatus_oficial_pnt": "En proceso",
+ "clase_estatus": "proceso",
+ "nota_sobre_estatus": "",
+ "marcas_textuales_en_respuesta": [],
+ "respuesta_registrada_pnt": "",
+ "url_adjuntos_pnt": "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/C18B329BA915F4282B549D6C3A93D9F9",
+ "recurso_revision": null,
+ "avance_documentado": {
+  "avance": "Respuesta recibida",
+  "fecha": "01/12/2026",
+  "documentos": [
+   {
+    "oficio": "Carátula sin número",
+    "area": "Unidad de Transparencia",
+    "fecha": "01/12/2026"
+   },
+   {
+    "oficio": "099/2026",
+    "area": "DGAF — Dirección Ejecutiva de Asuntos Jurídicos",
+    "fecha": "01/12/2026"
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Solicitud y anexo (PDF)",
+    "url": "https://drive.google.com/file/d/1ErUVYVtVBle1WpjLS9i_8ctWwea8uvHX/view"
+   },
+   {
+    "texto": "Respuesta completa (ZIP, 2 PDF)",
+    "url": "https://drive.google.com/file/d/1HDYnfJDMkR6GRUxOBXm23ck2xuB9BY6D/view"
+   }
+  ]
+ },
+ "valoracion_del_titular": {
+  "hallazgos": [
+   "Cero visitas de inspección practicadas por la Dirección Ejecutiva de Supervisión a Transportes Narcea y Correcaminos Tucán entre 2020 y 2026.",
+   "18 boletas de infracción registradas en el SIAF (11 de Transportes Narcea y 7 de Correcaminos Tucán), incluyendo 2 boletas de Correcaminos Tucán en 2025 y 1 en 2026 que acreditan continuidad operativa posterior a la carta patronal de absorción del 14/06/2025.",
+   "Dirección de Trámites afirma que el SIAF no cuenta con módulo de consulta por número de engomado de Autorización Expresa (0383942)."
+  ],
+  "observaciones": [
+   "Omisión total de respuesta a los numerales 2, 3, 4, 5 y 6 (padrón de unidades, altas/bajas entre ambas morales, remolques armados/reconstruidos y normativa de doble remolque).",
+   "Evasión de numerales 7, 8 y 9 mediante dos enlaces impresos a un visor genérico de Google Maps.",
+   "Falta de turno a los Centros SICT estatales (incluido Centro SICT Veracruz) pese a invocar el art. 47 fr. XVIII del Reglamento Interior.",
+   "Recorte temporal a 2020-2026 cuando el Apartado II pidió desde el 01/01/2018."
+  ]
+ },
+ "textos_de_documentos": [
+  "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179526/caratula_UT_SICT.txt",
+  "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179526/oficio_DGAF_099_2026.txt"
+ ],
+ "ficha_html": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/index.html#/f/340025500179526"
+}

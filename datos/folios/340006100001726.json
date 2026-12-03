@@ -1,0 +1,25 @@
+{
+ "folio": "340006100001726",
+ "sujeto_obligado": "FED - Centro Nacional de Prevención de Desastres (CENAPRED)",
+ "tipo_solicitud": "Información pública",
+ "fecha_recepcion": "18/05/2026",
+ "fecha_limite": "15/06/2026",
+ "estatus_oficial_pnt": "Terminada",
+ "clase_estatus": "terminada",
+ "nota_sobre_estatus": "Etiqueta de trámite de la PNT; no acredita que se haya entregado lo solicitado.",
+ "marcas_textuales_en_respuesta": [],
+ "respuesta_registrada_pnt": "Estimada/o Solicitante: Hago referencia a su solicitud de acceso a la información con número de folio 340006100001726 dirigida a la Unidad de Transparencia (UT) de este Centro Nacional de Prevención de Desastres (CENAPRED), a través de la cual requiere lo siguiente: “Solicito en versión pública o electrónica la copia de los manuales técnicos, protocolos de actuación, lineamientos operativos o documentos normativos internos vigentes mediante los cuales el Centro Nacional de Prevención de Desastres (CENAPRED) gestiona, audita y mitiga los falsos positivos o falsas alarmas generadas por sus sistemas automatizados de monitoreo. Para delimitar la competencia estricta y exclusiva de este Sujeto Obligado, requiero que la búsqueda contemple la información documental aplicada al Sistema de Monitoreo del Volcán Popocatépetl, a los sistemas de procesamiento de la Subdirección de Riesgos Dinámicos, o a las plataformas de detección de puntos de calor de la Subdirección de Sistemas de Información Geográfica sobre Riesgos. La información debe establecer: 1. Si dichos sistemas automatizados críticos requieren obligatoriamente de un mecanismo de validación humana, redundancia matemática o confirmación cruzada antes de emitir un dictamen, reporte o alerta institucional. 2. El procedimiento o protocolo técnico para la corrección inmediata en caso de que la red de sensores o algoritmos genere un falso positivo. En caso de no localizar documentación en la materia, solicito Declaratoria de Inexsitencia formal emitida por el Comité de Transparencia. En caso de notoria incompetencia, solicito que la respuesta no se limite a una negativa, sino que, conforme al criterio aplicable de orientación, identifique fundada y motivadamente al sujeto obligado competente para emitir, regular o auditar dichos protocolos, a fin de redireccionara mi petición” (Sic). Al respecto, se anexa respuesta al presente.",
+ "url_adjuntos_pnt": "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/580AB81ACBDBDB2563AB3E09FF252620",
+ "recurso_revision": {
+  "expediente": "CNPRD2613106",
+  "autoridad_garante": "Transparencia para el Pueblo (SABG)",
+  "interposicion": "05/06/2026",
+  "resolucion": "07/09/2026",
+  "sentido": "CONFIRMA",
+  "estado": "Resuelto"
+ },
+ "avance_documentado": null,
+ "valoracion_del_titular": null,
+ "textos_de_documentos": [],
+ "ficha_html": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/index.html#/f/340006100001726"
+}

@@ -1,0 +1,40 @@
+# Trazabilidad PNT — Genaro Carrasco Ozuna
+
+> Registro verificable de 121 solicitudes de acceso a la información y de datos personales presentadas ante la Plataforma Nacional de Transparencia (México), con su estatus oficial, el texto literal de cada respuesta registrada, los recursos de revisión y el avance documental posterior. Estatus oficial al 28/11/2026.
+
+Advertencia de lectura: «Terminada» no significa «respondida de fondo». En la Plataforma Nacional de Transparencia, «Terminada» es una etiqueta de trámite: indica que el sujeto obligado cerró el procedimiento, no que haya entregado la información o los datos solicitados. A juicio del titular, la mayoría de los cierres de este registro no atendieron el fondo: se entregaron documentos distintos de los pedidos o elaborados para la ocasión; se declaró inexistencia sin resolución del Comité de Transparencia; se invocaron causales para no entregar; se declaró incompetencia u orientó a otro sujeto, lo que el titular registra como prueba de que ninguna autoridad atiende el tratamiento denunciado (vacío regulatorio) y no como error de destino; y en datos personales el acceso se condicionó a acreditar la identidad en persona, una carga que el titular considera dilatoria y desproporcionada porque su identidad ya constaba desde el inicio. Las cifras oficiales se publican tal como las registra la PNT; esta valoración es del titular y se presenta por separado.
+
+Contraste al corte: 99 de 121 folios figuran como «Terminada»; 1 de 11 solicitudes de datos personales terminadas; 15 terminadas declaran incompetencia u orientan a otro sujeto y 4 declaran inexistencia según el texto de su respuesta; 19 recursos de revisión, 0 revocan o modifican.
+
+Todo lo de esta zona es texto plano o datos estructurados: no requiere ejecutar JavaScript ni hacer reconocimiento óptico.
+
+## Datos
+- [folios.json](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/folios.json): los 121 folios con estatus, respuesta registrada, marcas textuales, recurso de revisión, avance y valoración del titular cuando existe.
+- [folios.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/folios.csv): resumen tabular.
+- [contraste.json](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/contraste.json): cifras oficiales frente a lo que contienen las respuestas.
+- [Ficha por folio en Markdown](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/README.md): `datos/folios/<folio>.md` y `.json`.
+- [recursos_revision.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/04_RECURSOS_REVISION/recursos_revision.csv) y [actuaciones_rr.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/04_RECURSOS_REVISION/actuaciones_rr.csv).
+- [procedimientos.csv](https://geozunac3536-jpg.github.io/trazabilidad_pnt/05_CERCO_ADICIONAL/procedimientos.csv): vías fuera de la PNT.
+- [metadata.json](https://geozunac3536-jpg.github.io/trazabilidad_pnt/metadata.json): exportación oficial completa de la PNT.
+
+## Textos extraídos de documentos oficiales
+Cada archivo indica el documento de origen, su huella SHA-256 y el método de extracción.
+- [aviso_privacidad_integral_DGPMPT.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179326/aviso_privacidad_integral_DGPMPT.txt) — folio 340025500179326
+- [aviso_privacidad_simplificado_DGPMPT.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179326/aviso_privacidad_simplificado_DGPMPT.txt) — folio 340025500179326
+- [caratula_UT_SICT.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179326/caratula_UT_SICT.txt) — folio 340025500179326
+- [oficio_DGAF_048_2026.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179326/oficio_DGAF_048_2026.txt) — folio 340025500179326
+- [oficio_DGPMPT_146.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179326/oficio_DGPMPT_146.txt) — folio 340025500179326
+- [oficio_DGPMPT_152_alcance2.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179326/oficio_DGPMPT_152_alcance2.txt) — folio 340025500179326
+- [caratula_UT_SICT.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179526/caratula_UT_SICT.txt) — folio 340025500179526
+- [oficio_DGAF_099_2026.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025500179526/oficio_DGAF_099_2026.txt) — folio 340025500179526
+- [ampliacion_plazo_SE.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025900101626/ampliacion_plazo_SE.txt) — folio 340025900101626
+- [respuesta_SEGOB_6929.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340026200227926/respuesta_SEGOB_6929.txt) — folio 340026200227926
+- [respuesta_GN_2963.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/342259800130026/respuesta_GN_2963.txt) — folio 342259800130026
+- [respuesta_CFCRL_SIP618.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/342589700061826/respuesta_CFCRL_SIP618.txt) — folio 342589700061826
+- [respuesta_ANAM.txt](https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/342746500082626/respuesta_ANAM.txt) — folio 342746500082626
+
+## Método y citas
+- [Método del avance documental](https://geozunac3536-jpg.github.io/trazabilidad_pnt/06_AVANCES_ENTREGAS/LEEME.md)
+- [Aviso sobre datos personales](https://geozunac3536-jpg.github.io/trazabilidad_pnt/AVISO_DATOS_PERSONALES.md)
+- DOI: https://doi.org/10.5281/zenodo.20331856 · Código: https://github.com/geozunac3536-jpg/trazabilidad_pnt · Licencia CC BY-NC-SA 4.0
+- Autor: Genaro Carrasco Ozuna, ORCID https://orcid.org/0009-0005-6358-9910

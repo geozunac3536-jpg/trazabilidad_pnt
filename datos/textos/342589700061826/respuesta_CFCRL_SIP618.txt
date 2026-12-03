@@ -1,0 +1,1253 @@
+# Texto extraído de documento oficial
+folio_pnt: 342589700061826
+documento: SIP 618.pdf
+drive_id: 1tF7C7dtlemp_1cpNQR0H9L3QdsvNsVAm
+sha256_pdf: ab374dedc98b58cd1fd2a6965b513e8266d38de0df37e566e126c64b584cb482
+paginas: 26
+metodo: capa de texto del PDF y, en las páginas escaneadas, reconocimiento óptico (Tesseract, español)
+nota: Transcripción automática para lectura por máquina. Puede contener errores de reconocimiento; el documento original es la fuente válida.
+
+--- página 1 de 26 ---
+Secretaría del Trabajo (a) Y REGISTRO LABORAL
+
+y Previsión Social
+
+í ¡e CENTRO FEDERAL
+Trabajo | QQ DE CONCILIACIÓN
+
+Coordinación General de Asuntos Jurídicos
+Dirección de Gestión, Análisis e Información Institucional
+Subdirección de Acceso a la Información
+
+Oficio No. CFCRL/CGAJ-83.1/581/2026
+Asunto: Solicitud de Información Pública 342589700061826.
+
+Ciudad de México, 30 de noviembre de 2026.
+APRECIABLE SOLICITANTE
+
+En atención a su solicitud de acceso a la información que fue recibida mediante el Sistema de Solicitudes de Acceso a la
+Información con fecha 30 de octubre de 2026 y registrada con el folio 342589700061826, cuyo contenido es del tenor
+siguiente:
+
+“Contratos colectivos y reglamentos interiores de trabajo de dos empresas del autotransporte de carga, y
+registros de solicitudes de conciliación. Numerales solicitados: 1 a 6, conforme al apartado II del documento
+adjunto. I. Objeto y remisión al documento adjunto Con fundamento en los artículos 60., apartado A, y 80. de
+la Constitución Política de los Estados Unidos Mexicanos, y 8, fracción HI, 16, 17, 131, 138, 140 y 141 de la Ley
+General de Transparencia y Acceso a la Información Pública publicada en el Diario Oficial de la Federación el
+20 de marzo de 2025 (LGTAIP), solicito, exclusivamente por la vía de acceso a la información pública, la entrega
+electrónica de los documentos, registros, minutas, convenios, datos estadísticos y versiones públicas que
+obran o deben obrar en los archivos de este sujeto obligado, en los términos del documento adjunto en
+formato PDF. El documento adjunto forma parte integrante de esta solicitud. En él se precisan: (ID) las
+atribuciones y elementos que sustentan la existencia de la información; (1) el periodo, las personas morales
+u organizaciones y los términos de búsqueda; (111) los numerales solicitados; (IV) la forma de atención de cada
+numeral; (V) las áreas en que se solicita la búsqueda; (VI) la modalidad de entrega, y (VII) precisiones sobre la
+respuesta. La solicitud no versa sobre datos personales de la persona solicitante ni constituye ejercicio de
+derechos ARCO. II. Forma de atención (síntesis del apartado IV del documento adjunto) Solicito que cada
+numeral se atienda por separado, conservando su numeración, indicando en cada uno si: (a) el documento
+existe y se entrega en el formato en que obre (artículo 131); (b) existe pero se clasifica, con la versión pública
+y la resolución del Comité de Transparencia; (c) no se localizó, con las áreas que buscaron, los criterios
+empleados y la resolución del Comité de Transparencia (artículos 140 y 141), o (d) no corresponde a las
+facultades, competencias o funciones de este sujeto obligado o no existe obligación jurídica de documentario,
+con la cita de la disposición aplicable (artículo 17). Cuando se solicite un dato numérico y el resultado sea cero,
+solicito que el cero se informe como respuesta (artículo 141). No se solicita la elaboración de documentos ad
+hoc; la referencia a esa circunstancia no sustituye la indicación del supuesto que corresponda. HIT. Formalidad
+de las respuestas Solicito que las respuestas de la Unidad de Transparencia y de las áreas consten en oficio
+con número, lugar y fecha, nombre, cargo y firma de la persona servidora pública que las emite, y que, cuando
+sea posible, los archivos se entreguen con texto seleccionable. IV. Adjunto Si el archivo adjunto no pudiera
+abrirse, solicito que se me comunique por esta Plataforma para remitirlo nuevamente.
+
+Datos complementarios: 1. Periodo de búsqueda: el señalado en el apartado II del documento adjunto (por
+regla general, del 1 de enero de 2020 a la fecha de presentación de la solicitud). 2. Personas morales y
+organizaciones: las precisadas en el apartado II del documento adjunto. 3. Términos de búsqueda
+(enunciativos, en cualquier combinación): «Recurso Confiable, S.A. de C.V.»; «R-Control»; «Opalo»;
+«confiabilidad de operadores»; «verificación de antecedentes»; «antecedentes laborales»; «lista negra»;
+
+27 20206
+
+año de
+>» i Margarita Carretera Picacho-Ajusco N*714, col. Torres de Padierna, CP. 14209, Alcaldía Tlalpan, Ciudad de México Tel: 5555748600 www.gob.mx/cfcrl
+
+--- página 2 de 26 ---
+e .
+, Trabajo IO CENTRO FEDERAL
+, DE CONCILIACIÓN
+Si taría del Trab:
+ie a ajo (5 Y REGISTRO LABORAL
+
+Ano
+
+Coordinación General de Asuntos Jurídicos
+Dirección de Gestión, Análisis e Información Institucional
+Subdirección de Acceso a la Información
+
+«boletinaje»; «boletín»; «alertamiento»; «centro de alertamiento»; «No Apto»; «No Recomendable»; «No
+Aprobado»; «incidencias de operadores»; «base de datos de operadores», además de los términos específicos
+del apartado II del documento adjunto. 4. Tipo de documentos: convenios, bases o acuerdos de colaboración,
+minutas, actas, relatorías, oficios, autorizaciones, registros, lineamientos, criterios, reglas de operación,
+estatutos, cláusulas, avisos de privacidad y comunicaciones institucionales, en cualquier soporte. 5. Áreas en
+que se solicita la búsqueda: las señaladas en el apartado V del documento adjunto, de forma enunciativa, y
+cualquier otra unidad administrativa que conforme a su normativa interna pueda poseer la información
+(artículo 41, fracción IV, de la LGTAIP). 6. Antecedentes oficiales relacionados, útiles para la localización: -
+Centro Federal de Conciliación y Registro Laboral, oficios CFCRL/CGCI-10.2/025/2026 (15/05/2026) y
+CFCRL/CGAJ-83.1/159/2026 (19/05/2026), folio 342589700015526. - Secretaría de Infraestructura,
+Comunicaciones y Transportes, oficio 221/2026 de la Dirección General de Autotransporte Federal
+(08/05/2026), folio 340025500060126. - Secretaría de Infraestructura, Comunicaciones y Transportes,
+respuesta de su Unidad de Transparencia (12/08/2026), folio 340025500124626. Se citan únicamente como
+referencia de lo ya informado por otras autoridades; no se solicita opinión ni interpretación sobre ellos. 7.
+Requerimiento de información adicional: los elementos de localización constan en el documento adjunto. Si
+se estima necesario un requerimiento en términos del artículo 130 de la LGTAIP, solicito que se identifique
+con precisión el dato faltante y el numeral al que se refiere, y que los numerales no comprendidos en el
+requerimiento se sigan atendiendo.”
+
+Con fundamento en los artículos 2* fracciones 1, I, HI, 1, V, VI, VII, VIII, 4, 6, 41, 123, 124, 125, 126, 127, 128, 130, 131, 133,
+134, 135 y 136 de la Ley General de Transparencia y Acceso a la Información Pública (LGTAIP); 3”, 9%, 35 y demás relativos
+de la Ley Federal de Procedimiento Administrativo de aplicación supletoria; se hace de su conocimiento que su solicitud
+de información se turnó para su atención a la Coordinación General de Registro de Contratos Colectivos, a la
+Coordinación General de Conciliación Colectiva y a la Coordinación General de Conciliación Individual, quienes
+emitieron respuestas mediante oficios, mismos que se anexan al presente.
+
+No omito informar que, de conformidad con el artículo 144 de la LGTAIP, podrá interponer dentro de los quince días
+hábiles siguientes a la fecha de notificación de esta respuesta, por sí mismo o a través de su representante, un recurso de
+revisión ante Transparencia para el Pueblo en los supuestos establecidos en el artículo 145 del mismo ordenamiento. Este
+recurso podrá interponerlo vía Plataforma Nacional de Transparencia en la dirección electrónica:
+http://www.plataformadetransparencia.org.mx/, en la sección denominada “Sistema de Gestión de Medios de
+Impugnación”.
+
+Sin más por el momento, es propicia la ocasión para enviarle un cordial saludo.
+
+ATE ENTE
+
+LIC. KARENTÓPEZ ONOFRE
+SUBDIRECTORA DE ACCESO A LA INFORMACIÓN
+
+2026
+año de
+Margarita Carretera Picacho-Ajusco N*714, col. Torres de Padierna, CP. 14209, Alcaldía Tlalpan, Ciudad de México Tel: 5555748600 www.gob.mx/cfcrl
+
+Maza
+
+y
+
+--- página 3 de 26 ---
+Página 1 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 1 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+Ciudad de México, a 30 de noviembre de 2026.  
+Oficio: CFCRL/CGRCC-44.11/0160/2026  
+Asunto: Se atiende solicitud de 
+ información Pública  
+SI 342589700061826. 
+ 
+Lic. Jessy Beltrán Flores 
+Directora de Gestión, Análisis e Información   
+Institucional del Centro Federal de Conciliación  
+y Registro Laboral  
+ P R E S E N T E .   
+ 
+Me refiero a la solicitud de acceso a la información número 342589700061826, la cual fue turnada para su 
+debida atención a la Coordinación General de Registro de Contratos Colectivos; en la que se requiere lo 
+siguiente: 
+Descripción de la solicitud: “Contratos colectivos y reglamentos interiores de trabajo de dos 
+empresas del autotransporte de carga, y registros de solicitudes de conciliación. Numerales 
+solicitados: 1 a 6, conforme al apartado III del documento adjunto. I. Objeto y remisión al 
+documento adjunto Con fundamento en los artículos 6o., apartado A, y 8o. de la Constitución 
+Política de los Estados Unidos Mexicanos, y 8, fracción III, 16, 17, 131, 138, 140 y 141 de la Ley 
+General de Transparencia y Acceso a la Información Pública publicada en el Diario Oficial de 
+la Federación el 20 de marzo de 2025 (LGTAIP), solicito, exclusivamente por la vía de acceso a 
+la información pública, la entrega electrónica de los documentos, registros, minutas, 
+convenios, datos estadísticos y versiones públicas que obran o deben obrar en los archivos de 
+este sujeto obligado, en los términos del documento adjunto en formato PDF. El documento 
+adjunto forma parte integrante de esta solicitud. En él se precisan: (I) las atribuciones y 
+elementos que sustentan la existencia de la información; (II) el periodo, las personas morales 
+u organizaciones y los términos de búsqueda; (III) los numerales solicitados; (IV) la forma de 
+atención de cada numeral; (V) las áreas en que se solicita la búsqueda; (VI) la modalidad de 
+entrega, y (VII) precisiones sobre la respuesta. La solicitud no versa sobre datos personales de 
+la persona solicitante ni constituye ejercicio de derechos ARCO. II. Forma de atención (síntesis 
+del apartado IV del documento adjunto) Solicito que cada numeral se atienda por separado, 
+conservando su numeración, indicando en cada uno si: (a) el documento existe y se entrega en 
+el formato en que obre (artículo 131); (b) existe pero se clasifica, con la versión pública y la 
+resolución del Comité de Transparencia; (c) no se localizó, con las áreas que buscaron, los 
+criterios empleados y la resolución del Comité de Transparencia (artículos 140 y 141), o (d) no 
+corresponde a las facultades, competencias o funciones de este sujeto obligado o no existe 
+obligación jurídica de documentarlo, con la cita de la disposición aplicable (artículo 17). 
+Cuando se solicite un dato numérico y el resultado sea cero, solicito que el cero se informe 
+como respuesta (artículo 141). No se solicita la elaboración de documentos ad hoc; la referencia 
+a esa circunstancia no sustituye la indicación del supuesto que corresponda. III. Formalidad de 
+las respuestas Solicito que las respuestas de la Unidad de Transparencia y de las áreas consten 
+en oficio con número, lugar y fecha, nombre, cargo y firma de la persona servidora pública que
+
+--- página 4 de 26 ---
+Página 2 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 2 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+las emite, y que, cuando sea posible, los archivos se entreguen con texto seleccionable. IV. 
+Adjunto Si el archivo adjunto no pudiera abrirse, solicito que se me comunique por esta 
+Plataforma para remitirlo nuevamente. 
+Datos complementarios:1. Periodo de búsqueda: el señalado en el apartado II del 
+documento adjunto (por regla general, del 1 de enero de 2020 a la fecha de presentación de la 
+solicitud). 2. Personas morales y organizaciones: las precisadas en el apartado II del 
+documento adjunto. 3. Términos de búsqueda (enunciativos, en cualquier combinación): 
+«Recurso Confiable, S.A. de C.V.»; «R-Control»; «Opalo»; «confiabilidad de operadores»; 
+«verificación de antecedentes»; «antecedentes laborales»; «lista negra»; «boletinaje»; «boletín»; 
+«alertamiento»; «centro de alertamiento»; «No Apto»; «No Recomendable»; «No Aprobado»; 
+«incidencias de operadores»; «base de datos de operadores», además de los términos 
+específicos del apartado II del documento adjunto. 4. Tipo de documentos: convenios, bases o 
+acuerdos de colaboración, minutas, actas, relatorías, oficios, autorizaciones, registros, 
+lineamientos, criterios, reglas de operación, estatutos, cláusulas, avisos de privacidad y 
+comunicaciones institucionales, en cualquier soporte. 5. Áreas en que se solicita la búsqueda: 
+las señaladas en el apartado V del documento adjunto, de forma enunciativa, y cualquier otra 
+unidad administrativa que conforme a su normativa interna pueda poseer la información 
+(artículo 41, fracción IV, de la LGTAIP). 6. Antecedentes oficiales relacionados, útiles para la 
+localización: - Centro Federal de Conciliación y Registro Laboral, oficios CFCRL/CGCI-
+10.2/025/2026 
+(15/05/2026) 
+y 
+CFCRL/CGAJ-83.1/159/2026 
+(19/05/2026), 
+folio 
+342589700015526. - Secretaría de Infraestructura, Comunicaciones y Transportes, oficio 
+221/2026 de la Dirección General de Autotransporte Federal (08/05/2026), folio 
+340025500060126. - Secretaría de Infraestructura, Comunicaciones y Transportes, respuesta 
+de su Unidad de Transparencia (12/08/2026), folio 340025500124626. Se citan únicamente 
+como referencia de lo ya informado por otras autoridades; no se solicita opinión ni 
+interpretación sobre ellos. 7. Requerimiento de información adicional: los elementos de 
+localización constan en el documento adjunto. Si se estima necesario un requerimiento en 
+términos del artículo 130 de la LGTAIP, solicito que se identifique con precisión el dato faltante 
+y el numeral al que se refiere, y que los numerales no comprendidos en el requerimiento se 
+sigan atendiendo.  (Archivo adjunto)” (Sic) 
+Medio de Entrega: Electrónico a través del Sistema de Solicitudes de Acceso a la Información 
+de la PNT. 
+Al respecto, con fundamento en el artículo 24 del Estatuto Orgánico del Centro Federal de Conciliación y 
+Registro Laboral, esta Coordinación General de Registro de Contratos Colectivos informa que, el Centro 
+Federal inicio funciones el dieciocho de noviembre de dos mil veinte por tanto es prudente señalar que 
+conforme a los Lineamientos para la transferencia de archivos registrales de las autoridades remitentes al Centro 
+Federal de Conciliación y Registro Laboral publicados en el Diario Oficial de la Federación el veintitrés de 
+noviembre de dos mil veinte, esta Autoridad Registral  no está facultada para poseer dicha información, de 
+acuerdo a la etapa correspondiente en cumplimiento de los citados lineamientos.  
+Por lo tanto, únicamente podrá tener bajo su resguardo los expedientes, ya sean físicos o digitales, que 
+hayan tenido a bien la Junta correspondiente remitir siempre y cuando estos sean del año dos mil quince 
+al año dos mil veinte tal como lo señala el sexto lineamiento que a la letra refiere:
+
+--- página 5 de 26 ---
+Página 3 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 3 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+6. Cada una de las series documentales cubrirán los siguientes periodos: 
+ a) Contratos Colectivos de Trabajo depositados del año 2015 al 2020, o que se hayan 
+celebrado en fechas anteriores a este periodo y se hayan mantenido vigentes durante este 
+periodo; 
+b) Reglamentos Interiores de Trabajo vigentes o con actualizaciones en los últimos cinco 
+años, es decir, del año 2015 al 2020;  
+c) Registros de Organizaciones Sindicales, el universo documental completo 
+independientemente del año de registro, actualización y/o vigencia. 
+Sin embargo, en aras de coadyuvar con el ejercicio del Derecho de acceso a la información de la persona 
+solicitante, se realizó una búsqueda exhaustiva en los archivos de la Coordinación, con el análisis casuístico 
+requerido para tal solicitud con la finalidad de agotar todos los recursos con los que esta coordinación 
+cuenta; a fin de brindar a la persona solicitante la información requerida bajo los principios de certeza, 
+máxima publicidad y con la objetividad requerida para tal. 
+Por lo que, como resultado de esta, respecto de las patronales referidas; se localizó información de la 
+siguiente manera:  
+Transportes Narcea, S.A. de C.V.;  
+✓ 
+Se localizó información dentro de los antecedentes remitidos a este Centro Federal, por la Junta 
+correspondiente.  
+Recurso Confiable, S.A. de C.V., 
+✓ 
+Se localizó información dentro de los antecedentes remitidos a este Centro Federal, por la Junta 
+correspondiente.  
+✓ 
+Se localizó un Reglamento Interior de Trabajo  
+Por lo que respecta a los expedientes localizados dentro de los antecedentes, cabe mencionar que esta fue 
+generada previo a la apertura de este Centro; por tanto, los trámites se presentaban ante la junta 
+correspondiente ya sea Local o Federal; siendo así y con la finalidad de garantizar el Derecho de Acceso a 
+la información se localizaron actuaciones previas a la  reforma laboral y por ende la creación de este Centro, 
+en la que obran los expedientes que son remitidos por las Autoridades Laborales (junta federal o juntas 
+locales) esta esta información es pública atendiendo a lo establecido en el artículo 391 Bis de la Ley Federal 
+del Trabajo; en este sentido, puede ser consultada en el Repositorio de Información del Registro Laboral 
+disponible en el enlace electrónico: https://repositorio.centrolaboral.gob.mx  conforme a los siguientes 
+pasos: 
+Una vez que el solicitante particular ingrese a la página de internet que se le proporcionó, encontrará la 
+siguiente ventana:
+
+--- página 6 de 26 ---
+Página 4 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 4 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+A la que deberá dar clic en aceptar una vez que haya sido leído y aceptado el aviso de privacidad, 
+apareciendo la siguiente pantalla:  
+ 
+ 
+A continuación, debe hacer clic en “Archivo histórico de Contratos Colectivos” según sea el caso:
+
+--- página 7 de 26 ---
+Página 5 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 5 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+De igual forma en cuanto dé clic en el recuadro de aparecerá la siguiente ventana en donde en el apartado 
+“buscar contratos por número de expediente, domicilio o folio del trámite” deberá colocar el nombre del 
+expediente tal como se muestra a continuación: 
+ 
+ 
+Al realizar la búsqueda especifica se desplegará un listado con los expedientes con la patronal requerida 
+de la siguiente manera:
+
+--- página 8 de 26 ---
+Página 6 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 6 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+En donde al dar clic en el expediente señalado, tendrá acceso a unos apartados en los que podrá conocer 
+más información acerca del mismo y una vez que aparezca la pantalla siguiente podrá identificar la 
+información que contiene el expediente con los datos otorgados, por lo que deberá dirigir el puntero a la 
+parte marcada en la siguiente captura de pantalla:
+
+--- página 9 de 26 ---
+Página 7 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 7 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+Localizando los documentos de la siguiente forma:  
+ 
+Una vez que descargue el archivo señalado podrá visualizar el expediente remitido por la Junta 
+correspondiente a su elección.  
+Cabe recalcar que, de la información localizada y que se encuentra en “Archivo Histórico de Contratos 
+Colectivos” no fueron sometidos a trámite de legitimación de acuerdo con los lineamientos establecidos 
+en el PROTOCOLO PARA LA LEGITIMACIÓN DE CONTRATOS COLECTIVOS DE TRABAJO EXISTENTES mismo que 
+fue publicado en el Diario Oficial de la Federación el treinta y uno de julio del año dos mil diecinueve el 
+cual 
+puede 
+consultar 
+a 
+través 
+de 
+la 
+siguiente 
+liga 
+electrónica 
+https://dof.gob.mx/nota_detalle.php?codigo=5566910&fecha=31/07/2019#gsc.tab=0; de tal forma que 
+estos se dieron por terminados, concerniente con el ACUERDO POR EL QUE SE DAN A CONOCER LOS 
+CONTRATOS COLECTIVOS DE TRABAJO LEGITIMADOS Y LA TERMINACIÓN DE LOS QUE NO FUERON LEGITIMADOS 
+NI REGISTRADOS PARA SU CONSULTA AL PRIMERO DE MAYO DE DOS MIL VEINTITRÉS, el cual puede conocer en 
+el siguiente enlace:  https://dof.gob.mx/2023/CFCRL/acuerdo-terminacion-CCT.pdf obedeciendo entonces 
+a lo establecido en este y que a la letra dice:  
+CUARTO. Los contratos colectivos de trabajo existentes que al primero de mayo de dos 
+mil veintitrés no cuenten con una Constancia de Legitimación expedida por el Centro 
+Federal de Conciliación y Registro Laboral, o que no se encuentren en trámite conforme al 
+numeral Segundo del presente Acuerdo, se dan por terminados a partir del dos de mayo 
+de dos mil veintitrés, acorde a lo previsto en el artículo Décimo Primero Transitorio del 
+Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley 
+Federal del Trabajo y otras en materia de justicia laboral, libertad sindical y negociación
+
+--- página 10 de 26 ---
+Página 8 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 8 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+colectiva publicado en el Diario Oficial de la Federación el primero de mayo de dos mil 
+diecinueve (…) 
+Por tanto, los contratos correspondientes a los expedientes localizados se dieron por terminados por 
+ministerio de ley, al actualizarse el supuesto previsto en la disposición legal aplicable.  
+De igual forma por cuanto al Reglamento Interior de Trabajo señalado de la patronal Recurso Confiable, 
+S.A. de C.V., podrá ser localizado en el mismo repositorio laboral eligiendo el apartado “expedientes de 
+reglamentos interiores” con el número de folio CFCRL-REGLAMENTO-20220614-21226-5027 
+ 
+Al que una vez que de clic en el expediente señalado tendrá acceso a los apartados con la información y 
+los documentos correspondientes al mismo tal como se muestra a continuación:
+
+--- página 11 de 26 ---
+Página 9 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 9 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+De igual forma, respecto de la patronal “Correcaminos Tucán, S.A. de C.V.” de la cual no fue localizado 
+algún expediente dentro de los trámites que son ofrecidos por esta Coordinación, así como en los que 
+fueron remitidos por la Junta correspondiente, cabe mencionar que tal como lo establece el artículo 131 
+referido, esta Coordinación se encuentra obligada a otorgar únicamente los documentos que obren 
+dentro de sus archivos mismo que a la letra dice:  
+Artículo 131. Los sujetos obligados deberán otorgar los documentos que se encuentren 
+en sus archivos o que estén obligados a documentar de acuerdo con sus facultades, 
+competencias o funciones, conforme a las características físicas o electrónicas de la 
+información con la que cuenten o del lugar donde se encuentre, sin necesidad de elaborar 
+documentos adicionales para atender las solicitudes de acceso a información.  
+Tratándose de solicitudes de acceso a información cuyo contenido constituya una 
+consulta, el sujeto obligado podrá dar una interpretación para verificar si dentro de los 
+documentos con los que cuentan atendiendo a las características señaladas en el párrafo 
+anterior puede darse atención, sin que se entienda que debe emitir pronunciamientos 
+específicos, explicaciones y/o argumentaciones sobre supuestos hipotéticos.  
+En el caso de que la información solicitada consista en bases de datos se deberá privilegiar 
+la entrega de la misma en formatos abiertos. 
+Lo anterior se hace de su conocimiento, a fin de dar cumplimiento a la solicitud de información 
+342589700061826. 
+ 
+Sin otro particular reciba un cordial saludo. 
+ 
+ 
+A T E N T A M E N T E 
+ 
+ 
+ 
+ 
+  
+Lic. Jessica Aurora Andrade Popoca   
+Jefa de Departamento y Enlace de Transparencia 
+de la Coordinación General de Registro de Contratos Colectivos. 
+ 
+ 
+Revisó: Mtro. Juan Soto Álvarez  
+Autorizó: Lic. Rodolfo Jiménez Hernández
+
+--- página 12 de 26 ---
+Página 1 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 1 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+Ciudad de México, a 30 de noviembre de 2026.  
+Oficio: CFCRL/CGRCC-44.11/0160/2026  
+Asunto: Se atiende solicitud de 
+ información Pública  
+SI 342589700061826. 
+ 
+Lic. Jessy Beltrán Flores 
+Directora de Gestión, Análisis e Información   
+Institucional del Centro Federal de Conciliación  
+y Registro Laboral  
+ P R E S E N T E .   
+ 
+Me refiero a la solicitud de acceso a la información número 342589700061826, la cual fue turnada para su 
+debida atención a la Coordinación General de Registro de Contratos Colectivos; en la que se requiere lo 
+siguiente: 
+Descripción de la solicitud: “Contratos colectivos y reglamentos interiores de trabajo de dos 
+empresas del autotransporte de carga, y registros de solicitudes de conciliación. Numerales 
+solicitados: 1 a 6, conforme al apartado III del documento adjunto. I. Objeto y remisión al 
+documento adjunto Con fundamento en los artículos 6o., apartado A, y 8o. de la Constitución 
+Política de los Estados Unidos Mexicanos, y 8, fracción III, 16, 17, 131, 138, 140 y 141 de la Ley 
+General de Transparencia y Acceso a la Información Pública publicada en el Diario Oficial de 
+la Federación el 20 de marzo de 2025 (LGTAIP), solicito, exclusivamente por la vía de acceso a 
+la información pública, la entrega electrónica de los documentos, registros, minutas, 
+convenios, datos estadísticos y versiones públicas que obran o deben obrar en los archivos de 
+este sujeto obligado, en los términos del documento adjunto en formato PDF. El documento 
+adjunto forma parte integrante de esta solicitud. En él se precisan: (I) las atribuciones y 
+elementos que sustentan la existencia de la información; (II) el periodo, las personas morales 
+u organizaciones y los términos de búsqueda; (III) los numerales solicitados; (IV) la forma de 
+atención de cada numeral; (V) las áreas en que se solicita la búsqueda; (VI) la modalidad de 
+entrega, y (VII) precisiones sobre la respuesta. La solicitud no versa sobre datos personales de 
+la persona solicitante ni constituye ejercicio de derechos ARCO. II. Forma de atención (síntesis 
+del apartado IV del documento adjunto) Solicito que cada numeral se atienda por separado, 
+conservando su numeración, indicando en cada uno si: (a) el documento existe y se entrega en 
+el formato en que obre (artículo 131); (b) existe pero se clasifica, con la versión pública y la 
+resolución del Comité de Transparencia; (c) no se localizó, con las áreas que buscaron, los 
+criterios empleados y la resolución del Comité de Transparencia (artículos 140 y 141), o (d) no 
+corresponde a las facultades, competencias o funciones de este sujeto obligado o no existe 
+obligación jurídica de documentarlo, con la cita de la disposición aplicable (artículo 17). 
+Cuando se solicite un dato numérico y el resultado sea cero, solicito que el cero se informe 
+como respuesta (artículo 141). No se solicita la elaboración de documentos ad hoc; la referencia 
+a esa circunstancia no sustituye la indicación del supuesto que corresponda. III. Formalidad de 
+las respuestas Solicito que las respuestas de la Unidad de Transparencia y de las áreas consten 
+en oficio con número, lugar y fecha, nombre, cargo y firma de la persona servidora pública que
+
+--- página 13 de 26 ---
+Página 2 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 2 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+las emite, y que, cuando sea posible, los archivos se entreguen con texto seleccionable. IV. 
+Adjunto Si el archivo adjunto no pudiera abrirse, solicito que se me comunique por esta 
+Plataforma para remitirlo nuevamente. 
+Datos complementarios:1. Periodo de búsqueda: el señalado en el apartado II del 
+documento adjunto (por regla general, del 1 de enero de 2020 a la fecha de presentación de la 
+solicitud). 2. Personas morales y organizaciones: las precisadas en el apartado II del 
+documento adjunto. 3. Términos de búsqueda (enunciativos, en cualquier combinación): 
+«Recurso Confiable, S.A. de C.V.»; «R-Control»; «Opalo»; «confiabilidad de operadores»; 
+«verificación de antecedentes»; «antecedentes laborales»; «lista negra»; «boletinaje»; «boletín»; 
+«alertamiento»; «centro de alertamiento»; «No Apto»; «No Recomendable»; «No Aprobado»; 
+«incidencias de operadores»; «base de datos de operadores», además de los términos 
+específicos del apartado II del documento adjunto. 4. Tipo de documentos: convenios, bases o 
+acuerdos de colaboración, minutas, actas, relatorías, oficios, autorizaciones, registros, 
+lineamientos, criterios, reglas de operación, estatutos, cláusulas, avisos de privacidad y 
+comunicaciones institucionales, en cualquier soporte. 5. Áreas en que se solicita la búsqueda: 
+las señaladas en el apartado V del documento adjunto, de forma enunciativa, y cualquier otra 
+unidad administrativa que conforme a su normativa interna pueda poseer la información 
+(artículo 41, fracción IV, de la LGTAIP). 6. Antecedentes oficiales relacionados, útiles para la 
+localización: - Centro Federal de Conciliación y Registro Laboral, oficios CFCRL/CGCI-
+10.2/025/2026 
+(15/05/2026) 
+y 
+CFCRL/CGAJ-83.1/159/2026 
+(19/05/2026), 
+folio 
+342589700015526. - Secretaría de Infraestructura, Comunicaciones y Transportes, oficio 
+221/2026 de la Dirección General de Autotransporte Federal (08/05/2026), folio 
+340025500060126. - Secretaría de Infraestructura, Comunicaciones y Transportes, respuesta 
+de su Unidad de Transparencia (12/08/2026), folio 340025500124626. Se citan únicamente 
+como referencia de lo ya informado por otras autoridades; no se solicita opinión ni 
+interpretación sobre ellos. 7. Requerimiento de información adicional: los elementos de 
+localización constan en el documento adjunto. Si se estima necesario un requerimiento en 
+términos del artículo 130 de la LGTAIP, solicito que se identifique con precisión el dato faltante 
+y el numeral al que se refiere, y que los numerales no comprendidos en el requerimiento se 
+sigan atendiendo.  (Archivo adjunto)” (Sic) 
+Medio de Entrega: Electrónico a través del Sistema de Solicitudes de Acceso a la Información 
+de la PNT. 
+Al respecto, con fundamento en el artículo 24 del Estatuto Orgánico del Centro Federal de Conciliación y 
+Registro Laboral, esta Coordinación General de Registro de Contratos Colectivos informa que, el Centro 
+Federal inicio funciones el dieciocho de noviembre de dos mil veinte por tanto es prudente señalar que 
+conforme a los Lineamientos para la transferencia de archivos registrales de las autoridades remitentes al Centro 
+Federal de Conciliación y Registro Laboral publicados en el Diario Oficial de la Federación el veintitrés de 
+noviembre de dos mil veinte, esta Autoridad Registral  no está facultada para poseer dicha información, de 
+acuerdo a la etapa correspondiente en cumplimiento de los citados lineamientos.  
+Por lo tanto, únicamente podrá tener bajo su resguardo los expedientes, ya sean físicos o digitales, que 
+hayan tenido a bien la Junta correspondiente remitir siempre y cuando estos sean del año dos mil quince 
+al año dos mil veinte tal como lo señala el sexto lineamiento que a la letra refiere:
+
+--- página 14 de 26 ---
+Página 3 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 3 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+6. Cada una de las series documentales cubrirán los siguientes periodos: 
+ a) Contratos Colectivos de Trabajo depositados del año 2015 al 2020, o que se hayan 
+celebrado en fechas anteriores a este periodo y se hayan mantenido vigentes durante este 
+periodo; 
+b) Reglamentos Interiores de Trabajo vigentes o con actualizaciones en los últimos cinco 
+años, es decir, del año 2015 al 2020;  
+c) Registros de Organizaciones Sindicales, el universo documental completo 
+independientemente del año de registro, actualización y/o vigencia. 
+Sin embargo, en aras de coadyuvar con el ejercicio del Derecho de acceso a la información de la persona 
+solicitante, se realizó una búsqueda exhaustiva en los archivos de la Coordinación, con el análisis casuístico 
+requerido para tal solicitud con la finalidad de agotar todos los recursos con los que esta coordinación 
+cuenta; a fin de brindar a la persona solicitante la información requerida bajo los principios de certeza, 
+máxima publicidad y con la objetividad requerida para tal. 
+Por lo que, como resultado de esta, respecto de las patronales referidas; se localizó información de la 
+siguiente manera:  
+Transportes Narcea, S.A. de C.V.;  
+✓ 
+Se localizó información dentro de los antecedentes remitidos a este Centro Federal, por la Junta 
+correspondiente.  
+Recurso Confiable, S.A. de C.V., 
+✓ 
+Se localizó información dentro de los antecedentes remitidos a este Centro Federal, por la Junta 
+correspondiente.  
+✓ 
+Se localizó un Reglamento Interior de Trabajo  
+Por lo que respecta a los expedientes localizados dentro de los antecedentes, cabe mencionar que esta fue 
+generada previo a la apertura de este Centro; por tanto, los trámites se presentaban ante la junta 
+correspondiente ya sea Local o Federal; siendo así y con la finalidad de garantizar el Derecho de Acceso a 
+la información se localizaron actuaciones previas a la  reforma laboral y por ende la creación de este Centro, 
+en la que obran los expedientes que son remitidos por las Autoridades Laborales (junta federal o juntas 
+locales) esta esta información es pública atendiendo a lo establecido en el artículo 391 Bis de la Ley Federal 
+del Trabajo; en este sentido, puede ser consultada en el Repositorio de Información del Registro Laboral 
+disponible en el enlace electrónico: https://repositorio.centrolaboral.gob.mx  conforme a los siguientes 
+pasos: 
+Una vez que el solicitante particular ingrese a la página de internet que se le proporcionó, encontrará la 
+siguiente ventana:
+
+--- página 15 de 26 ---
+Página 4 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 4 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+A la que deberá dar clic en aceptar una vez que haya sido leído y aceptado el aviso de privacidad, 
+apareciendo la siguiente pantalla:  
+ 
+ 
+A continuación, debe hacer clic en “Archivo histórico de Contratos Colectivos” según sea el caso:
+
+--- página 16 de 26 ---
+Página 5 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 5 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+De igual forma en cuanto dé clic en el recuadro de aparecerá la siguiente ventana en donde en el apartado 
+“buscar contratos por número de expediente, domicilio o folio del trámite” deberá colocar el nombre del 
+expediente tal como se muestra a continuación: 
+ 
+ 
+Al realizar la búsqueda especifica se desplegará un listado con los expedientes con la patronal requerida 
+de la siguiente manera:
+
+--- página 17 de 26 ---
+Página 6 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 6 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+En donde al dar clic en el expediente señalado, tendrá acceso a unos apartados en los que podrá conocer 
+más información acerca del mismo y una vez que aparezca la pantalla siguiente podrá identificar la 
+información que contiene el expediente con los datos otorgados, por lo que deberá dirigir el puntero a la 
+parte marcada en la siguiente captura de pantalla:
+
+--- página 18 de 26 ---
+Página 7 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 7 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+Localizando los documentos de la siguiente forma:  
+ 
+Una vez que descargue el archivo señalado podrá visualizar el expediente remitido por la Junta 
+correspondiente a su elección.  
+Cabe recalcar que, de la información localizada y que se encuentra en “Archivo Histórico de Contratos 
+Colectivos” no fueron sometidos a trámite de legitimación de acuerdo con los lineamientos establecidos 
+en el PROTOCOLO PARA LA LEGITIMACIÓN DE CONTRATOS COLECTIVOS DE TRABAJO EXISTENTES mismo que 
+fue publicado en el Diario Oficial de la Federación el treinta y uno de julio del año dos mil diecinueve el 
+cual 
+puede 
+consultar 
+a 
+través 
+de 
+la 
+siguiente 
+liga 
+electrónica 
+https://dof.gob.mx/nota_detalle.php?codigo=5566910&fecha=31/07/2019#gsc.tab=0; de tal forma que 
+estos se dieron por terminados, concerniente con el ACUERDO POR EL QUE SE DAN A CONOCER LOS 
+CONTRATOS COLECTIVOS DE TRABAJO LEGITIMADOS Y LA TERMINACIÓN DE LOS QUE NO FUERON LEGITIMADOS 
+NI REGISTRADOS PARA SU CONSULTA AL PRIMERO DE MAYO DE DOS MIL VEINTITRÉS, el cual puede conocer en 
+el siguiente enlace:  https://dof.gob.mx/2023/CFCRL/acuerdo-terminacion-CCT.pdf obedeciendo entonces 
+a lo establecido en este y que a la letra dice:  
+CUARTO. Los contratos colectivos de trabajo existentes que al primero de mayo de dos 
+mil veintitrés no cuenten con una Constancia de Legitimación expedida por el Centro 
+Federal de Conciliación y Registro Laboral, o que no se encuentren en trámite conforme al 
+numeral Segundo del presente Acuerdo, se dan por terminados a partir del dos de mayo 
+de dos mil veintitrés, acorde a lo previsto en el artículo Décimo Primero Transitorio del 
+Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley 
+Federal del Trabajo y otras en materia de justicia laboral, libertad sindical y negociación
+
+--- página 19 de 26 ---
+Página 8 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 8 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+colectiva publicado en el Diario Oficial de la Federación el primero de mayo de dos mil 
+diecinueve (…) 
+Por tanto, los contratos correspondientes a los expedientes localizados se dieron por terminados por 
+ministerio de ley, al actualizarse el supuesto previsto en la disposición legal aplicable.  
+De igual forma por cuanto al Reglamento Interior de Trabajo señalado de la patronal Recurso Confiable, 
+S.A. de C.V., podrá ser localizado en el mismo repositorio laboral eligiendo el apartado “expedientes de 
+reglamentos interiores” con el número de folio CFCRL-REGLAMENTO-20220614-21226-5027 
+ 
+Al que una vez que de clic en el expediente señalado tendrá acceso a los apartados con la información y 
+los documentos correspondientes al mismo tal como se muestra a continuación:
+
+--- página 20 de 26 ---
+Página 9 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Página 9 de 9 
+Carretera Picacho-Ajusco 714, Torres de Padierna, C.P. 14209, Tlalpan, CDMX. Tel: 5588748600 extensión 20063 www.gob.mx/CFCRL 
+ 
+De igual forma, respecto de la patronal “Correcaminos Tucán, S.A. de C.V.” de la cual no fue localizado 
+algún expediente dentro de los trámites que son ofrecidos por esta Coordinación, así como en los que 
+fueron remitidos por la Junta correspondiente, cabe mencionar que tal como lo establece el artículo 131 
+referido, esta Coordinación se encuentra obligada a otorgar únicamente los documentos que obren 
+dentro de sus archivos mismo que a la letra dice:  
+Artículo 131. Los sujetos obligados deberán otorgar los documentos que se encuentren 
+en sus archivos o que estén obligados a documentar de acuerdo con sus facultades, 
+competencias o funciones, conforme a las características físicas o electrónicas de la 
+información con la que cuenten o del lugar donde se encuentre, sin necesidad de elaborar 
+documentos adicionales para atender las solicitudes de acceso a información.  
+Tratándose de solicitudes de acceso a información cuyo contenido constituya una 
+consulta, el sujeto obligado podrá dar una interpretación para verificar si dentro de los 
+documentos con los que cuentan atendiendo a las características señaladas en el párrafo 
+anterior puede darse atención, sin que se entienda que debe emitir pronunciamientos 
+específicos, explicaciones y/o argumentaciones sobre supuestos hipotéticos.  
+En el caso de que la información solicitada consista en bases de datos se deberá privilegiar 
+la entrega de la misma en formatos abiertos. 
+Lo anterior se hace de su conocimiento, a fin de dar cumplimiento a la solicitud de información 
+342589700061826. 
+ 
+Sin otro particular reciba un cordial saludo. 
+ 
+ 
+A T E N T A M E N T E 
+ 
+ 
+ 
+ 
+  
+Lic. Jessica Aurora Andrade Popoca   
+Jefa de Departamento y Enlace de Transparencia 
+de la Coordinación General de Registro de Contratos Colectivos. 
+ 
+ 
+Revisó: Mtro. Juan Soto Álvarez  
+Autorizó: Lic. Rodolfo Jiménez Hernández
+
+--- página 21 de 26 ---
+o.
+Traba 10) IS) CENTRO FEDERAL
+DE CONCILIACIÓN
+Secretaría del Trabajo e
+y Previsión Social
+
+F
+
+Y REGISTRO LABORAL
+
+Coordinación General de Conciliación Individual
+Subdirección Técnica
+
+Oficio No. CFCRL/CGCI-10.2/068/2026
+
+Asunto: Solicitud de Acceso a la Información
+
+Folio: 34258970061826
+
+Ciudad de México, a 27 de noviembre de 2026
+
+LCDA. JESSY BELTRÁN FLORES
+
+DIRECTORA DE GESTIÓN, ANÁLISIS E INFORMACIÓN INSTITUCIONAL
+EN LA COORDINACIÓN GENERAL DE ASUNTOS JURÍDICOS
+PRESENTE
+
+Hago referencia a la Solicitud de Acceso a la Información con número de folio 342589700061826, recibida
+por la Coordinación General de Conciliación Individual mediante el Sistema de Solicitudes de Acceso a la
+Información (SISAI 2.0), en la cual se requiere lo siguiente:
+
+“Delimitación de la búsqueda:
+
+Periodo: del 1 de enero de 2020 a la fecha de presentación de esta solicitud. Para los numerales 1 y 2 se incluyen
+los documentos vigentes en cualquier momento del periodo, aunque su deposito sea anterior.
+
+Personas morales: Transportes Narcea, S.A. de C.V.; Correcaminos Tucán, S.A. de C.V.; y Recurso Confiable, S.A.
+de C.V., también identificada comercialmente como «RControl».
+
+Términos de búsqueda (enunciativos, en cualquier combinación): «Recurso Confiable, S.A. de C.V.»y «R-
+Control»; «Opalo»; «confiabilidad de operadores»; «verificacion de antecedentes»; «antecedentes
+laborales»; «lista negra»; «boletinaje»; «boletin»; «alertamiento»; «centro de alertamiento»; «No
+Apto»; «No Recomendable»; «No Aprobado»; «incidencias de operadores»; «base de datos de
+operadores».
+
+Tipo de documentos: convenios, bases o acuerdos de colaboración, minutas, actas, relatorías, oficios,
+autorizaciones, registros, lineamientos, criterios, reglas de operación, estatutos, clausulas, avisos de privacidad
+y comunicaciones institucionales, en cualquier soporte.
+
+4. Solicito el número de solicitudes de conciliación registradas por este Centro en el periodo en las que
+figure como parte citada cada una de las tres personas morales señaladas en el apartado II, desglosado
+por año, oficina o entidad federativa, objeto o tipo de conflicto conforme al catálogo del sistema de
+registro, y forma de conclusión (convenio, constancia de no conciliación, archivo u otra). Si el sistema no
+permite ese desglose, solicito el reporte o la exportación de los registros en el formato en que obren,
+con supresión de los datos personales de personas físicas (artículo 131 de la LGTAIP).
+
+5. Respecto de las solicitudes de conciliación en las que figure como parte citada
+
+Recurso Confiable, S.A. de C.V., solicito la versión publica de la solicitud registrada, del citatorio y del acta,
+convenio o constancia con que concluyo cada una, con supresión de los datos personales de las personas
+físicas que intervinieron.
+
+2026 :
+
+año de
+Margarita
+
+Maza
+
+--- página 22 de 26 ---
+. 1
+Traba 10) |0O CENTRO FEDERAL
+| DE CONCILIACIÓN
+Secretaría del Trabajo | (Y REGISTRO LABORAL
+y Provisión Social
+
+6. Solicito el número de multas impuestas por este Centro en el periodo a cada una de las tres personas
+morales señaladas, con su fecha y motivo, y la versión publica de la resolución respectiva.” (sic).
+
+Al respecto, en términos de lo señalado en los párrafos segundo y tercero de la fracción XX del artículo
+123, Apartado A, de la Constitución Política de los Estados Unidos Mexicanos; 684-A, 684-B y 684-E,
+fracción VIII segundo y tercer párrafo de la Ley Federal del Trabajo; y artículo 21 del Estatuto Orgánico del
+Centro Federal de Conciliación y Registro Laboral, la Coordinación General de Conciliación Individual, es
+el área competente entre otras, para llevar a cabo la sustanciación del procedimiento de conciliación que
+deberán agotar las personas trabajadoras y patrones, en asuntos individuales del orden federal; celebrar
+convenios por escrito, cuando las partes estén de acuerdo en la solución de la controversia planteada; y
+emitir la constancia de haber agotado la etapa de conciliación prejudicial obligatoria, para el caso de que
+las partes no lleguen a un acuerdo, bajo ese contexto se procede a emitir respuesta a la solicitud de
+referencia, en los siguientes términos:
+
+Con fundamento en los artículos 8, fracción III, 19 y 131 de la Ley General de Transparencia y
+Acceso a la Información Pública, los sujetos obligados deberán otorgar acceso a los
+documentos que se encuentren en sus archivos o que estén obligados a documentar, de
+acuerdo con sus facultades, competencias o funciones, conforme a las características físicas de
+la información o del lugar donde se encuentre, sin que ello implique la elaboración d
+documentos ad hoc para atender las solicitudes de información.
+
+Lo anterior, se robustece con el criterio emitido por el Pleno del INAI, vigente y aplicable de
+conformidad con el Transitorio Quinto del DECRETO por el que se reforman, adicionan y derogan
+diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de
+simplificación orgánica, publicado en el DOF el 20 de diciembre de 2024, el cual señala:
+
+Criterio $0/003/2017:
+
+No existe obligación de elaborar documentos ad hoc para atender las solicitudes de acceso
+a la información. Los artículos 129 de la Ley General de Transparencia y Acceso a la Información
+Pública y 130, párrafo cuarto, de la Ley Federal de Transparencia y Acceso a la Información Pública,
+señalan que los sujetos obligados deberán otorgar acceso a los documentos que se encuentren en
+sus archivos o que estén obligados a documentar, de acuerdo con sus facultades, competencias o
+funciones, conforme a las características físicas de la información o del lugar donde se encuentre.
+Por lo anterior, los sujetos obligados deben garantizar el derecho de acceso a la información del
+particular, proporcionando la información con la que cuentan en el formato en que la misma obre
+en sus archivos; sin necesidad de elaborar documentos ad hoc para atender las solicitudes de
+información.
+
+Respecto de la información solicitada, se informa que el principio de confidencialidad previsto en los
+artículos 684-C y 664-H, fracción II de la Ley Federal del Trabajo, al cual se encuentra sujeta la información
+generada y proporcionada con motivo de los procedimientos de conciliación prejudicial, constituye una
+
+2026 ?
+
+año de
+
+Margarita
+
+Maza
+
+--- página 23 de 26 ---
+54
+; 3 CENTRO FEDERAL
+*: Trabajo a
+/£é — Secretaría del Trabajo (Q Y REGISTRO LABORAL
+y Previsión Social
+
+obligación expresamente establecida en la Ley Federal del Trabajo, en la normativa interna de este
+organismo, así como por las disposiciones en materia de transparencia y protección de datos personales,
+por lo que la información proporcionada por los particulares durante los procedimientos de conciliación
+prejudicial individual, se encuentra protegida, es así que la ley establece restricciones expresas para su
+comunicación, tal como se aprecia a continuación:
+
+Artículo 684-C.- La solicitud de conciliación deberá contener los siguientes datos:
+IV. Objeto de la cita a la contraparte.
+
+Los elementos aportados por las partes no podrán constituir prueba o indicio en ningún
+procedimiento administrativo o judicial. La información aportada por las partes en el procedimiento
+de conciliación, no podrá comunicarse a persona o autoridad alguna, a excepción de la constancia
+de no conciliación y, en su caso, el convenio de conciliación que se celebre, en cuyo supuesto el Centro
+de Conciliación deberá remitir en forma electrónica al Tribunal que corresponda los documentos
+referidos, mismos que deberán contener los nombres y domicilios aportados por las partes,
+acompañando las constancias relativas a la notificación de la parte citada que haya realizado la
+Autoridad Conciliadora y los buzones electrónicos asignados.
+
+El tratamiento de los datos proporcionados por los interesados estará sujeto a la Ley General de
+Protección de Datos Personales en Posesión de Sujetos Obligados y a la Ley General de Transparencia
+y Acceso a la Información Pública.
+
+Artículo 684-H.- Los conciliadores en el desempeño de sus atribuciones tendrán las siguientes
+obligaciones especiales:
+
+I. Salvaguardar los derechos irrenunciables del trabajador;
+
+II. Observar los principios de conciliación, imparcialidad, neutralidad, flexibilidad, legalidad,
+equidad, buena fe, información, honestidad, y confidencialidad;
+
+Lineamiento para el Procedimiento de Conciliación Prejudicial Individual Presencial
+
+Numeral 4.- La conciliación prejudicial individual que ha de brindarse a la persona interesada es un
+mecanismo para la solución de los conflictos dentro del sistema de justicia laboral, a través del cual
+las partes pueden proponer opciones para la solución de la controversia asistidos de una persona
+conciliadora, la cual debe responder a los principios de conciliación, imparcialidad, neutralidad,
+flexibilidad, legalidad, equidad, buena fe, información, honestidad y confidencialidad.
+
+3 2026 ?
+
+año de A A A A
+Margarita
+
+Maza
+
+--- página 24 de 26 ---
+Sec
+
+y Previsión Social
+
+a
+
+Trabajo | a CENTRO FEDERAL
+
+retaría del Trabajo (| Y REGISTRO LABORAL
+
+En particular, las excepciones a la restricción de comunicar información aportada por las
+partes, previstas en el artículo 684-C de la Ley Federal del Trabajo, se refieren a la constancia
+de no conciliación y, en su caso, al convenio de conciliación que se celebre.
+
+Dichas excepciones atienden a finalidades específicas dentro del sistema de justicia laboral,
+particularmente para su remisión al Tribunal competente. Debe distinguirse, además, el acceso
+que corresponde a las partes para el ejercicio de sus derechos, previa acreditación de su
+identidad o personalidad jurídica, según corresponda, del acceso a la información pública a
+terceras personas.
+
+Por lo anteriormente expuesto, se concluye que esta Coordinación se encuentra jurídicamente
+imposibilitada para proporcionar algún documento integrante de los expedientes abiertos con
+motivo de la solicitud de inicio de procedimiento de conciliación individual.
+
+Sin embargo, con la finalidad de garantizar el principio de máxima publicidad, se hace del
+conocimiento que, de una búsqueda exhaustiva y minuciosa en los archivos Correspondientes
+a esta Coordinación General de Conciliación Individual, por parte del área de Estadísticas, de la
+que se desprende que:
+
+Periodo respecto del cual se solicita información, así como personas morales de las
+cuales se solicita información:
+
+e Del 1 de enero de 2020 a la fecha de presentación de esta solicitud. (30/10/2026)
++ Transportes Narcea, S.A. de C.V.; Correcaminos Tucán, S.A. de C.V.; y Recurso
+Confiable, S.A. de C.V., también identificada comercialmente como «RControl»
+
+2026 ?
+
+año de
+Margarita
+
+Maza
+
+--- página 25 de 26 ---
+Secretaría del Trabajo | Y REGISTRO LABORAL
+y Previsión Social
+
+o
+Trabajo | á CENTRO FEDERAL
+e
+
+Transportes Narcea, SA.de CV.
+Conflicto
+Entidad Oficina Conclusión Rescisión dela relación
+Despido Pago de prestaciones
+detrabajo
+201 Hidalgo HIDALGO Incompetencia 3 0 0 3
+al Ciudad de México CIUDAD DE MÉXICO Noconciliación 1 0 0 1
+Estadode México | APOYO EDOMEX (NAUCALPAN) | Noconciiación por incomparecencia del citado 1 0 0 1
+Querétaro QUERÉTARO Noconciliación 0 1 0 1
+APOYO VER COATZACOALCOS Noconciliación 1 0 0 1
+2023 Archivado 1 0 0 1
+Veracruz
+
+APOYO VER ORIZABA Convenio 1 0 0 1
+Noconciliación 0 1 0 1
+2024 Veracruz APOYO VER ORIZABA Convenio 1 0 0 1
+
+Estado de México | APOYO EDOMEX (NAUCALPAN) Convenio 1 0 0 1
+
+2025 1 0 1 j 2
+
+Veracruz APOYO VER ORIZABA Convenio 2 0 0 2
+
+Noconciliación 2 0 1 3
+
+Estado de México | APOYO EDOMEX (NAUCALPAN) Noconciliación 1 0 0 1
+
+e Veracruz APOYO VER ORIZABA Noconriliación 6 1 0 1
+Total 4 3) 2 2 iS
+
+*Enlos 2 asuntos de conciliación individual en la oficina de Tabasco, en 2025 y concluidos en convenio de conciliación, hubo más de uncitado, apareciendo también, en ambos, la empresa Correcaminos Tucán, SA. de C.
+
+Sin embargo, con la finalidad de garantizar el principio de máxima publicidad, se hace del
+conocimiento que, de una búsqueda exhaustiva y minuciosa en los archivos correspondientes
+aesta Coordinación General de Conciliación Individual, por parte del área de Estadísticas, se
+encontraron registros sólo de las siguientes morales Transportes Narcea, S.A. de C.V.;
+Correcaminos Tucán, S.A. de C.V. desglosando la siguiente información:
+
+y) 2026 ?
+
+año de
+Margarita
+
+Maza
+
+--- página 26 de 26 ---
+.
+] raba O IO CENTRO FEDERAL
+E | DE CONCILIACIÓN
+Secretaría del Trabajo | ') Y REGISTRO LABORAL
+y Previsión Social 2
+
+Correcaminos Tucán, SA. de CN.
+Conflicto
+
+Año Entidad Oficina Conclusión Rescisión dela relación
+
+Despido Pagode prestaciones
+
+detrabajo
+
+TABASCO
+
+Toa 2 ES er
+
+Con relación al punto 5
+
+R: La persona moral Recurso Confiable (R-Control) no se localizaron registros en el SINACOL,
+toda vez que las solicitudes no fueron confirmadas, por lo que no se puede obtener la
+información requerida.
+
+Se reitera que tanto el expediente como los documentos generados con motivo del inicio de la
+solicitud de conciliación individual, se encuentran protegidos por el principio de
+confidencialidad aludido en líneas anteriores, por lo que esta Coordinación se encuentra
+jurídicamente imposibilitada para generar y proporcionar las versiones públicas solicitadas.
+
+Finalmente, por lo que hace al punto número 6.
+
+R: No se localizaron registros de multas para las personas morales señaladas en la
+solicitud de información.
+
+Sin más por el momento, quedo a sus órdenes sobre cualquier asunto relacionado con el
+particular,
+
+ISABEL BERENICENSONZÁLEZ PÉREZ
+SUBDIRECTORA TÉCNICA
+EN LA COORDINACIÓN GENER,
+
+C.c.e.p. Héctor Josué Arcos Balderas, Coordinador General de Conciliación Individual. Presente.
+
+En atención al “Decreto que establece las medidas para el uso eficiente, transparente y eficaz de los recursos públicos y las acciones de
+disciplina presupuestaria en el ejercicio del gasto público, así como para la modernización de la Administración Pública Federal”,
+publicado en el DOF el 10 de diciembre de2012, y por un uso eficiente del papel, las copias de conocimiento de este oficio serán remitidas
+por correo electrónico.
+
+2026 Ñ
+
+año de PE A AE AE EE TA TEE IT ESE A
+Margarita
+
+Maza

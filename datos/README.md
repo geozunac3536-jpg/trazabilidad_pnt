@@ -1,0 +1,129 @@
+# Zona de datos para lectores automatizados
+
+Versión en texto plano y datos estructurados del sitio, pensada para buscadores y modelos de lenguaje. Se regenera con `scripts/zona_maquinas.py`. Guía general: [llms.txt](../llms.txt).
+
+Advertencia de lectura: «Terminada» no significa «respondida de fondo». En la Plataforma Nacional de Transparencia, «Terminada» es una etiqueta de trámite: indica que el sujeto obligado cerró el procedimiento, no que haya entregado la información o los datos solicitados. A juicio del titular, la mayoría de los cierres de este registro no atendieron el fondo: se entregaron documentos distintos de los pedidos o elaborados para la ocasión; se declaró inexistencia sin resolución del Comité de Transparencia; se invocaron causales para no entregar; se declaró incompetencia u orientó a otro sujeto, lo que el titular registra como prueba de que ninguna autoridad atiende el tratamiento denunciado (vacío regulatorio) y no como error de destino; y en datos personales el acceso se condicionó a acreditar la identidad en persona, una carga que el titular considera dilatoria y desproporcionada porque su identidad ya constaba desde el inicio. Las cifras oficiales se publican tal como las registra la PNT; esta valoración es del titular y se presenta por separado.
+
+## Fichas
+
+- [090165926000296](folios/090165926000296.md) — CMX - Instituto de Transparencia, Acceso a la Información Pública, Protección de Datos Personales y Rendición de Cuentas de la Ciudad de México — Terminada
+- [340018001223026](folios/340018001223026.md) — FED - Instituto Mexicano del Seguro Social (IMSS) — Terminada
+- [340018100002626](folios/340018100002626.md) — FED - SICT-Instituto Mexicano del Transporte (*IMT) — Terminada
+- [340024200005626](folios/340024200005626.md) — FED - Procuraduría de la Defensa del Contribuyente (PRODECON) — Terminada
+- [340025500060126](folios/340025500060126.md) — FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) — Terminada
+- [340027100027726](folios/340027100027726.md) — FED - Secretaría del Trabajo y Previsión Social (STPS) — Pendiente de acreditación de la identidad
+- [340027100027826](folios/340027100027826.md) — FED - Secretaría del Trabajo y Previsión Social (STPS) — Pendiente de acreditación de la identidad
+- [340027700062326](folios/340027700062326.md) — FED - Servicio de Administración Tributaria (SAT) — Terminada
+- [340031000117726](folios/340031000117726.md) — FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) — Pendiente de acreditación de la identidad
+- [450024600096126](folios/450024600096126.md) — FED - Fiscalía General de la República — Terminada
+- [340026500085326](folios/340026500085326.md) — FED - Secretaría Anticorrupción y  Buen Gobierno (buen gobierno) — Terminada
+- [343224900038026](folios/343224900038026.md) — FED - Transparencia para el Pueblo — Terminada
+- [340011300005926](folios/340011300005926.md) — FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED) — Terminada
+- [340027700068926](folios/340027700068926.md) — FED - Servicio de Administración Tributaria (SAT) — Terminada
+- [340031000120726](folios/340031000120726.md) — FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) — Pendiente de acreditación de la identidad
+- [341000100043626](folios/341000100043626.md) — FED - Oficina de la Presidencia de la República — Terminada
+- [342259800048026](folios/342259800048026.md) — FED - S.D.N-Guardia Nacional — Terminada
+- [342589700015526](folios/342589700015526.md) — FED - Centro Federal de Conciliación y Registro Laboral (CFCRL) — Terminada
+- [343204900019026](folios/343204900019026.md) — FED - Agencia de Transformación Digital y Telecomunicaciones (ATDT) — Terminada
+- [360030900033426](folios/360030900033426.md) — FED - Comisión Nacional de los Derechos Humanos (CNDH) — Terminada
+- [420015000001126](folios/420015000001126.md) — FED - Fondo para el Desarrollo de Recursos Humanos (FIDERH) — Terminada
+- [450024600099626](folios/450024600099626.md) — FED - Fiscalía General de la República — Terminada
+- [340024200005926](folios/340024200005926.md) — FED - Procuraduría de la Defensa del Contribuyente (PRODECON) — Pendiente de acreditación de la identidad
+- [340031000129926](folios/340031000129926.md) — FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) — Pendiente de acreditación de la identidad
+- [771277626000139](folios/771277626000139.md) — VER - Poder Judicial del Estado de Veracruz — Terminada
+- [1550030526000856](folios/1550030526000856.md) — FED - Suprema Corte de Justicia de la Nación (SCJN) — Terminada
+- [340026200089726](folios/340026200089726.md) — FED - Secretaría de Gobernación (SEGOB) — Terminada
+- [340026800118026](folios/340026800118026.md) — FED - Secretaría de Relaciones Exteriores (SRE) — Terminada
+- [340024000011226](folios/340024000011226.md) — FED - Prevención y Reinserción Social — Terminada
+- [342259800055226](folios/342259800055226.md) — FED - S.D.N-Guardia Nacional — Terminada
+- [340031000137326](folios/340031000137326.md) — FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) — Pendiente de acreditación de la identidad
+- [340007600009126](folios/340007600009126.md) — FED - Comisión Ejecutiva de Atención a Víctimas (CEAV) — Pendiente de acreditación de la identidad
+- [340009900012226](folios/340009900012226.md) — FED - Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (CONDUSEF) — Terminada
+- [340011300006826](folios/340011300006826.md) — FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED) — Terminada
+- [341020400001026](folios/341020400001026.md) — FED - CEAV-Fondo de ayuda, asistencia y reparación integral — Terminada
+- [490031200040126](folios/490031200040126.md) — FED - Instituto Nacional de Estadística y Geografía (INEGI) — Terminada
+- [340005000007626](folios/340005000007626.md) — FED - Centro Nacional de Inteligencia — Terminada
+- [340005900000626](folios/340005900000626.md) — FED - Centro Nacional de Metrología (CENAM) — Terminada
+- [340006100001726](folios/340006100001726.md) — FED - Centro Nacional de Prevención de Desastres (CENAPRED) — Terminada
+- [340011300007026](folios/340011300007026.md) — FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED) — Terminada
+- [340017600031026](folios/340017600031026.md) — FED - Instituto Mexicano de la Propiedad Industrial (IMPI) — Terminada
+- [340021800165326](folios/340021800165326.md) — FED - Instituto Politécnico Nacional (IPN) — Terminada
+- [341000500005726](folios/341000500005726.md) — FED - CULTURA-Instituto Nacional del Derecho de Autor (INDAUTOR*) — Terminada
+- [341043300005026](folios/341043300005026.md) — FED - INFOTEC Centro de Investigación e Innovación en Tecnologías de la Información y Comunicación (INFOTEC) — Terminada
+- [343204900024226](folios/343204900024226.md) — FED - Agencia de Transformación Digital y Telecomunicaciones (ATDT) — Terminada
+- [343224900049926](folios/343224900049926.md) — FED - Transparencia para el Pueblo — Terminada
+- [400030100034126](folios/400030100034126.md) — FED - Auditoría Superior de la Federación (ASF) — Terminada
+- [400030200057126](folios/400030200057126.md) — FED - Cámara de Diputados (CD) — Terminada
+- [410031900125326](folios/410031900125326.md) — FED - Universidad Nacional Autónoma de México (UNAM) — Terminada
+- [450018900010926](folios/450018900010926.md) — FED - Instituto Nacional de Ciencias Penales (INACIPE) — Terminada
+- [490031200041226](folios/490031200041226.md) — FED - Instituto Nacional de Estadística y Geografía (INEGI) — Desechada por falta de respuesta del ciudadano
+- [340010700011826](folios/340010700011826.md) — FED - Consejería Jurídica del Ejecutivo Federal (CJEF) — Terminada
+- [1550030526001104](folios/1550030526001104.md) — FED - Suprema Corte de Justicia de la Nación (SCJN) — Terminada
+- [340009900012726](folios/340009900012726.md) — FED - Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (CONDUSEF) — Terminada
+- [340011300007626](folios/340011300007626.md) — FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED) — Terminada
+- [340018001691126](folios/340018001691126.md) — FED - Instituto Mexicano del Seguro Social (IMSS) — Terminada
+- [340024000012226](folios/340024000012226.md) — FED - Prevención y Reinserción Social — Terminada
+- [340024200009026](folios/340024200009026.md) — FED - Procuraduría de la Defensa del Contribuyente (PRODECON) — Desechada por falta de respuesta del ciudadano
+- [340024300018626](folios/340024300018626.md) — FED - Procuraduría Federal de la Defensa del Trabajo (PROFEDET) — Terminada
+- [340025500081426](folios/340025500081426.md) — FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) — Terminada
+- [340026200105326](folios/340026200105326.md) — FED - Secretaría de Gobernación (SEGOB) — Terminada
+- [340026300177026](folios/340026300177026.md) — FED - Secretaría de Hacienda y Crédito Público (SHCP) — Terminada
+- [340026500112626](folios/340026500112626.md) — FED - Secretaría Anticorrupción y  Buen Gobierno (buen gobierno) — Terminada
+- [340027100035726](folios/340027100035726.md) — FED - Secretaría del Trabajo y Previsión Social (STPS) — Terminada
+- [340027700094326](folios/340027700094326.md) — FED - Servicio de Administración Tributaria (SAT) — Terminada
+- [340031000146226](folios/340031000146226.md) — FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) — Terminada
+- [341000100067426](folios/341000100067426.md) — FED - Oficina de la Presidencia de la República — Terminada
+- [342259800058926](folios/342259800058926.md) — FED - S.D.N-Guardia Nacional — Terminada
+- [343204900025226](folios/343204900025226.md) — FED - Agencia de Transformación Digital y Telecomunicaciones (ATDT) — Terminada
+- [343224900052226](folios/343224900052226.md) — FED - Transparencia para el Pueblo — Terminada
+- [350030300046926](folios/350030300046926.md) — FED - Senado de la República — Terminada
+- [360030900048926](folios/360030900048926.md) — FED - Comisión Nacional de los Derechos Humanos (CNDH) — Terminada
+- [370031400105226](folios/370031400105226.md) — FED - Instituto Nacional Electoral (INE) — Desechada por falta de respuesta del ciudadano
+- [400030200061726](folios/400030200061726.md) — FED - Cámara de Diputados (CD) — Terminada
+- [420030700106726](folios/420030700106726.md) — FED - Banco de México (BANXICO) — Terminada
+- [450018900011126](folios/450018900011126.md) — FED - Instituto Nacional de Ciencias Penales (INACIPE) — Terminada
+- [490031200042926](folios/490031200042926.md) — FED - Instituto Nacional de Estadística y Geografía (INEGI) — Terminada
+- [340027700118426](folios/340027700118426.md) — FED - Servicio de Administración Tributaria (SAT) — Terminada
+- [470030400200926](folios/470030400200926.md) — FED - Consejo de la Judicatura Federal (CJF) — Terminada
+- [340000400004326](folios/340000400004326.md) — FED - Administración del Sistema Portuario Nacional Altamira, S.A. de C.V. (ASIPONA ALTAMIRA) — Terminada
+- [340000500002126](folios/340000500002126.md) — FED - Administración del Sistema Portuario Nacional Coatzacoalcos, S.A. de C.V. (ASIPONA COATZACOALCOS) — Terminada
+- [340000600003226](folios/340000600003226.md) — FED - Administración del Sistema Portuario Nacional Dos Bocas, S.A. de C.V. (ASIPONA DOS BOCAS) — Terminada
+- [340000700004126](folios/340000700004126.md) — FED - Administración del Sistema Portuario Nacional Ensenada, S.A. de C.V. (ASIPONA ENSENADA) — Terminada
+- [340000800004726](folios/340000800004726.md) — FED - Administración del Sistema Portuario Nacional Guaymas, S.A. de C.V. (ASIPONA GUAYMAS) — Terminada
+- [340000900004526](folios/340000900004526.md) — FED - Administración del Sistema Portuario Nacional Lázaro Cárdenas, S.A. de C.V. (ASIPONA LÁZARO CÁRDENAS — Terminada
+- [340001100003026](folios/340001100003026.md) — FED - Administración del Sistema Portuario Nacional Mazatlán, S.A. de C.V. (ASIPONA MAZATLÁN) — Terminada
+- [340001200002326](folios/340001200002326.md) — FED - Administración del Sistema Portuario Nacional Progreso, S.A. de C.V. (ASIPONA PROGRESO) — En proceso, parcialmente competente
+- [340001300001626](folios/340001300001626.md) — FED - Administración del Sistema Portuario Nacional Puerto Chiapas, S.A. de C.V. (ASIPONA CHIAPAS) — Terminada
+- [340001500002026](folios/340001500002026.md) — FED - Administración del Sistema Portuario Nacional Salina Cruz, S.A. de C.V. (ASIPONA SALINA CRUZ) — Terminada
+- [340001700002026](folios/340001700002026.md) — FED - Administración del Sistema Portuario Nacional Topolobampo, S.A. de C.V. (ASIPONA TOPOLOBAMPO) — Terminada
+- [340001800002326](folios/340001800002326.md) — FED - Administración del Sistema Portuario Nacional Tuxpan, S.A. de C.V. (ASIPONA TUXPAN) — Terminada
+- [340001900006926](folios/340001900006926.md) — FED - Administración del Sistema Portuario Nacional Veracruz, S.A. de C.V. (ASIPONA VERACRUZ) — Terminada
+- [340002800041126](folios/340002800041126.md) — FED - Archivo General de la Nación (AGN) — Terminada
+- [340011300013126](folios/340011300013126.md) — FED - Consejo Nacional para Prevenir la Discriminación (CONAPRED) — Terminada
+- [340025500124626](folios/340025500124626.md) — FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) — Terminada
+- [340025900070026](folios/340025900070026.md) — FED - Secretaría de Economía (SE) — Terminada
+- [340026200153126](folios/340026200153126.md) — FED - Secretaría de Gobernación (SEGOB) — Terminada
+- [340026300256026](folios/340026300256026.md) — FED - Secretaría de Hacienda y Crédito Público (SHCP) — Terminada
+- [340026500186426](folios/340026500186426.md) — FED - Secretaría Anticorrupción y  Buen Gobierno (buen gobierno) — Terminada
+- [340026800194826](folios/340026800194826.md) — FED - Secretaría de Relaciones Exteriores (SRE) — Terminada
+- [340027100052926](folios/340027100052926.md) — FED - Secretaría del Trabajo y Previsión Social (STPS) — Terminada
+- [340027700151226](folios/340027700151226.md) — FED - Servicio de Administración Tributaria (SAT) — Terminada
+- [341000100093426](folios/341000100093426.md) — FED - Oficina de la Presidencia de la República — Terminada
+- [342259800094726](folios/342259800094726.md) — FED - S.D.N-Guardia Nacional — Terminada
+- [342746500049626](folios/342746500049626.md) — FED - Agencia Nacional de Aduanas de México (ANAM) — Terminada
+- [343204900033926](folios/343204900033926.md) — FED - Agencia de Transformación Digital y Telecomunicaciones (ATDT) — Terminada
+- [343224900077226](folios/343224900077226.md) — FED - Transparencia para el Pueblo — Terminada
+- [350030300066926](folios/350030300066926.md) — FED - Senado de la República — Terminada
+- [360030900073126](folios/360030900073126.md) — FED - Comisión Nacional de los Derechos Humanos (CNDH) — Terminada
+- [400030200088026](folios/400030200088026.md) — FED - Cámara de Diputados (CD) — Terminada
+- [340031000240226](folios/340031000240226.md) — FED - Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT) — Pendiente de acreditación de la identidad
+- [340025500179326](folios/340025500179326.md) — FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) — En proceso
+- [340025500179526](folios/340025500179526.md) — FED - Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) — En proceso
+- [340025900101626](folios/340025900101626.md) — FED - Secretaría de Economía (SE) — En proceso con prórroga
+- [340026200227926](folios/340026200227926.md) — FED - Secretaría de Gobernación (SEGOB) — Terminada
+- [342069800181726](folios/342069800181726.md) — FED - Secretaría de Seguridad y Protección Ciudadana — En proceso
+- [342259800130026](folios/342259800130026.md) — FED - S.D.N-Guardia Nacional — En proceso
+- [342589700061826](folios/342589700061826.md) — FED - Centro Federal de Conciliación y Registro Laboral (CFCRL) — En proceso
+- [342589700061926](folios/342589700061926.md) — FED - Centro Federal de Conciliación y Registro Laboral (CFCRL) — En proceso, información adicional
+- [342746500082626](folios/342746500082626.md) — FED - Agencia Nacional de Aduanas de México (ANAM) — En proceso
+- [450024600267526](folios/450024600267526.md) — FED - Fiscalía General de la República — En proceso con prevención, sin identidad acreditada

@@ -1,0 +1,50 @@
+{
+ "folio": "340026200227926",
+ "sujeto_obligado": "FED - Secretaría de Gobernación (SEGOB)",
+ "tipo_solicitud": "Información pública",
+ "fecha_recepcion": "30/10/2026",
+ "fecha_limite": "01/12/2026",
+ "estatus_oficial_pnt": "Terminada",
+ "clase_estatus": "terminada",
+ "nota_sobre_estatus": "Etiqueta de trámite de la PNT; no acredita que se haya entregado lo solicitado.",
+ "marcas_textuales_en_respuesta": [],
+ "respuesta_registrada_pnt": "(NORMAL) Estimada Persona Solicitante: En cumplimiento a lo dispuesto en el artículo 6 de la Constitución Política de los Estados Unidos Mexicanos, en relación con el artículo 134 de la Ley General de Transparencia y Acceso a la Información Pública, sírvase en encontrar en archivo adjunto la respuesta a su solicitud de información. Finalmente, se hace de su conocimiento que esta Unidad de Transparencia, se encuentra a su disposición para cualquier duda o aclaración sobre esta solicitud en el domicilio ubicado en Abraham González 48, Colonia Juárez, Alcaldía Cuauhtémoc, C.P. 06600, o en el teléfono (55) 52098800, ext. 31371 o a través del correo electrónico modulo_transparencia@segob.gob.mx Sin más por el momento, reciba un cordial saludo. ATENTAMENTE, Unidad de Transparencia Secretaría de Gobernación",
+ "url_adjuntos_pnt": "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/C3BF574C0D70F3AF05A7C72EEEB1F94B",
+ "recurso_revision": null,
+ "avance_documentado": {
+  "avance": "Respuesta recibida",
+  "fecha": null,
+  "documentos": [
+   {
+    "oficio": "SEGOB/UGAJ/DGCCC/6929/2026",
+    "area": "Dirección General de lo Consultivo y de Contratos y Convenios",
+    "fecha": "25/11/2026"
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Solicitud y anexo (PDF)",
+    "url": "https://drive.google.com/file/d/1BlxVWMOilsuD0GsQcjXvcq2pesg5hRMq/view"
+   },
+   {
+    "texto": "Respuesta de la SEGOB (PDF)",
+    "url": "https://drive.google.com/file/d/1A9A5j-HkTEhNEdavb0kttlwC9WmYfEJU/view"
+   }
+  ]
+ },
+ "valoracion_del_titular": {
+  "hallazgos": [
+   "SEGOB no exhibió ningún convenio, acuerdo gremial, minuta ni pliego petitorio con cámaras o sindicatos del autotransporte que reconozca, avale o regule a Recurso Confiable (R-Control) u Ópalo.",
+   "Al remitir a 5 comunicados oficiales de prensa sobre las mesas de noviembre y diciembre de 2025, confirmó oficialmente la realización de las reuniones interinstitucionales que la Guardia Nacional negó tener registradas en el folio hermano 342259800130026."
+  ],
+  "observaciones": [
+   "Autoexclusión de la Dirección General de lo Consultivo y de Contratos y Convenios (DGCCC), cuyo titular firma la respuesta sin buscar convenios en su propio archivo.",
+   "Entrega circular de 5 ligas a boletines de prensa en el numeral 1 y silencio absoluto en los numerales 2, 3, 4, 5, 6 y 7.",
+   "Ocultamiento del oficio interno SG/UG/DA/SA/207/2026 y de los oficios regionales 226/2026, 134/2026 y 129/2026, sin resolución del Comité de Transparencia."
+  ]
+ },
+ "textos_de_documentos": [
+  "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340026200227926/respuesta_SEGOB_6929.txt"
+ ],
+ "ficha_html": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/index.html#/f/340026200227926"
+}
