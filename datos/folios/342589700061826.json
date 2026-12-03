@@ -1,0 +1,50 @@
+{
+ "folio": "342589700061826",
+ "sujeto_obligado": "FED - Centro Federal de Conciliación y Registro Laboral (CFCRL)",
+ "tipo_solicitud": "Información pública",
+ "fecha_recepcion": "30/10/2026",
+ "fecha_limite": "30/11/2026",
+ "estatus_oficial_pnt": "En proceso",
+ "clase_estatus": "proceso",
+ "nota_sobre_estatus": "",
+ "marcas_textuales_en_respuesta": [],
+ "respuesta_registrada_pnt": "",
+ "url_adjuntos_pnt": "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/25C2FDDB18C8AC14E083E31F808720E0",
+ "recurso_revision": null,
+ "avance_documentado": {
+  "avance": "Respuesta recibida",
+  "fecha": "30/11/2026",
+  "documentos": [
+   {
+    "oficio": "CFCRL/CGRCC-44.11/0160/2026",
+    "area": "Coordinación General de Registro de Contratos Colectivos",
+    "fecha": "30/11/2026"
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Solicitud y anexo (PDF)",
+    "url": "https://drive.google.com/file/d/176wauKtriWM1ziuYikPHQFUA8_e5I40X/view"
+   },
+   {
+    "texto": "Respuesta del CFCRL (PDF, 26 págs.)",
+    "url": "https://drive.google.com/file/d/1tF7C7dtlemp_1cpNQR0H9L3QdsvNsVAm/view"
+   }
+  ]
+ },
+ "valoracion_del_titular": {
+  "hallazgos": [
+   "Correcaminos Tucán, S.A. de C.V. no cuenta con contrato colectivo de trabajo ni reglamento interior de trabajo depositado.",
+   "Transportes Narcea, S.A. de C.V. registra antecedentes históricos previos transferidos por Juntas en repositorio público (incluidos CC-7294-2007-XXIII en Amatlán de los Reyes, Veracruz, y CE/0/695/2004 en Toluca), sin contratos legitimados nuevos bajo el CFCRL.",
+   "Recurso Confiable, S.A. de C.V. cuenta con Reglamento Interior de Trabajo registrado el 14/07/2022 en Querétaro (folio CFCRL-REGLAMENTO-20220614-21226-5027), consultable en repositorio.centrolaboral.gob.mx."
+  ],
+  "observaciones": [
+   "La portada afirma anexar respuesta de la Coordinación General de Conciliación Colectiva, pero la omite y duplica las 9 páginas del oficio de Contratos Colectivos.",
+   "Falta de identificación expresa de cláusulas del numeral 3 sobre evaluaciones privadas o transferencia de datos de operadores, remitiendo al solicitante a consultar por sí mismo el portal público."
+  ]
+ },
+ "textos_de_documentos": [
+  "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/342589700061826/respuesta_CFCRL_SIP618.txt"
+ ],
+ "ficha_html": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/index.html#/f/342589700061826"
+}

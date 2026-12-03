@@ -1,0 +1,54 @@
+{
+ "folio": "340025900101626",
+ "sujeto_obligado": "FED - Secretaría de Economía (SE)",
+ "tipo_solicitud": "Información pública",
+ "fecha_recepcion": "30/10/2026",
+ "fecha_limite": "15/12/2026",
+ "estatus_oficial_pnt": "En proceso con prórroga",
+ "clase_estatus": "prorroga",
+ "nota_sobre_estatus": "",
+ "marcas_textuales_en_respuesta": [],
+ "respuesta_registrada_pnt": "SE ADJUNTA OFICIO",
+ "url_adjuntos_pnt": "https://servicios.plataformadetransparencia.org.mx/inai3/rest/organoGarante/administracionControlDescarga/descargarAdjuntosPorSolicitud/DB9150723B675356560389E23C559988",
+ "recurso_revision": null,
+ "avance_documentado": {
+  "avance": "Ampliación de plazo notificada",
+  "fecha": "24/11/2026",
+  "documentos": [
+   {
+    "oficio": "Sin número (Unidad de Transparencia)",
+    "area": "Unidad de Transparencia",
+    "fecha": "24/11/2026"
+   }
+  ],
+  "enlaces": [
+   {
+    "texto": "Solicitud y anexo (PDF)",
+    "url": "https://drive.google.com/file/d/1miZ4xGFVFPbo24SbB3th9kZodceZEx-X/view"
+   },
+   {
+    "texto": "Aviso de ampliación de plazo (PDF)",
+    "url": "https://drive.google.com/file/d/1X08O-j1X7AbI_JGWHG12Kl3K6NXY1aH3/view"
+   },
+   {
+    "texto": "Reporte forense del ejercicio (.xlsx)",
+    "url": "https://drive.google.com/file/d/1p1axAqbGzVZtWCDpr-wUQngeVb-suFyJ/view"
+   }
+  ]
+ },
+ "valoracion_del_titular": {
+  "hallazgos": [
+   "Admisión tácita de competencia sobre los 8 numerales de la Ley de Cámaras Empresariales y sus Confederaciones y del SIEM tras precluir plazos de incompetencia (05/11/2026) y prevención (09/11/2026).",
+   "Confesión intraprocesal de localización de acervo: declara que el área competente realiza 'análisis pormenorizado de la información requerida' para cumplir con el artículo 131 de la LGTAIP."
+  ],
+  "observaciones": [
+   "Comunicado sin número de oficio, sin nombre ni cargo de persona servidora pública y sin firma autógrafa o electrónica.",
+   "Omisión de adjuntar resolución aprobatoria fundada y motivada del Comité de Transparencia (Vigésima tercera Sesión Extraordinaria del 24/11/2026) y remisión futura a liga genérica de actas.",
+   "Referencia en singular a 'el área competente', con riesgo de omisión de turno a Asuntos Jurídicos y áreas organizadoras del convenio CANACAR-ANERPV de agosto de 2026."
+  ]
+ },
+ "textos_de_documentos": [
+  "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/textos/340025900101626/ampliacion_plazo_SE.txt"
+ ],
+ "ficha_html": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/index.html#/f/340025900101626"
+}

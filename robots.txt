@@ -1,2 +1,6 @@
+# Sitio abierto a buscadores y lectores automatizados.
+# Guía para modelos de lenguaje: https://geozunac3536-jpg.github.io/trazabilidad_pnt/llms.txt
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://geozunac3536-jpg.github.io/trazabilidad_pnt/sitemap.xml

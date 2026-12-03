@@ -1,0 +1,37 @@
+{
+ "corte_estatus_oficial": "28/11/2026",
+ "oficial": {
+  "folios": 121,
+  "terminadas": 99,
+  "porcentaje_terminadas": "81.8%"
+ },
+ "datos_personales": {
+  "solicitudes": 11,
+  "terminadas": 1,
+  "condicionadas_a_identidad_o_prevencion": 10
+ },
+ "terminadas_segun_texto_de_respuesta": {
+  "declaran_incompetencia_u_orientan_a_otro_sujeto": 15,
+  "declaran_inexistencia_o_no_localizacion": 4,
+  "respuesta_registrada_solo_remite_a_adjunto_o_vacia": 51,
+  "conteo_por_marca": {
+   "orientacion": 5,
+   "incompetencia": 14,
+   "inexistencia": 4
+  },
+  "nota": "Piso mínimo obtenido del texto literal del campo «Respuesta» de la PNT; la sustancia de muchas respuestas está en adjuntos."
+ },
+ "recursos_de_revision": {
+  "interpuestos": 19,
+  "resueltos": 9,
+  "resueltos_que_confirman": 9,
+  "revocan_o_modifican": 0,
+  "desechados": 6,
+  "dias_habiles_admision_a_resolucion": {
+   "min": 56,
+   "max": 63
+  }
+ },
+ "cerco_adicional_fuera_de_pnt": 8,
+ "advertencia_del_titular": "«Terminada» no significa «respondida de fondo». En la Plataforma Nacional de Transparencia, «Terminada» es una etiqueta de trámite: indica que el sujeto obligado cerró el procedimiento, no que haya entregado la información o los datos solicitados. A juicio del titular, la mayoría de los cierres de este registro no atendieron el fondo: se entregaron documentos distintos de los pedidos o elaborados para la ocasión; se declaró inexistencia sin resolución del Comité de Transparencia; se invocaron causales para no entregar; se declaró incompetencia u orientó a otro sujeto, lo que el titular registra como prueba de que ninguna autoridad atiende el tratamiento denunciado (vacío regulatorio) y no como error de destino; y en datos personales el acceso se condicionó a acreditar la identidad en persona, una carga que el titular considera dilatoria y desproporcionada porque su identidad ya constaba desde el inicio. Las cifras oficiales se publican tal como las registra la PNT; esta valoración es del titular y se presenta por separado."
+}

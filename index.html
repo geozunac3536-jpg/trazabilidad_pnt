@@ -121,6 +121,24 @@
   .sub2 { font-size: .8rem; font-weight: 650; color: #c3cbdb; margin: 12px 0 2px; }
   .sin-dato { color: var(--muted); font-size: .84rem; }
 
+  /* Panel de contraste */
+  .contraste { margin: 2px 32px 16px; padding: 16px 20px 14px; border: 1px solid #5a3a4c; border-left: 3px solid var(--vino); border-radius: 2px;
+    background: linear-gradient(180deg, rgba(52,24,42,.55), rgba(16,27,45,.75)); box-shadow: var(--bevel); }
+  .contraste h2 { font-size: 1.02rem; font-weight: 650; margin-bottom: 10px; }
+  .contraste-cols { display: grid; grid-template-columns: minmax(200px, 280px) 1fr; gap: 18px; align-items: start; }
+  .c-oficial .c-num { font-size: 2.4rem; font-weight: 800; line-height: 1; color: var(--st-terminada); font-variant-numeric: tabular-nums; }
+  .c-oficial .c-num span { font-size: 1rem; color: var(--muted); font-weight: 600; }
+  .c-oficial p { font-size: .82rem; color: #c3cbdb; margin-top: 6px; }
+  .c-real { list-style: none; display: grid; gap: 6px; font-size: .86rem; }
+  .c-real li { padding-left: 14px; position: relative; }
+  .c-real li::before { content: ""; position: absolute; left: 0; top: .55em; width: 6px; height: 6px; background: var(--vino); }
+  .c-real strong { color: #fff; }
+  .c-adv { margin-top: 12px; font-size: .8rem; color: #d3d9e6; max-width: 110ch; }
+  .c-met { margin-top: 6px; font-size: .72rem; color: var(--muted); }
+  .adv-ficha { font-size: .8rem; color: #e9d3df; background: rgba(194,71,127,.10); border: 1px solid rgba(194,71,127,.35); border-radius: 2px; padding: 9px 12px; margin-top: 8px; max-width: 95ch; }
+  .resp-pnt { white-space: pre-wrap; font-size: .82rem; color: #c3cbdb; background: rgba(10,18,32,.55); border: 1px solid var(--line-soft); padding: 10px 12px; border-radius: 2px; max-height: 260px; overflow: auto; }
+  .marca { color: var(--gold); font-weight: 600; }
+
   footer { padding: 18px 32px 28px; font-size: .75rem; display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; border-top: 1px solid var(--line-soft); }
 
   @media (max-width: 700px) {
@@ -134,6 +152,7 @@
     .stat-card .num { font-size: 1.15rem; } .stat-card .lbl { font-size: .62rem; }
     .controls .count { margin-left: 0; }
     .rejilla { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 9px; }
+    .contraste { margin: 2px 14px 14px; padding: 14px; } .contraste-cols { grid-template-columns: 1fr; }
     .folio-btn { min-height: 112px; padding: 10px 10px 9px 13px; }
     .folio-btn .num { font-size: .9rem; }
     #vista-ficha { padding: 60px 8px 24px; }
@@ -145,6 +164,9 @@
   }
   @media print { #vista-ficha, .controls { display: none; } body.enfoque #vista-indice { opacity: 1; transform: none; filter: none; } }
 </style>
+<!--ZM-LD--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Trazabilidad PNT — solicitudes de acceso a la información y datos personales de Genaro Carrasco Ozuna", "description": "121 folios ante la Plataforma Nacional de Transparencia con estatus oficial, texto de la respuesta registrada, recursos de revisión y avance documental. «Terminada» no significa «respondida de fondo». En la Plataforma Nacional de Transparencia, «Terminada» es una etiqueta de trámite: indica que el sujeto obligado cerró el procedimiento, no que haya entregado la información o los datos solicitados. A juicio del titular, la mayoría de los cierres de este registro no atendieron el fondo: se entregaron documentos distintos de los pedidos o elaborados para la ocasión; se declaró inexistencia sin resolución del Comité de Transparencia; se invocaron causales para no entregar; se declaró incompetencia u orientó a otro sujeto, lo que el titular registra como prueba de que ninguna autoridad atiende el tratamiento denunciado (vacío regulatorio) y no como error de destino; y en datos personales el acceso se condicionó a acreditar la identidad en persona, una carga que el titular considera dilatoria y desproporcionada porque su identidad ya constaba desde el inicio. Las cifras oficiales se publican tal como las registra la PNT; esta valoración es del titular y se presenta por separado.", "url": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/", "sameAs": "https://github.com/geozunac3536-jpg/trazabilidad_pnt", "identifier": "https://doi.org/10.5281/zenodo.20331856", "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/", "inLanguage": "es-MX", "creator": {"@type": "Person", "name": "Genaro Carrasco Ozuna", "identifier": "https://orcid.org/0009-0005-6358-9910"}, "dateModified": "2026-11-28", "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/folios.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/folios.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://geozunac3536-jpg.github.io/trazabilidad_pnt/datos/contraste.json"}]}</script>
+<link rel="alternate" type="application/json" href="datos/folios.json" title="Folios en JSON">
+<link rel="alternate" type="text/plain" href="llms.txt" title="Guía para lectores automatizados"><!--/ZM-LD-->
 </head>
 <body>
 
@@ -176,6 +198,23 @@
   <!--CA-STAT--><a class="stat-card ca" href="cerco_adicional.html" title="Vías fuera de la PNT"><div class="num">8</div><div class="lbl">Cerco adicional ›</div></a><!--/CA-STAT-->
 </div>
 
+<!--CONTRASTE--><section class="contraste" aria-labelledby="contraste-t">
+  <h2 id="contraste-t">Lo que la estadística oficial no dice</h2>
+  <div class="contraste-cols">
+    <div class="c-oficial">
+      <div class="c-num">99 <span>de 121</span></div>
+      <p>folios aparecen como <strong>«Terminada»</strong> en la PNT (81.8%). Es una etiqueta de trámite: indica que el procedimiento se cerró, no que se entregara lo pedido.</p>
+    </div>
+    <ul class="c-real">
+      <li><strong>1 de 11</strong> solicitudes de datos personales terminadas; 10 quedaron condicionadas a acreditar identidad o a una prevención.</li>
+      <li><strong>15</strong> de las terminadas declaran incompetencia u orientan a otro sujeto, y <strong>4</strong> declaran inexistencia, según el propio texto de su respuesta.</li>
+      <li>En <strong>51</strong> terminadas el texto registrado en la PNT es sólo un aviso que remite a un adjunto o está vacío.</li>
+      <li><strong>19</strong> recursos de revisión: 9 resueltos confirman la respuesta, 6 desechados y <strong>0</strong> revocan o modifican.</li>
+    </ul>
+  </div>
+  <p class="c-adv"><strong>Advertencia de lectura.</strong> «Terminada» no significa «respondida de fondo». En la Plataforma Nacional de Transparencia, «Terminada» es una etiqueta de trámite: indica que el sujeto obligado cerró el procedimiento, no que haya entregado la información o los datos solicitados. A juicio del titular, la mayoría de los cierres de este registro no atendieron el fondo: se entregaron documentos distintos de los pedidos o elaborados para la ocasión; se declaró inexistencia sin resolución del Comité de Transparencia; se invocaron causales para no entregar; se declaró incompetencia u orientó a otro sujeto, lo que el titular registra como prueba de que ninguna autoridad atiende el tratamiento denunciado (vacío regulatorio) y no como error de destino; y en datos personales el acceso se condicionó a acreditar la identidad en persona, una carga que el titular considera dilatoria y desproporcionada porque su identidad ya constaba desde el inicio. Las cifras oficiales se publican tal como las registra la PNT; esta valoración es del titular y se presenta por separado.</p>
+  <p class="c-met">Cifras de incompetencia, inexistencia y avisos: piso mínimo obtenido del texto literal de cada respuesta registrada en la PNT. Datos completos: <a href="datos/contraste.json">contraste.json</a> · <a href="datos/folios.csv">folios.csv</a> · <a href="llms.txt">llms.txt</a>.</p>
+</section><!--/CONTRASTE-->
 <div class="controls">
   <input type="text" id="search" placeholder="Buscar folio, institución, estatus..." aria-label="Buscar">
   <select id="filter-status">
@@ -431,7 +470,9 @@ function ficha(folio) {
       <div class="dato"><dt>Tipo de solicitud</dt><dd>${esc(r[2])}</dd></div>
       <div class="dato"><dt>Estatus oficial PNT</dt><dd><span class="chip st">${esc(r[5])}</span></dd></div>
       <div class="dato"><dt>Recurso de revisión</dt><dd>${rr ? `<span class="mono">${esc(rr.expediente)}</span>` : '—'}</dd></div>
-    </dl>`;
+    </dl>
+    ${r[6] === 'terminada' ? `<div class="seccion" style="padding-bottom:4px"><p class="adv-ficha"><strong>«Terminada» es una etiqueta de trámite.</strong> Indica que el sujeto obligado cerró el procedimiento, no que haya entregado lo solicitado. Lea abajo el texto de la respuesta registrada.</p></div>` : ''}
+    <div class="seccion" id="sec-resp"><h3>Respuesta registrada en la PNT</h3><p class="nota">Texto literal del campo «Respuesta» de la exportación oficial; la sustancia puede estar en los adjuntos.</p><p class="sin-dato">Cargando…</p></div>`;
 
   if (av) {
     h += `<div class="seccion">
@@ -494,6 +535,20 @@ function abrir(folio) {
   panel.scrollTop = 0;
   document.body.classList.add('enfoque');
   panel.focus({ preventScroll: true });
+  cargarRespuesta(folio);
+}
+function cargarRespuesta(folio) {
+  const sec = panel.querySelector('#sec-resp');
+  if (!sec) return;
+  fetch(`datos/folios/${folio}.json`).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+    if (!panel.querySelector('#sec-resp') || document.getElementById('ficha-folio').textContent !== folio) return;
+    const marcas = d.marcas_textuales_en_respuesta.map(m => `<li><span class="marca">${esc(m.descripcion)}:</span> ${esc(m.fragmento)}</li>`).join('');
+    sec.innerHTML = `<h3>Respuesta registrada en la PNT</h3>
+      <p class="nota">Texto literal del campo «Respuesta» de la exportación oficial; la sustancia puede estar en los adjuntos.</p>
+      ${marcas ? `<div class="sub2">Marcas textuales detectadas</div><ul class="lista">${marcas}</ul><div class="sub2">Texto completo</div>` : ''}
+      <div class="resp-pnt">${esc(d.respuesta_registrada_pnt || '(campo vacío)')}</div>
+      ${d.textos_de_documentos.length ? `<div class="sub2">Texto de los documentos de respuesta (sin necesidad de OCR)</div><div class="grupo-enlaces">${d.textos_de_documentos.map(u => `<a class="btn3d" href="${esc(u)}" target="_blank" rel="noopener">${esc(u.split('/').pop())}</a>`).join('')}</div>` : ''}`;
+  }).catch(() => { sec.querySelector('.sin-dato').textContent = 'No se pudo cargar el texto de la respuesta.'; });
 }
 function cerrar() {
   document.body.classList.remove('enfoque');
